@@ -53,11 +53,19 @@ The old database had 91 tables (most unused shop/Gnuboard extras). The new one h
 
 Uploaded files stay in `public/data/...` so every old `/data/...` link inside page content keeps working.
 
+## Running locally
+
+Laravel 13 needs **PHP 8.3+**. XAMPP's bundled PHP 7.4 can't run it, so either use a PHP 8.3 build
+(for example `php artisan serve` from a portable PHP 8.3) or point an Apache vhost at the `public/`
+folder with PHP 8.3. Steps: `composer install`, copy `.env.example` to `.env`, `php artisan key:generate`,
+`php artisan migrate`, `php artisan legacy:import --copy-files`, `php artisan user:create --admin`.
+
 ## Roadmap
 
 - [x] Phase 0: project setup
 - [x] Phase 1a: new schema and `legacy:import`
-- [ ] Phase 1b: admin panel (Filament resources)
-- [ ] Phase 1c: public pages with the current look
-- [ ] Phase 1d: member login, old-URL redirects, deploy to Gabia
+- [x] Phase 1b: admin panel (Filament resources) at `/admin`
+- [x] Phase 1c: public pages with the current look
+- [x] Phase 1d: member login (`/login`, email or old ID; old passwords still work) and 301 redirects from old `.php` URLs
+- [ ] Phase 1e: lab member accounts, deploy to Gabia
 - [ ] Phase 2: new features and redesign

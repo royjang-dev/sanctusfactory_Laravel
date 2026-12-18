@@ -64,6 +64,11 @@ return new class extends Migration
             $table->string('image')->nullable();
             $table->string('url')->nullable();
             $table->string('position')->nullable();
+            $table->string('caption1')->nullable(); // large headline
+            $table->string('caption2')->nullable(); // second headline
+            $table->string('caption3')->nullable(); // body text lines
+            $table->string('caption4')->nullable();
+            $table->string('caption5')->nullable();
             $table->string('device', 10)->default('both');
             $table->boolean('new_window')->default(false);
             $table->timestamp('starts_at')->nullable();

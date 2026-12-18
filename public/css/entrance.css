@@ -1,0 +1,709 @@
+/* login */
+#mainWrap{
+
+}
+.loginArea {
+	position: absolute;
+    top: 50%; left: 50%;
+	-webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%); 
+}
+
+.entrance_middle{
+	display: flex;
+}
+
+.loginBox {
+    width:400px;
+    padding:50px 70px;
+    background: #fff;    
+    box-shadow: 0 5px 5px rgba(0,0,0,0.10), 6px 6px 6px rgba(0,0,0,0.10);
+    border:1px solid #ccc;
+}
+
+.loginBox1{
+	margin-right: 150px;
+}
+
+.loginBox h1 {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.loginBox h2 {
+    font-size: 30px;
+    font-weight: normal;
+    color: #252525;
+    margin-bottom: 35px;
+	text-align: center;
+}
+
+.loginBox h2 strong {
+    font-weight: 600;
+    color: #000;
+}
+
+.loginBox dl {
+
+}
+.loginBox dl dt { 
+    display: none;
+}
+
+.loginBox dl dd {
+    margin-bottom: 10px;
+}
+
+.loginBox dl dd input {
+    height: 50px;
+    line-height: 50px;
+    width:100%;
+    background-color: #f7f7f7;
+}
+
+.loginBox dl dd input:focus {
+    background-color: #ffffff;
+    border-color:#00a0e9;
+}
+
+.loginBox button{
+    width:100%;
+    height: 50px;
+    line-height: 50px;
+    background-color: #002440;
+    color:#fff;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.loginBox button.user {
+    background-color: #084e95;
+}
+
+.loginBox .loginBottom{
+    margin-top:40px;
+    display: flex;
+}
+
+.loginBox .loginBottom p:nth-child(1){
+    margin-right: auto;
+    font-size: 15px;
+}
+
+.loginBox .loginBottom p:nth-child(1) input[type="checkbox"]{
+    width:18px;
+    height: 18px;
+}
+
+.loginBox .loginBottom p:nth-child(2){
+    margin-left: auto;
+}
+
+.loginBox .loginBottom p:nth-child(2) a {
+    display: inline-block;
+    height: 30px;
+    line-height: 30px;
+    padding:0 20px;
+    border:1px solid #ccc;
+    color:#252525;
+}
+
+.loginBox .loginBottom p:nth-child(2) a:hover {
+    color:#000;
+    background-color: #f5f5f5;
+}
+
+/* 패스워드찾기 */
+.pwSearchBox {
+    width:600px;
+    height: auto;
+    padding:40px 70px;
+    background: #fff;
+    position: absolute;
+    top: 50%; left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%); 
+    box-shadow: 0 5px 5px rgba(0,0,0,0.10), 6px 6px 6px rgba(0,0,0,0.10);
+    border:1px solid #ccc;
+}
+
+.pwSearchBox h2 {
+    font-size: 30px;
+    font-weight: normal;
+    color: #252525;
+    margin-bottom: 35px;
+}
+
+.pwSearchBox dl{
+    display: flex;
+    height: 32px;
+    line-height: 32px;
+}
+
+.pwSearchBox dl dt {
+    width:25%;
+}
+.pwSearchBox dl dt dd {
+    width:75%;
+}
+
+
+
+/* 메인 */
+
+#wrap .container .main .countArea {
+    width:76%;
+    height: 180px;
+    float: left;
+    background: url(/images/COMMON/main_bg.png) no-repeat bottom right;
+    position: relative;
+}
+
+#wrap .container .main .countArea ul {
+    position: absolute;
+    top:20px;
+    display: flex;
+}
+
+#wrap .container .main .countArea ul li {
+    width:170px;
+    height: 100px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding:15px 30px;
+    line-height: 230%;
+    margin-right: 15px;
+}
+
+#wrap .container .main .countArea ul li:hover{
+    box-shadow: 0 10px 10px rgba(0,0,0,0.10), 0 6px 6px rgba(0,0,0,0.10);
+    border:1px solid #eee;
+    cursor: pointer;
+}
+
+#wrap .container .main .countArea ul li span{
+    display: block;
+    font-size: 16px;
+    font-weight: 400;
+}
+#wrap .container .main .countArea ul li p{
+    font-size:20px;
+    color:#666666;
+}
+
+#wrap .container .main .countArea ul li p strong{
+    color:#00a0e9;
+    display: inline-block;
+    font-size: 30px;
+    font-weight: 600;
+    margin-right: 10px;;
+
+}
+
+#wrap .container .main .boardArea {
+    float: left;
+    width:78%;
+    background-color: #fff;
+    border-radius: 10px;
+    padding:20px 30px 30px 30px;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+
+#wrap .container .main .boardArea div{
+    width:48%;
+}
+
+#wrap .container .main .boardArea div h2 {
+    height: 50px;
+    border-bottom: 1px solid #eee;
+    position: relative;
+    margin-bottom: 15px;
+}
+
+#wrap .container .main .boardArea div h2 strong{  
+    display: inline-block;  
+    height: 50px;
+    line-height: 50px;
+    font-size:23px;
+    font-weight: 500;
+    border-bottom: 1px solid #00a0e9;
+}
+
+#wrap .container .main .boardArea div h2 a.more{
+    position: absolute;
+    right:0;
+    top:20px;
+}
+
+#wrap .container .main .boardArea div ul {
+    width:100%;
+}
+
+#wrap .container .main .boardArea div ul li {
+    height: 30px;
+    line-height: 30px;
+    display: flex;
+    justify-content: space-between;
+    color:#222;
+}
+
+#wrap .container .main .boardArea div ul li a {
+    color:#666;
+}
+
+#wrap .container .main .boardArea div ul li a:hover{
+    color:#000;
+    text-decoration: underline;
+}
+
+#wrap .container .main .boardArea div ul li p:nth-child(1) {
+    width:75%;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+#wrap .container .main .boardArea div ul li p:nth-child(2) {
+    width:25%;
+    text-align: right;
+}
+
+#wrap .container .main .bannerArea {
+    float: left;
+    width:38%;
+    background-color: #fff;
+    border-radius: 10px;
+    height: 250px;
+    padding:30px;
+
+}
+
+#wrap .container .main .bannerArea ul {
+    padding-top:30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#wrap .container .main .bannerArea h2 {
+    margin-bottom: 30px;
+    font-size:20px;
+}
+
+#wrap .container .main .bannerArea ul li {
+    width:25%;
+}
+
+#wrap .container .main .bannerArea ul li strong{
+    display: block;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+#wrap .container .main .bannerArea ul li a {
+    display: block;
+}
+
+#wrap .container .main .bannerArea ul li a strong i {
+    display: inline-block;
+    width:50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50px;
+    font-size: 25px;
+    background-color: #e5e5e5;
+    color: #727272;
+
+}
+
+#wrap .container .main .bannerArea ul li a span {
+    display: block;
+    text-align: center;
+}
+
+#wrap .container .main .bannerArea ul li a:hover strong i {
+    background-color: #00a0e9;
+    color:#fff;
+}
+
+#wrap .container .main .customerArea {
+    float: left;
+    margin-left:2%;
+    width:38%;
+    background: #fff url(/images/COMMON/customer.png) no-repeat right center;
+    border-radius: 10px;
+    height: 250px;
+    padding:30px;
+}
+
+#wrap .container .main .customerArea h2 {
+    margin-bottom: 30px;
+    font-size:20px;
+}
+
+#wrap .container .main .customerArea p.tel{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+#wrap .container .main .customerArea p.etc span{
+    display: inline-block;
+    margin-right: 15px;
+}
+
+#wrap .container .main .customerArea p.etc span a:hover {
+    text-decoration: underline;
+}
+
+#wrap .container .main .customerArea p.btn{
+    margin-top:25px;
+}
+
+#wrap .container .main .customerArea p.btn a {
+    display: inline-block;
+    height: 33px;
+    line-height: 30px;
+    border:1px solid #d7d5d2;
+    padding:0 20px;
+    margin-right: 3px;
+    border-radius: 3px;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+#wrap .container .main .customerArea p.btn a:hover {
+    border-color: #000;
+    background-color: #f5f5f5;
+}
+
+#wrap .container .main .rightArea {
+    float: right;
+    width:20%;
+    height: 735px;
+    background-color: #fff;
+    padding:25px 30px;
+    border-radius: 10px;
+
+}
+
+#wrap .container .main .rightArea .infoArea {
+    padding-bottom: 40px;
+    border-bottom: 1px solid #eee;
+}
+
+#wrap .container .main .rightArea .infoArea .photo {
+    text-align: center;
+    opacity: 0.5;
+}
+
+#wrap .container .main .rightArea .infoArea .item{
+    margin-top:20px;
+}
+
+#wrap .container .main .rightArea .infoArea .item span{
+    display: block;
+    text-align: center;
+}
+
+#wrap .container .main .rightArea .infoArea .btn {
+    text-align: center;
+    margin-top:20px;
+}
+
+#wrap .container .main .rightArea .infoArea .btn a {
+    display: inline-block;
+    height: 30px;
+    line-height: 30px;
+    padding:0 20px;
+    margin:0 3px;
+}
+
+#wrap .container .main .rightArea .infoArea .btn a.modify {
+    border:1px solid #eee;
+}
+#wrap .container .main .rightArea .infoArea .btn a.logout {
+    background-color: #333;
+    color: #fff;
+}
+
+#wrap .container .main .rightArea .printInfo {
+    padding:40px 15px;
+}
+
+#wrap .container .main .rightArea .printInfo h2{
+    margin-bottom: 30px;
+    font-size:20px;
+    font-weight: 500;
+}
+
+#wrap .container .main .rightArea .printInfo dl {
+    margin-bottom: 40px;
+}
+
+#wrap .container .main .rightArea .printInfo dl dt {
+    color:#00a0e9;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+#wrap .container .main .rightArea .printInfo dl dd {
+    line-height: 180%;
+}
+
+#wrap .container .main .rightArea .printInfo dl dd p strong {
+   font-weight: 500;
+}
+
+#wrap .container .main .rightArea .printInfo a.btn {
+    display: block;
+    height: 40px;
+    line-height: 40px;
+    background-color: #00a0e9;
+    color:#fff;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+@media all and (max-width:1580px){
+    #wrap .container .main .rightArea .infoArea .btn a {
+        padding:0 10px;
+        margin:0 2px;
+    }
+}
+
+@media all and (max-width:1370px){
+    #wrap .container .main .rightArea {
+        padding:20px;
+    
+    }
+}
+
+/* 서브 */
+#wrap .container .sub a.ic_layer_open{
+    position: fixed;
+    display: block;
+    width:40px;
+    height: 40px;
+    background-color: #0b4e95;
+    color:#fff;
+    border-radius: 5px;
+    right:20px;
+    top:80px;
+    font-size: 30px;
+    text-align: center;
+    padding-top:7px;
+    z-index: 9999999999;
+}
+
+#wrap .container .sub a.ic_layer_close{
+    position: fixed;
+    display: block;
+    width:40px;
+    height: 40px;
+    background-color: #0b4e95;
+    color:#fff;
+    border-radius: 5px;
+    right:20px;
+    top:80px;
+    font-size: 30px;
+    text-align: center;
+    padding-top:7px;
+    z-index: 9999999999;
+}
+
+#wrap .container .sub .layerListArea{
+    position: fixed;
+    right:20px;
+    top:110px;
+    width:230px;
+    padding:20px;
+    background-color: #fff;
+    border-radius: 10px;
+    z-index: 99999999;
+    box-shadow: 0 5px 5px rgba(0,0,0,0.10), 6px 6px 6px rgba(0,0,0,0.10);
+    border:1px solid #ccc;
+}
+
+#wrap .container .sub .layerListArea .btn {
+
+}
+
+#wrap .container .sub .layerListArea .btn a {
+    display: block;
+    height: 35px;
+    line-height: 35px;
+    border:1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    padding-left:20px;
+    font-size: 14px;
+}
+
+#wrap .container .sub .layerListArea .btn a i{
+    padding-right: 5px;
+}
+#wrap .container .sub .layerListArea .btn a:hover{
+    border-color: #ccc;
+    background-color: #f5f5f5;
+}
+
+#wrap .container .sub .layerListArea .list {
+    margin-top:20px;
+}
+
+#wrap .container .sub .layerListArea .list h2{
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+#wrap .container .sub .layerListArea .list ul{
+    overflow: hidden;
+}
+#wrap .container .sub .layerListArea .list ul li {
+    margin-bottom: 5px;
+    border:1px solid #ddd;
+    height: 32px;
+    line-height: 30px;
+    padding-left:15px;
+    position: relative;
+    cursor: pointer;
+}
+
+#wrap .container .sub .layerListArea .list ul li:hover{
+    background-color: #f5f5f5;
+    border-color: #ccc;
+}
+
+#wrap .container .sub .layerListArea .list ul li.active{
+    border-color: #00a0e9;
+}
+
+#wrap .container .sub .layerListArea .list ul li p{
+    position: absolute;
+    right:10px;
+    top:0;
+    height: 30px;
+}
+#wrap .container .sub .layerListArea .list ul li p a {
+    display: inline-block;
+    font-size: 14px;
+}
+
+#wrap .container .sub .layerListArea .list ul li p a.active{
+    color:#00a0e9;
+}
+
+#wrap .container .sub .layerListArea .list .tip {
+    margin-top:10px;
+}
+
+@charset "utf-8";
+
+@font-face {
+    font-family: 'IBMPlexSansKR-Regular';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-07@1.0/IBMPlexSansKR-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+/* base */
+
+*, *::before, *::after{-webkit-box-sizing:inherit;box-sizing:inherit;}
+
+*{margin:0; padding:0; font-family:'IBMPlexSansKR-Regular', sans-serif; font-weight: 100; -webkit-text-size-adjust:none; }
+
+html { overflow:hidden;  box-sizing:border-box; -webkit-box-sizing:border-box;overflow-y:scroll; overflow-x:auto;}
+body {  background: #f5f5f5;  }
+
+body, div, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, pre, form, fieldset, textarea, p, th, td { padding:0; margin:0;}
+ol, ul, li, dl, dt, dd { list-style:none;}
+h1, h2, h3, h4, h5, h6 {font-weight:normal;	font-size:100%;}
+form, fieldset, img {border:0;}
+address, caption, em {font-weight:normal; font-style:normal;} 
+legend, caption {display:none;}
+
+table{width:100%;border-collapse:collapse;border-spacing:0;table-layout:fixed;word-break:break-all;}
+table th, table td{vertical-align:middle;}
+
+
+
+img,input,label{vertical-align:middle;}
+textarea {border:1px solid #dcdcdc; color:#464646; font-size:1.4rem; line-height:18px; padding:5px; overflow-y:auto; resize:none;}
+
+button:focus {outline:none; }
+input:focus {outline:none; }
+textarea:focus {outline:none; }
+
+
+*, *::before, *::after{-webkit-box-sizing:inherit;box-sizing:inherit;}
+
+.clear { clear:both; }
+
+
+
+a { text-decoration: none; color:inherit; }
+a:hover {  text-decoration: none; color:inherit;}
+
+input, textarea, button { border-radius: 0; -webkit-border-radius: 0; -moz-border-radius: 0; }
+
+input { height:25px; line-height:25px; border: 1px solid #dcdcdc; padding:0 2%; -webkit-border-radius: 0;  }
+
+select {height:25px; line-height: 25px; border: 1px solid #dcdcdc; vertical-align:middle; padding:0 2%; -webkit-border-radius: 0; }
+textarea { border: 1px solid #dcdcdc;padding:2%; -webkit-border-radius: 0;}
+button { height: 35px; line-height: 35px; border:0; cursor: pointer;}
+
+input[type="checkbox"] { border:1px solid #ccc; }
+
+input::-webkit-input-placeholder { color:#c3c3c3;  }
+input:-ms-input-placeholder { color:#c3c3c3; }
+
+/* 기타 */
+.mt50 { margin-top:50px !important;}
+.mt40 { margin-top:40px !important;}
+.mt30 { margin-top:30px !important;}
+.mt20 { margin-top:20px !important;}
+.mt10 { margin-top:20px !important;}
+
+
+@media (max-width: 960px){
+	.loginBox1 {
+		margin-right: 30px;
+	}
+}
+@media (max-width: 840px){
+	.entrance_middle {
+		flex-wrap: wrap;
+	}
+	.loginBox1 {
+		margin:0;
+		margin-bottom: 30px;
+	}
+	
+}
+@media (max-width: 500px){
+	.loginArea{width: 100%;padding: 20px;}
+	.loginBox{width:100%;padding:50px 30px 30px;height:100%;}
+	.loginBox h2 strong{font-size: 25px;}
+}
+@media (max-width: 400px){
+	.loginBox{padding: 20px;}
+	.loginBox h1{margin-bottom:30px;height:50px;}
+	.loginBox h1 img{height:100%;object-fit: contain;}
+	.loginBox h2{margin:0;}
+	.loginBox h2 strong{font-size: 7.1429vw;display:none;}
+	
+}

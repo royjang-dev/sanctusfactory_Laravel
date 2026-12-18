@@ -308,7 +308,43 @@ class LegacyImport extends Command
                 ]);
             }
         }
+        $this->importHomeBlocks();
+
         $this->line('content_blocks: '.DB::table('content_blocks')->count());
+    }
+
+    /** Home page intro (g5_shop_content), its 3 feature cards (use1..3) and the summary box (g5_shop_article). */
+    private function importHomeBlocks(): void
+    {
+        $block = fn (array $data) => DB::table('content_blocks')->insert($data + [
+            'is_visible' => true, 'created_at' => now(), 'updated_at' => now(),
+        ]);
+
+        if ($c = $this->old->table('g5_shop_content')->orderBy('id')->first()) {
+            $block([
+                'collection' => 'home_intro', 'title' => $this->str($c->title),
+                'subtitle1' => $this->str($c->title1), 'subtitle2' => $this->str($c->title2), 'subtitle3' => $this->str($c->title3),
+                'image' => $this->path($c->img), 'link' => $this->str($c->link), 'content' => $this->str($c->content),
+                'legacy_table' => 'g5_shop_content', 'legacy_id' => $c->id,
+            ]);
+            for ($i = 1; $i <= 3; $i++) {
+                $block([
+                    'collection' => 'home_features', 'title' => $this->str($c->{"txt$i"}),
+                    'image' => $this->path($c->{"img$i"}), 'link' => $this->str($c->{"url$i"}),
+                    'content' => $this->str($c->{"description$i"}), 'sort_order' => $i,
+                    'is_visible' => (bool) $c->{"use$i"},
+                ]);
+            }
+        }
+
+        if ($a = $this->old->table('g5_shop_article')->orderBy('id')->first()) {
+            $block([
+                'collection' => 'home_summary', 'title' => $this->str($a->title),
+                'subtitle1' => $this->str($a->title1), 'subtitle2' => $this->str($a->title2), 'subtitle3' => $this->str($a->title3),
+                'image' => $this->path($a->img), 'link' => $this->str($a->link), 'content' => $this->str($a->content),
+                'legacy_table' => 'g5_shop_article', 'legacy_id' => $a->id,
+            ]);
+        }
     }
 
     private function importBoards(): void
@@ -417,7 +453,12 @@ class LegacyImport extends Command
                 'alt' => $this->str($bn->bn_alt),
                 'image' => "banner/{$bn->bn_id}", // Youngcart stores banner images as data/banner/<id>
                 'url' => $this->str($bn->bn_url),
-                'position' => $this->str($bn->bn_position),
+                'position' => $bn->bn_position === '테마2' ? 'home' : $this->str($bn->bn_position),
+                'caption1' => $this->str($bn->bn_text1),
+                'caption2' => $this->str($bn->bn_text2),
+                'caption3' => $this->str($bn->bn_text3),
+                'caption4' => $this->str($bn->bn_text4),
+                'caption5' => $this->str($bn->bn_text5),
                 'device' => $bn->bn_device ?: 'both',
                 'new_window' => (bool) $bn->bn_new_win,
                 'starts_at' => $this->date($bn->bn_begin_time),

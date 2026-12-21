@@ -81,3 +81,7 @@ default for everyone, edit the `theme` setting in the admin (Site > Settings) to
 Modern views live in `resources/views/modern/...` and override the classic view with the same name; pages that
 haven't been redesigned fall back to the classic view. CSS/JS are built with Vite (`npm install && npm run build`).
 `public/build` is committed because Gabia web hosting can't run Node.
+
+The modern home banner shows the banner photos as a 3D point-cloud "hologram" (`resources/js/hologram.js`, plain
+WebGL, no libraries). Visitors can switch to the normal photos with the "Photo view" button; browsers without WebGL
+and visitors who prefer reduced motion get the photo slider automatically.

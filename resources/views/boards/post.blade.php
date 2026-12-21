@@ -47,7 +47,12 @@
 			@endforeach
 		</div>
 		@endif
+		@if ($videoId = $post->youtubeId())
+		<div style="position:relative;padding-top:56.25%;margin-bottom:20px"><iframe src="https://www.youtube-nocookie.com/embed/{{ $videoId }}" title="{{ $post->title }}" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+		@endif
+		@unless ($videoId && trim(strip_tags((string) $post->content)) === $videoId)
 		<div id="bo_v_con">{!! $post->content !!}</div>
+		@endunless
 	</section>
 	@if ($post->link1 || $post->link2)
 	<section id="bo_v_link">

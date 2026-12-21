@@ -50,11 +50,28 @@ class Post extends Model
         if (preg_match('/<img[^>]+src=["\']([^"\']+)["\']/i', (string) $this->content, $m)) {
             return html_entity_decode($m[1]);
         }
-        $haystack = $this->content.' '.$this->link1.' '.$this->link2;
-        if (preg_match('#(?:youtube\.com/(?:embed/|watch\?v=)|youtu\.be/)([\w-]{11})#', $haystack, $m)) {
-            return "https://img.youtube.com/vi/{$m[1]}/hqdefault.jpg";
+        if ($id = $this->youtubeId()) {
+            return "https://img.youtube.com/vi/{$id}/hqdefault.jpg";
         }
 
         return $fallback ? '/img/no_img.png' : null;
+    }
+
+    /**
+     * YouTube video id for video posts. The old uaim_youtube skin stored just
+     * the bare 11-character id in the content; also accept full YouTube URLs.
+     */
+    public function youtubeId(): ?string
+    {
+        $content = trim(strip_tags((string) $this->content));
+        if ($this->board?->skin === 'uaim_youtube' && preg_match('/^[\w-]{11}$/', $content)) {
+            return $content;
+        }
+        $haystack = $this->content.' '.$this->link1.' '.$this->link2;
+        if (preg_match('#(?:youtube(?:-nocookie)?\.com/(?:embed/|shorts/|watch\?(?:.*&)?v=)|youtu\.be/)([\w-]{11})#', $haystack, $m)) {
+            return $m[1];
+        }
+
+        return null;
     }
 }

@@ -32,6 +32,7 @@ class BoardController extends Controller
             ->when($category, fn ($q) => $q->where('category', $category))
             ->orderByDesc('is_notice')->orderByDesc('published_at')->orderByDesc('id')
             ->paginate($board->per_page ?: 15)->withQueryString();
+        $posts->getCollection()->each->setRelation('board', $board);
 
         [$title, $nav] = self::META[$board->slug] ?? [$board->name, ''];
         if ($board->slug === 'project' && $category) {
@@ -57,6 +58,7 @@ class BoardController extends Controller
             $request->session()->put($key, true);
         }
 
+        $post->setRelation('board', $board);
         $files = $post->attachments;
         $siblings = $board->posts()->whereNull('parent_id')->select('id', 'title', 'published_at');
         [$title, $nav] = self::META[$board->slug] ?? [$board->name, ''];

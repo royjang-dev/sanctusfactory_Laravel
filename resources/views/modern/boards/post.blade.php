@@ -21,7 +21,15 @@
 	</div>
 	@endif
 
+	@if ($videoId = $post->youtubeId())
+	<div class="mt-8 aspect-video overflow-hidden rounded-xl bg-black shadow-lg">
+		<iframe src="https://www.youtube-nocookie.com/embed/{{ $videoId }}?rel=0" title="{{ $post->title }}" class="h-full w-full" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+	</div>
+	<p class="mt-3 text-sm"><a href="https://www.youtube.com/watch?v={{ $videoId }}" target="_blank" rel="noopener" class="link-arrow">Watch on YouTube <span aria-hidden="true">↗</span></a></p>
+	@endif
+	@unless ($videoId && trim(strip_tags((string) $post->content)) === $videoId)
 	<div class="rich mt-8">{!! $post->content !!}</div>
+	@endunless
 
 	@if ($post->link1 || $post->link2 || $files->count() > $images->count())
 	<aside class="mt-10 space-y-2 rounded-xl bg-mist p-5 text-sm">

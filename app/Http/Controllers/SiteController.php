@@ -114,8 +114,11 @@ class SiteController extends Controller
         [$slug, $subTitle] = self::RESEARCH_PAGES[$page];
 
         // These two pages carry their own "fl_right" wrapper inside the HTML, like the old site.
+        $html = $this->html($slug);
+
         return view('site.page', [
-            'title' => 'Research', 'subTitle' => $subTitle, 'nav' => "research.$page", 'html' => $this->html($slug), 'wrap' => false,
+            'title' => 'Research', 'subTitle' => $subTitle, 'nav' => "research.$page", 'html' => $html, 'wrap' => false,
+            'software' => $page === 'software' ? \App\Support\SoftwareHtmlParser::parse($html) : [],
         ]);
     }
 

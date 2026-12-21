@@ -12,13 +12,16 @@
 @section('content')
 {{-- Banner slider --}}
 @if ($banners->isNotEmpty())
-<section data-slider class="relative h-[62vh] min-h-[420px] max-h-[720px] overflow-hidden bg-navy-900" aria-roledescription="carousel">
+<section data-slider data-holo-section class="holo relative h-[62vh] min-h-[420px] max-h-[720px] overflow-hidden bg-navy-900" aria-roledescription="carousel">
+	{{-- 3D hologram of the banner photos (resources/js/hologram.js); hidden until WebGL starts. --}}
+	<div class="holo-bg pointer-events-none absolute inset-0" aria-hidden="true"></div>
+	<canvas data-holo class="holo-canvas pointer-events-none absolute inset-0 h-full w-full" aria-hidden="true"></canvas>
 	@foreach ($banners as $banner)
 	<div data-slide class="absolute inset-0 transition-opacity duration-1000 {{ $loop->first ? 'opacity-100' : 'opacity-0' }}">
-		<img src="{{ upload_url($banner->image) }}" alt="{{ $banner->alt }}" class="h-full w-full object-cover" @unless ($loop->first) loading="lazy" @endunless>
-		<div class="absolute inset-0 bg-gradient-to-t from-navy-900/75 via-navy-900/30 to-navy-900/20"></div>
+		<img src="{{ upload_url($banner->image) }}" alt="{{ $banner->alt }}" class="holo-photo h-full w-full object-cover" @unless ($loop->first) loading="lazy" @endunless>
+		<div class="holo-shade absolute inset-0 bg-gradient-to-t from-navy-900/75 via-navy-900/30 to-navy-900/20"></div>
 		@if ($banner->caption1 || $banner->caption2 || $banner->caption3)
-		<div class="container-x absolute inset-x-0 bottom-0 pb-20 text-center sm:pb-24">
+		<div class="holo-caption container-x absolute inset-x-0 bottom-0 pb-20 text-center sm:pb-24">
 			@if ($banner->caption1)<p class="mx-auto max-w-4xl text-3xl font-bold leading-tight tracking-tight text-white drop-shadow sm:text-5xl">{{ $banner->caption1 }}</p>@endif
 			@if ($banner->caption2)<p class="mt-3 text-lg font-semibold text-white/90 sm:text-2xl">{{ $banner->caption2 }}</p>@endif
 			@php($lines = array_filter([$banner->caption3, $banner->caption4, $banner->caption5]))
@@ -36,6 +39,10 @@
 	</button>
 	<div data-dots class="absolute inset-x-0 bottom-8 flex justify-center gap-2"></div>
 	@endif
+	<button type="button" data-holo-toggle aria-pressed="true" class="hidden absolute right-4 top-4 z-10 items-center gap-2 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white/90 backdrop-blur transition hover:bg-white/25 sm:right-8 sm:top-6 [&:not(.hidden)]:inline-flex">
+		<svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="1.8" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15.75l5.16-5.16a2.25 2.25 0 013.18 0l5.16 5.16m-1.5-1.5l1.41-1.41a2.25 2.25 0 013.18 0l2.91 2.91M3.75 21h16.5A1.5 1.5 0 0021.75 19.5V4.5A1.5 1.5 0 0020.25 3H3.75A1.5 1.5 0 002.25 4.5v15A1.5 1.5 0 003.75 21z"/></svg>
+		<span data-holo-label>Photo view</span>
+	</button>
 </section>
 @endif
 
@@ -98,7 +105,7 @@
 			<li class="reveal" style="transition-delay: {{ ($loop->index % 4) * 70 }}ms">
 				<a href="{{ route('boards.post', [$post->board, $post]) }}" class="card group flex h-full flex-col overflow-hidden">
 					<div class="relative aspect-[4/3] overflow-hidden">
-						@include('partials.modern.thumb', ['url' => $post->thumbnailUrl(false)])
+						@include('partials.modern.thumb', ['url' => $post->thumbnailUrl(false), 'alt' => $post->title])
 					</div>
 					<div class="flex flex-1 flex-col p-5">
 						<div class="flex items-center gap-2 text-xs">

@@ -69,6 +69,33 @@
 
 @layer components {
     [data-header].is-scrolled { @apply shadow-[0_6px_24px_-12px_rgba(0,36,64,0.25)]; }
+    /* Home banner hologram: photos give way to the WebGL point cloud. */
+    .holo .holo-canvas, .holo .holo-bg { opacity: 0; transition: opacity 1s ease; }
+    .holo.holo-active .holo-canvas, .holo.holo-active .holo-bg { opacity: 1; }
+    .holo .holo-photo { transition: opacity 1s ease; }
+    .holo.holo-active .holo-photo { opacity: 0; }
+    .holo.holo-active .holo-shade { background: linear-gradient(to top, rgb(0 36 64 / .85), transparent 45%); }
+    @media (min-width: 1024px) {
+        .holo.holo-active .holo-caption { top: 0; padding-bottom: 0 !important; display: flex; flex-direction: column; justify-content: center; text-align: left !important; }
+        .holo.holo-active .holo-caption > p { margin-left: 0 !important; margin-right: 0 !important; max-width: 34% !important; }
+        .holo.holo-active .holo-caption > p:first-child { font-size: 2.5rem !important; }
+        .holo.holo-active .holo-shade { background: linear-gradient(to right, rgb(0 36 64 / .6), transparent 45%); }
+    }
+    .holo-bg {
+        background:
+            radial-gradient(ellipse 60% 70% at 50% 45%, rgb(56 98 190 / .35), transparent 70%),
+            radial-gradient(ellipse 40% 50% at 80% 20%, rgb(130 90 230 / .18), transparent 70%),
+            linear-gradient(180deg, #021a33, #002440 60%, #031428);
+    }
+    .holo-bg::after {
+        content: ""; position: absolute; inset: 0;
+        background: repeating-linear-gradient(0deg, rgb(255 255 255 / .025) 0 1px, transparent 1px 4px);
+    }
+
+    /* Thumbnails (partials/modern/thumb): placeholder only when empty or broken. */
+    [data-thumb] .thumb-ph { display: none; }
+    [data-thumb][data-empty] .thumb-ph { display: flex; }
+    [data-thumb][data-empty] .thumb-img { display: none; }
     [data-dots] button { @apply h-2 w-2 rounded-full bg-white/50 transition-all; }
     [data-dots] button.is-active { @apply w-7 bg-white; }
 }

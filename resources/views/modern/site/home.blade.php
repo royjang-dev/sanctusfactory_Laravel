@@ -19,15 +19,21 @@
 		['title' => 'Multimodal LLM', 'short' => 'Multimodal LLM', 'img' => '/img/topics/multimodal-llm.svg', 'dot' => 'bg-aim-blue', 'bg' => 'bg-[#e8f1fa]', 'text' => 'Large language models that see, hear and read, reasoning across every modality.'],
 		['title' => 'Physical AI', 'short' => 'Physical AI', 'img' => '/img/topics/physical-ai.svg', 'dot' => 'bg-aim-red', 'bg' => 'bg-[#fbeeee]', 'text' => 'Robots that understand instructions and act in the real world, from LLMs to control.'],
 	];
+	// Prefer real figures from the lab's papers (public/img/topics/*.jpg); the drawn .svg is the fallback.
+	foreach ($topics as &$t) {
+		$jpg = preg_replace('/\.svg$/', '.jpg', $t['img']);
+		if (is_file(public_path($jpg))) { $t['img'] = $jpg; $t['photo'] = true; }
+	}
+	unset($t);
 @endphp
 <section data-slider data-aim class="relative overflow-hidden bg-gradient-to-b from-brand-50 via-white to-white" aria-roledescription="carousel">
-	<div class="container-x grid items-center gap-8 py-8 lg:grid-cols-[minmax(0,0.68fr)_minmax(0,1.32fr)] lg:gap-12 lg:py-10">
+	<div class="mx-auto grid w-full max-w-[1600px] items-center gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[minmax(0,0.5fr)_minmax(0,1.5fr)] lg:gap-10 lg:py-10">
 		<div class="reveal is-visible">
 			<p class="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-ink shadow-sm ring-1 ring-brand-100">
 				<span class="flex gap-1" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-aim-red"></span><span class="h-2 w-2 rounded-full bg-aim-green"></span><span class="h-2 w-2 rounded-full bg-aim-blue"></span></span>
 				KAIST · School of Electrical Engineering
 			</p>
-			<h1 class="mt-5 text-3xl font-bold leading-[1.12] tracking-tight sm:text-4xl xl:text-[2.75rem]">{{ $lead?->caption1 ?: 'Artificial Intelligence & Machine Learning Lab.' }}</h1>
+			<h1 class="mt-5 text-3xl font-bold leading-[1.12] tracking-tight sm:text-4xl xl:text-[2.6rem]">{{ $lead?->caption1 ?: 'Artificial Intelligence & Machine Learning Lab.' }}</h1>
 			@if ($lead?->caption3)<p class="mt-4 max-w-xl text-[16px] leading-relaxed text-[#4c5a48]">{{ ucfirst($lead->caption3) }}</p>@endif
 			@if ($lead?->caption2)<p class="mt-3 inline-flex items-center gap-2 text-[14px] font-semibold text-brand-600"><span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-500 opacity-60 motion-reduce:hidden"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-brand-500"></span></span>{{ $lead->caption2 }}</p>@endif
 			<div class="mt-6 flex flex-wrap gap-3">
@@ -48,7 +54,7 @@
 
 			<div class="relative">
 				<div class="aim-lock is-aiming pointer-events-none absolute inset-0 z-10" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
-				<div class="relative aspect-[2/1] overflow-hidden rounded-2xl bg-white shadow-[0_30px_60px_-30px_rgba(0,30,0,0.4)] ring-1 ring-black/5">
+				<div class="relative aspect-[2.15/1] overflow-hidden rounded-2xl bg-white shadow-[0_30px_60px_-30px_rgba(0,30,0,0.4)] ring-1 ring-black/5">
 					@foreach ($banners as $banner)
 					<div data-slide class="absolute inset-0 transition-opacity duration-1000 {{ $loop->first ? 'opacity-100' : 'opacity-0' }}">
 						@include('partials.modern.thumb', ['url' => upload_url($banner->image), 'alt' => $banner->alt ?: 'U-AIM lab members', 'trim' => true])
@@ -102,7 +108,13 @@
 			@foreach ($topics as $t)
 			<li class="reveal" style="transition-delay: {{ $loop->index * 90 }}ms">
 				<a href="{{ route('research.index') }}" class="group flex h-full flex-col overflow-hidden rounded-xl bg-white ring-1 ring-slate-200/80 transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-24px_rgba(0,30,0,0.35)] hover:ring-brand-200">
-					<div class="aspect-[16/10] overflow-hidden {{ $t['bg'] }}"><img src="{{ $t['img'] }}" alt="" class="mx-auto h-full w-auto transition duration-700 group-hover:scale-[1.04]" loading="lazy"></div>
+					<div class="relative aspect-[16/10] overflow-hidden {{ $t['bg'] }}">
+						@if (! empty($t['photo']))
+						@include('partials.modern.thumb', ['url' => $t['img'], 'alt' => $t['title']])
+						@else
+						<img src="{{ $t['img'] }}" alt="" class="mx-auto h-full w-auto transition duration-700 group-hover:scale-[1.04]" loading="lazy">
+						@endif
+					</div>
 					<div class="p-5">
 						<h4 class="flex items-start gap-2 text-[15.5px] font-bold leading-snug group-hover:text-brand-600"><span class="mt-1.5 h-2 w-2 shrink-0 rounded-full {{ $t['dot'] }}" aria-hidden="true"></span>{{ $t['title'] }}</h4>
 						<p class="mt-2 text-[13.5px] leading-relaxed">{{ $t['text'] }}</p>
@@ -119,8 +131,7 @@
 <section class="bg-mist py-12 lg:py-16">
 	<div class="container-x">
 		<div class="reveal text-center">
-			<p class="eyebrow">Research Focus</p>
-			<h2 class="section-title mt-4">What we're working on</h2>
+						<h2 class="section-title">What we're working on</h2>
 		</div>
 		<ul class="mt-8 grid gap-6 md:grid-cols-3">
 			@foreach ($features as $f)
@@ -146,8 +157,7 @@
 <section class="border-t border-slate-200/70 bg-white py-12 lg:py-16">
 	<div class="container-x">
 		<div class="reveal flex flex-col items-center text-center">
-			<p class="eyebrow">Latest</p>
-			<h2 class="section-title mt-4">News</h2>
+						<h2 class="section-title">News</h2>
 		</div>
 		<ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
 			@foreach ($newsItems as $post)
@@ -178,8 +188,7 @@
 <section class="bg-white py-12 lg:py-16">
 	<div class="container-x">
 		<div class="reveal text-center">
-			<p class="eyebrow">Centers</p>
-			<h2 class="section-title mt-4">Research Centers under U-AIM</h2>
+						<h2 class="section-title">Research Centers under U-AIM</h2>
 		</div>
 		<ul class="mt-8 grid grid-cols-2 gap-5 lg:grid-cols-4 lg:gap-6">
 			@foreach ($centers as $center)

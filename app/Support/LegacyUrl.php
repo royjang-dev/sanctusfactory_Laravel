@@ -60,7 +60,8 @@ class LegacyUrl
             return route('home', absolute: false);
         }
         $path = preg_replace('#^/u-aim(?=/)#', '', $path); // the old /u-aim/ copy served the same pages
-        $file = basename($path);
+        $file = substr($path, strrpos($path, '/') + 1); // not basename(): it treats \ as a separator on Windows
+        $atRoot = substr_count($path, '/') === 1;
 
         if ($path === '/' || $path === '/index.php') {
             return '/';
@@ -103,7 +104,7 @@ class LegacyUrl
             return route('pages.show', $query['co_id'], false);
         }
 
-        if (isset(self::PAGES[$file]) && dirname($path) === '/') {
+        if (isset(self::PAGES[$file]) && $atRoot) {
             [$name, $params] = self::PAGES[$file];
             if ($file === 'publications_01.php') {
                 $params += array_filter(['type' => $query['type'] ?? null, 'tag' => $query['tag'] ?? null]);

@@ -82,6 +82,6 @@ Modern views live in `resources/views/modern/...` and override the classic view 
 haven't been redesigned fall back to the classic view. CSS/JS are built with Vite (`npm install && npm run build`).
 `public/build` is committed because Gabia web hosting can't run Node.
 
-The modern home banner shows the banner photos inside the U-AIM target rings (the logo's red/green/blue), with
+The modern home banner shows the banner photos large, with
 "lock-on" corners on each new photo. The three Research Topics images on the home page are our own SVG drawings in
 `public/img/topics/` (no licensing concerns); replace a file there to change one.

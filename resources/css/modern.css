@@ -41,13 +41,13 @@
     .container-x { @apply mx-auto w-full max-w-[1300px] px-5 sm:px-8; }
     .eyebrow { @apply inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-600; }
     .eyebrow::before { content: ''; @apply h-px w-6 bg-brand-500; }
-    .section-title { @apply text-3xl font-bold sm:text-[2.5rem] sm:leading-tight; }
+    .section-title { @apply text-2xl font-bold sm:text-[2rem] sm:leading-tight; }
     .more-btn { @apply inline-flex items-center gap-2 rounded-full border-2 border-brand-500 px-5 py-2 text-[13.5px] font-semibold text-brand-600 transition hover:bg-brand-50; }
     .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 transition-all hover:gap-2.5; }
-    .card { @apply rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-[0_18px_40px_-18px_rgba(0,30,0,0.25)]; }
+    .card { @apply rounded-xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-[0_18px_40px_-18px_rgba(0,30,0,0.25)]; }
     .chip { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-semibold; }
     .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600; }
-    .page-title { @apply border-b-2 border-ink pb-4 text-2xl font-bold sm:text-[1.75rem]; }
+    .page-title { @apply border-b border-slate-200 pb-3 text-2xl font-bold; }
 
     /* Scroll reveal (see modern.js). */
     .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
@@ -73,24 +73,18 @@
 
 @layer components {
     [data-header].is-scrolled { @apply shadow-[0_6px_24px_-12px_rgba(0,30,0,0.18)]; }
-    /* Home banner: U-AIM target rings behind the photo, and "lock-on" corners on each new slide. */
-    .aim-rings circle { transform-box: fill-box; transform-origin: center; }
-    .aim-spin { animation: aim-spin 80s linear infinite; }
-    .aim-spin-rev { animation: aim-spin 120s linear infinite reverse; }
-    @keyframes aim-spin { to { transform: rotate(360deg); } }
-    .aim-lock span { position: absolute; width: 34px; height: 34px; border-color: var(--color-brand-500); transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .7s; }
-    .aim-lock span:nth-child(1) { left: -14px; top: -14px; border-left-width: 3px; border-top-width: 3px; border-top-left-radius: 12px; }
-    .aim-lock span:nth-child(2) { right: -14px; top: -14px; border-right-width: 3px; border-top-width: 3px; border-top-right-radius: 12px; }
-    .aim-lock span:nth-child(3) { left: -14px; bottom: -14px; border-left-width: 3px; border-bottom-width: 3px; border-bottom-left-radius: 12px; }
-    .aim-lock span:nth-child(4) { right: -14px; bottom: -14px; border-right-width: 3px; border-bottom-width: 3px; border-bottom-right-radius: 12px; }
+    /* Home banner: "lock-on" corners on each new slide. */
+    .aim-lock span { position: absolute; width: 28px; height: 28px; border-color: var(--color-brand-500); transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .7s; }
+    .aim-lock span:nth-child(1) { left: -10px; top: -10px; border-left-width: 3px; border-top-width: 3px; border-top-left-radius: 12px; }
+    .aim-lock span:nth-child(2) { right: -10px; top: -10px; border-right-width: 3px; border-top-width: 3px; border-top-right-radius: 12px; }
+    .aim-lock span:nth-child(3) { left: -10px; bottom: -10px; border-left-width: 3px; border-bottom-width: 3px; border-bottom-left-radius: 12px; }
+    .aim-lock span:nth-child(4) { right: -10px; bottom: -10px; border-right-width: 3px; border-bottom-width: 3px; border-bottom-right-radius: 12px; }
     .aim-lock.is-aiming span { opacity: 0; }
     .aim-lock.is-aiming span:nth-child(1) { transform: translate(-22px, -22px); }
     .aim-lock.is-aiming span:nth-child(2) { transform: translate(22px, -22px); }
     .aim-lock.is-aiming span:nth-child(3) { transform: translate(-22px, 22px); }
     .aim-lock.is-aiming span:nth-child(4) { transform: translate(22px, 22px); }
-    .aim-float { animation: aim-float 6s ease-in-out infinite; }
-    @keyframes aim-float { 50% { transform: translateY(-8px); } }
-    @media (prefers-reduced-motion: reduce) { .aim-spin, .aim-spin-rev, .aim-float { animation: none; } .aim-lock span { transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .aim-lock span { transition: none; } }
 
     /* Thumbnails (partials/modern/thumb): placeholder only when empty or broken. */
     [data-thumb] .thumb-ph { display: none; }

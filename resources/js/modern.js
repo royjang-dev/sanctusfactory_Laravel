@@ -93,3 +93,35 @@ document.querySelectorAll('[data-aim]').forEach((section) => {
         requestAnimationFrame(() => requestAnimationFrame(() => lock.classList.remove('is-aiming')));
     });
 });
+
+// Trim plain white/black bars that are part of a banner photo, so the photo itself fills the frame.
+const trimBars = (img) => {
+    const w = 200, h = Math.max(1, Math.round(200 * img.naturalHeight / img.naturalWidth));
+    const c = document.createElement('canvas');
+    c.width = w; c.height = h;
+    const ctx = c.getContext('2d', { willReadFrequently: true });
+    ctx.drawImage(img, 0, 0, w, h);
+    let d;
+    try { d = ctx.getImageData(0, 0, w, h).data; } catch (e) { return; }
+    const ref = [d[0], d[1], d[2]];
+    const plain = (x, y) => { const i = (y * w + x) * 4; return d[i + 3] < 20 || Math.abs(d[i] - ref[0]) + Math.abs(d[i + 1] - ref[1]) + Math.abs(d[i + 2] - ref[2]) < 36; };
+    const col = (x) => { for (let y = 0; y < h; y += 2) if (!plain(x, y)) return false; return true; };
+    const row = (y) => { for (let x = 0; x < w; x += 2) if (!plain(x, y)) return false; return true; };
+    let l = 0, r = w - 1, t = 0, b = h - 1;
+    while (l < r && col(l)) l++;
+    while (r > l && col(r)) r--;
+    while (t < b && row(t)) t++;
+    while (b > t && row(b)) b--;
+    if (l + (w - 1 - r) + t + (h - 1 - b) < 4 || r - l < w * 0.3 || b - t < h * 0.3) return;
+    const sx = img.naturalWidth / w, sy = img.naturalHeight / h;
+    const out = document.createElement('canvas');
+    out.width = Math.round((r - l - 1) * sx);
+    out.height = Math.round((b - t - 1) * sy);
+    out.getContext('2d').drawImage(img, (l + 1) * sx, (t + 1) * sy, out.width, out.height, 0, 0, out.width, out.height);
+    const url = out.toDataURL('image/jpeg', 0.9);
+    img.closest('[data-thumb]')?.querySelectorAll('.thumb-img').forEach((el) => { el.src = url; });
+};
+document.querySelectorAll('img[data-trim]').forEach((img) => {
+    img.loading = 'eager';
+    if (img.complete && img.naturalWidth) trimBars(img); else img.addEventListener('load', () => trimBars(img), { once: true });
+});

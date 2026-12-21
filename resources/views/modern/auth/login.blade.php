@@ -1,7 +1,7 @@
 @extends('layouts.modern', ['title' => 'Member login'])
 
 @section('content')
-<section class="relative overflow-hidden bg-mist py-20">
+<section class="relative overflow-hidden bg-mist py-12">
 	
 	<div class="container-x relative">
 		<div class="mx-auto max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-xl sm:p-10">

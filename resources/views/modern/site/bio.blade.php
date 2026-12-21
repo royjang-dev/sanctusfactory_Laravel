@@ -9,7 +9,7 @@
 @endif
 
 @if ($sketches->isNotEmpty())
-<h2 class="section-title mt-16">Biosketch</h2>
+<h2 class="section-title mt-10">Biosketch</h2>
 <div class="mt-8 space-y-6">
 	@foreach ($sketches as $sketch)
 	<article class="card grid gap-6 p-6 md:grid-cols-[180px_minmax(0,1fr)]">
@@ -24,7 +24,7 @@
 @endif
 
 @if ($gallery->isNotEmpty())
-<h2 class="section-title mt-16">Gallery</h2>
+<h2 class="section-title mt-10">Gallery</h2>
 <ul class="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
 	@foreach ($gallery as $g)
 	<li>

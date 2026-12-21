@@ -12,22 +12,22 @@
 @section('content')
 <section class="relative overflow-hidden bg-brand-50">
 	{{-- U-AIM target rings, faint, on the right --}}
-	<svg class="pointer-events-none absolute -right-24 top-1/2 h-[480px] w-[480px] -translate-y-1/2" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+	<svg class="pointer-events-none absolute -right-24 top-1/2 h-[320px] w-[320px] -translate-y-1/2" viewBox="0 0 600 600" fill="none" aria-hidden="true">
 		<circle cx="300" cy="300" r="270" stroke="#c8161d" stroke-opacity=".12" stroke-width="22"/>
 		<circle cx="300" cy="300" r="180" stroke="#14a800" stroke-opacity=".16" stroke-width="22"/>
 		<circle cx="300" cy="300" r="80" fill="#0070c0" fill-opacity=".1"/>
 	</svg>
-	<div class="container-x relative flex min-h-[200px] flex-col justify-center py-14">
+	<div class="container-x relative flex min-h-[130px] flex-col justify-center py-8">
 		<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-[13px] text-slate-500">
 			<a href="{{ route('home') }}" class="hover:text-brand-600">Home</a>
 			@if ($section)<span aria-hidden="true">›</span><a href="{{ $section['url'] }}" class="hover:text-brand-600">{{ $section['label'] }}</a>@endif
 			@if ($pageTitle && $pageTitle !== $bannerTitle)<span aria-hidden="true">›</span><span class="text-ink">{{ $pageTitle }}</span>@endif
 		</nav>
-		<h1 class="mt-3 text-4xl font-bold tracking-tight sm:text-5xl">{{ $bannerTitle }}</h1>
+		<h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">{{ $bannerTitle }}</h1>
 	</div>
 </section>
 
-<div class="container-x py-14 lg:py-20 {{ $sideMenu ? 'grid gap-10 lg:grid-cols-[210px_minmax(0,1fr)] lg:gap-16' : '' }}">
+<div class="container-x py-10 lg:py-12 {{ $sideMenu ? 'grid gap-10 lg:grid-cols-[210px_minmax(0,1fr)] lg:gap-16' : '' }}">
 	@if ($sideMenu)
 	<aside class="lg:sticky lg:top-28 lg:self-start">
 		<ul class="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:gap-0 lg:overflow-visible lg:border-y lg:border-slate-200 lg:pb-0">

@@ -115,7 +115,7 @@
 
 <footer>
 	<div class="border-t border-brand-100 bg-mist">
-		<div class="container-x grid gap-10 py-16 sm:grid-cols-3 lg:grid-cols-[1.4fr_repeat(6,minmax(0,1fr))]">
+		<div class="container-x grid gap-8 py-10 sm:grid-cols-3 lg:grid-cols-[1.4fr_repeat(6,minmax(0,1fr))]">
 			<div class="sm:col-span-3 lg:col-span-1">
 				<img src="{{ $logo }}" alt="U-AIM" class="h-9 w-auto">
 				<p class="mt-4 max-w-xs text-[13.5px] leading-relaxed">Artificial Intelligence &amp; Machine Learning Lab at KAIST, led by Professor Chang D. Yoo.</p>
@@ -124,7 +124,7 @@
 			<div>
 				<a href="{{ $item['url'] }}" @if (! empty($item['external'])) target="_blank" rel="noopener" @endif class="text-[15px] font-semibold text-ink hover:text-brand-600">{{ $item['label'] }}</a>
 				@if (! empty($item['children']))
-				<ul class="mt-5 space-y-2.5 text-[13.5px]">
+				<ul class="mt-3 space-y-1.5 text-[13px]">
 					@foreach ($item['children'] as $child)
 					<li><a href="{{ $child['url'] }}" class="transition hover:text-brand-600">{{ $child['label'] }}</a></li>
 					@endforeach
@@ -135,7 +135,7 @@
 		</div>
 	</div>
 	<div class="border-t border-brand-100 bg-white text-[13px] text-slate-500">
-		<div class="container-x flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between">
+		<div class="container-x flex flex-col gap-4 py-5 md:flex-row md:items-center md:justify-between">
 			<div class="space-y-1.5">
 				<p>Address. LG Hall(N24) 2106, KAIST, 291 Daehak-ro, Yuseong-gu, Daejeon-si (34141), Korea <span class="mx-2 text-slate-300">|</span> TEL. 82-42-350-5470, 8070</p>
 				<p class="text-slate-400">Copyright © {{ date('Y') }} U-AIM Lab. All rights reserved.

@@ -83,29 +83,13 @@ if (videoDialog && typeof videoDialog.showModal === 'function') {
     });
 }
 
-// Home banner hologram (resources/js/hologram.js), loaded only where it's used.
-// Skipped for reduced motion or data saver; the photo slider is the fallback.
-const holoSection = document.querySelector('[data-holo-section]');
-const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
-if (holoSection && !calm) {
-    import('./hologram.js').then(({ startHologram }) => {
-        let holo = null;
-        try { holo = startHologram(holoSection); } catch (e) { holo = null; }
-        if (!holo) return;
-        const toggle = holoSection.querySelector('[data-holo-toggle]');
-        const set = (on) => {
-            holoSection.classList.toggle('holo-active', on);
-            on ? holo.start() : holo.stop();
-            if (toggle) {
-                toggle.setAttribute('aria-pressed', String(on));
-                toggle.querySelector('[data-holo-label]').textContent = on ? 'Photo view' : '3D view';
-            }
-            try { localStorage.setItem('uaim-holo', on ? '1' : '0'); } catch (e) { /* private mode */ }
-        };
-        let saved = null;
-        try { saved = localStorage.getItem('uaim-holo'); } catch (e) { /* private mode */ }
-        toggle?.classList.remove('hidden');
-        toggle?.addEventListener('click', () => set(!holoSection.classList.contains('holo-active')));
-        set(saved !== '0');
+// Home banner: replay the "lock-on" corners whenever a new photo comes in.
+document.querySelectorAll('[data-aim]').forEach((section) => {
+    const lock = section.querySelector('.aim-lock');
+    if (!lock) return;
+    setTimeout(() => lock.classList.remove('is-aiming'), 300);
+    section.addEventListener('slide', () => {
+        lock.classList.add('is-aiming');
+        requestAnimationFrame(() => requestAnimationFrame(() => lock.classList.remove('is-aiming')));
     });
-}
+});

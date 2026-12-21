@@ -57,6 +57,11 @@ class SiteController extends Controller
                 ->orderByDesc('published_at')->orderByDesc('id')->limit(6)->get(),
             'recentPubs' => Publication::with('tags')->where('is_visible', true)->where('section', 'major_conference')
                 ->orderByDesc('year')->orderByDesc('sort_order')->limit(6)->get(),
+            'stats' => [
+                'publications' => Publication::where('is_visible', true)->count(),
+                'members' => Person::where('is_visible', true)->where('status', 'member')->count(),
+                'alumni' => Person::where('is_visible', true)->where('status', 'alumni')->count(),
+            ],
         ]);
     }
 

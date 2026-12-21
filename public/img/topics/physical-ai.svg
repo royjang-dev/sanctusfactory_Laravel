@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fb7f2"/><stop offset="1" stop-color="#d9eefc"/></linearGradient>
+<linearGradient id="llm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2bc515"/><stop offset="1" stop-color="#0b6b00"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#001e00" flood-opacity=".14"/></filter>
+<clipPath id="f1"><rect x="0" y="0" width="200" height="140" rx="14"/></clipPath>
+</defs>
+<rect width="400" height="400" fill="#fbeeee"/>
+<rect x="0" y="292" width="400" height="108" fill="#f4dede"/>
+<rect x="0" y="288" width="400" height="8" fill="#e8c7c7"/>
+<g transform="translate(276 312)"><ellipse rx="70" ry="18" fill="#fff" stroke="#c8161d" stroke-width="5"/><ellipse rx="46" ry="11.5" fill="#fff" stroke="#14a800" stroke-width="5"/><ellipse rx="20" ry="5.5" fill="#0070c0"/></g>
+<path d="M262 214 C 266 250, 272 270, 276 296" fill="none" stroke="#001e00" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round" opacity=".4"/>
+<g filter="url(#sh)">
+<rect x="46" y="268" width="92" height="26" rx="10" fill="#001e00"/>
+<rect x="68" y="238" width="48" height="36" rx="9" fill="#2c3a2c"/>
+<line x1="92" y1="240" x2="158" y2="112" stroke="#cfdccf" stroke-width="32" stroke-linecap="round"/><line x1="92" y1="240" x2="158" y2="112" stroke="#fff" stroke-width="26" stroke-linecap="round"/><line x1="158" y1="112" x2="258" y2="140" stroke="#cfdccf" stroke-width="28" stroke-linecap="round"/><line x1="158" y1="112" x2="258" y2="140" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+<circle cx="92" cy="240" r="19" fill="#14a800"/><circle cx="92" cy="240" r="7" fill="#fff"/>
+<circle cx="158" cy="112" r="16" fill="#14a800"/><circle cx="158" cy="112" r="6" fill="#fff"/>
+<rect x="252" y="140" width="12" height="20" rx="4" fill="#2c3a2c"/>
+<g transform="translate(258 162)"><rect x="-24" y="-6" width="48" height="12" rx="5" fill="#2c3a2c"/><rect x="-24" y="0" width="8" height="30" rx="3" fill="#2c3a2c"/><rect x="16" y="0" width="8" height="30" rx="3" fill="#2c3a2c"/></g>
+<circle cx="258" cy="140" r="13" fill="#14a800"/><circle cx="258" cy="140" r="5" fill="#fff"/>
+<rect x="243" y="170" width="30" height="30" rx="5" fill="#c8161d"/>
+</g>
+<g filter="url(#sh)"><path d="M30 30 h176 a16 16 0 0 1 16 16 v34 a16 16 0 0 1 -16 16 h-108 l-20 16 3 -16 h-51 a16 16 0 0 1 -16 -16 v-34 a16 16 0 0 1 16 -16z" fill="#fff"/></g>
+<text x="118" y="58" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="700" fill="#001e00">"Put the red block</text>
+<text x="118" y="76" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="700" fill="#001e00">on the target."</text>
+</svg>

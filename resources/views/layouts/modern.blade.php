@@ -21,7 +21,7 @@
 	<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon/favicon-32x32.png">
 	<link rel="icon" type="image/png" sizes="16x16" href="/img/favicon/favicon-16x16.png">
 	<link rel="apple-touch-icon" href="/img/favicon/apple-icon-180x180.png">
-	<meta name="theme-color" content="#074575">
+	<meta name="theme-color" content="#ffffff">
 	<script>document.documentElement.classList.add('js')</script>
 	@vite(['resources/css/modern.css', 'resources/js/modern.js'])
 	@stack('head')
@@ -114,15 +114,19 @@
 </main>
 
 <footer>
-	<div class="bg-navy-900 text-slate-400">
-		<div class="container-x grid gap-10 py-16 sm:grid-cols-3 lg:grid-cols-6">
+	<div class="border-t border-brand-100 bg-mist">
+		<div class="container-x grid gap-10 py-16 sm:grid-cols-3 lg:grid-cols-[1.4fr_repeat(6,minmax(0,1fr))]">
+			<div class="sm:col-span-3 lg:col-span-1">
+				<img src="{{ $logo }}" alt="U-AIM" class="h-9 w-auto">
+				<p class="mt-4 max-w-xs text-[13.5px] leading-relaxed">Artificial Intelligence &amp; Machine Learning Lab at KAIST, led by Professor Chang D. Yoo.</p>
+			</div>
 			@foreach ($items as $item)
 			<div>
-				<a href="{{ $item['url'] }}" @if (! empty($item['external'])) target="_blank" rel="noopener" @endif class="text-[15px] font-semibold text-white hover:text-brand-200">{{ $item['label'] }}</a>
+				<a href="{{ $item['url'] }}" @if (! empty($item['external'])) target="_blank" rel="noopener" @endif class="text-[15px] font-semibold text-ink hover:text-brand-600">{{ $item['label'] }}</a>
 				@if (! empty($item['children']))
 				<ul class="mt-5 space-y-2.5 text-[13.5px]">
 					@foreach ($item['children'] as $child)
-					<li><a href="{{ $child['url'] }}" class="transition hover:text-white">{{ $child['label'] }}</a></li>
+					<li><a href="{{ $child['url'] }}" class="transition hover:text-brand-600">{{ $child['label'] }}</a></li>
 					@endforeach
 				</ul>
 				@endif
@@ -130,15 +134,15 @@
 			@endforeach
 		</div>
 	</div>
-	<div class="bg-[#15171c] text-[13px] text-slate-400">
+	<div class="border-t border-brand-100 bg-white text-[13px] text-slate-500">
 		<div class="container-x flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between">
 			<div class="space-y-1.5">
-				<p>Address. LG Hall(N24) 2106, KAIST, 291 Daehak-ro, Yuseong-gu, Daejeon-si (34141), Korea <span class="mx-2 text-slate-600">|</span> TEL. 82-42-350-5470, 8070</p>
-				<p class="text-slate-500">Copyright © {{ date('Y') }} U-AIM Lab. All rights reserved.
-					@guest<a href="{{ route('login') }}" class="ml-3 text-slate-400 underline-offset-2 hover:text-white hover:underline">Member login</a>@endguest
+				<p>Address. LG Hall(N24) 2106, KAIST, 291 Daehak-ro, Yuseong-gu, Daejeon-si (34141), Korea <span class="mx-2 text-slate-300">|</span> TEL. 82-42-350-5470, 8070</p>
+				<p class="text-slate-400">Copyright © {{ date('Y') }} U-AIM Lab. All rights reserved.
+					@guest<a href="{{ route('login') }}" class="ml-3 font-medium text-brand-600 underline-offset-2 hover:underline">Member login</a>@endguest
 				</p>
 			</div>
-			<a href="https://maps.google.com/?q=KAIST+LG+Hall+N24" target="_blank" rel="noopener" class="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/15 px-4 py-2 text-slate-300 transition hover:border-white/40 hover:text-white">
+			<a href="https://maps.google.com/?q=KAIST+LG+Hall+N24" target="_blank" rel="noopener" class="inline-flex shrink-0 items-center gap-2 rounded-full border border-slate-200 px-4 py-2 font-medium text-ink transition hover:border-brand-500 hover:text-brand-600">
 				<svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 1114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
 				View map
 			</a>

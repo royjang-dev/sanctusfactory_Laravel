@@ -1,6 +1,6 @@
 /*
- * "Modern" theme: the original U-AIM layout (navy, photo banner, left sub-menu, sitemap footer)
- * refined with cleaner type, spacing and cards. Only views under resources/views/modern use it.
+ * "Modern" theme: the original U-AIM layout (photo banner, left sub-menu, sitemap footer) in a
+ * bright, clean style: white and soft-green surfaces, one fresh green, pill buttons, rounded cards. Only views under resources/views/modern use it.
  */
 @import 'tailwindcss';
 @import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
@@ -13,23 +13,27 @@
 
 @theme {
     --font-sans: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', ui-sans-serif, system-ui, sans-serif;
-    /* Navy of the original site (#074575 / #002440); red only as a small accent from the logo. */
-    --color-brand-50: #eef4fa;
-    --color-brand-100: #d8e6f2;
-    --color-brand-200: #b3cde4;
-    --color-brand-500: #0b5a94;
-    --color-brand-600: #074575;
-    --color-brand-700: #05375e;
-    --color-navy-800: #00305a;
-    --color-navy-900: #002440;
-    --color-ink: #1b2430;
-    --color-mist: #f5f7fa;
+    /* Fresh green (close to the green ring of the U-AIM logo) on white; logo red and blue as small accents. */
+    --color-brand-50: #f1f8ef;
+    --color-brand-100: #e1f1dc;
+    --color-brand-200: #bfe2b5;
+    --color-brand-300: #8fcf7e;
+    --color-brand-500: #14a800;
+    --color-brand-600: #108a00;
+    --color-brand-700: #0b6b00;
+    --color-navy-800: #0f2e0b;
+    --color-navy-900: #001e00;
+    --color-ink: #001e00;
+    --color-mist: #f7faf6;
     --color-accent: #c8161d;
+    --color-aim-red: #c8161d;
+    --color-aim-green: #14a800;
+    --color-aim-blue: #0070c0;
 }
 
 @layer base {
     html { scroll-behavior: smooth; }
-    body { @apply bg-white font-sans text-[15px] text-slate-600 antialiased; letter-spacing: -0.01em; word-break: keep-all; }
+    body { @apply bg-white font-sans text-[15px] text-[#4c5a48] antialiased; letter-spacing: -0.01em; word-break: keep-all; }
     h1, h2, h3, h4 { @apply text-ink; letter-spacing: -0.025em; }
 }
 
@@ -38,11 +42,11 @@
     .eyebrow { @apply inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-600; }
     .eyebrow::before { content: ''; @apply h-px w-6 bg-brand-500; }
     .section-title { @apply text-3xl font-bold sm:text-[2.5rem] sm:leading-tight; }
-    .more-btn { @apply inline-flex items-center gap-2 rounded-full border border-brand-600 px-5 py-2.5 text-[13px] font-semibold tracking-wide text-brand-600 transition hover:bg-brand-600 hover:text-white; }
+    .more-btn { @apply inline-flex items-center gap-2 rounded-full border-2 border-brand-500 px-5 py-2 text-[13.5px] font-semibold text-brand-600 transition hover:bg-brand-50; }
     .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 transition-all hover:gap-2.5; }
-    .card { @apply rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-[0_18px_40px_-18px_rgba(7,69,117,0.35)]; }
+    .card { @apply rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-[0_18px_40px_-18px_rgba(0,30,0,0.25)]; }
     .chip { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-semibold; }
-    .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-700; }
+    .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-6 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-600; }
     .page-title { @apply border-b-2 border-ink pb-4 text-2xl font-bold sm:text-[1.75rem]; }
 
     /* Scroll reveal (see modern.js). */
@@ -68,34 +72,30 @@
 }
 
 @layer components {
-    [data-header].is-scrolled { @apply shadow-[0_6px_24px_-12px_rgba(0,36,64,0.25)]; }
-    /* Home banner hologram: photos give way to the WebGL point cloud. */
-    .holo .holo-canvas, .holo .holo-bg { opacity: 0; transition: opacity 1s ease; }
-    .holo.holo-active .holo-canvas, .holo.holo-active .holo-bg { opacity: 1; }
-    .holo .holo-photo { transition: opacity 1s ease; }
-    .holo.holo-active .holo-photo { opacity: 0; }
-    .holo.holo-active .holo-shade { background: linear-gradient(to top, rgb(0 36 64 / .85), transparent 45%); }
-    @media (min-width: 1024px) {
-        .holo.holo-active .holo-caption { top: 0; padding-bottom: 0 !important; display: flex; flex-direction: column; justify-content: center; text-align: left !important; }
-        .holo.holo-active .holo-caption > p { margin-left: 0 !important; margin-right: 0 !important; max-width: 34% !important; }
-        .holo.holo-active .holo-caption > p:first-child { font-size: 2.5rem !important; }
-        .holo.holo-active .holo-shade { background: linear-gradient(to right, rgb(0 36 64 / .6), transparent 45%); }
-    }
-    .holo-bg {
-        background:
-            radial-gradient(ellipse 60% 70% at 50% 45%, rgb(56 98 190 / .35), transparent 70%),
-            radial-gradient(ellipse 40% 50% at 80% 20%, rgb(130 90 230 / .18), transparent 70%),
-            linear-gradient(180deg, #021a33, #002440 60%, #031428);
-    }
-    .holo-bg::after {
-        content: ""; position: absolute; inset: 0;
-        background: repeating-linear-gradient(0deg, rgb(255 255 255 / .025) 0 1px, transparent 1px 4px);
-    }
+    [data-header].is-scrolled { @apply shadow-[0_6px_24px_-12px_rgba(0,30,0,0.18)]; }
+    /* Home banner: U-AIM target rings behind the photo, and "lock-on" corners on each new slide. */
+    .aim-rings circle { transform-box: fill-box; transform-origin: center; }
+    .aim-spin { animation: aim-spin 80s linear infinite; }
+    .aim-spin-rev { animation: aim-spin 120s linear infinite reverse; }
+    @keyframes aim-spin { to { transform: rotate(360deg); } }
+    .aim-lock span { position: absolute; width: 34px; height: 34px; border-color: var(--color-brand-500); transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .7s; }
+    .aim-lock span:nth-child(1) { left: -14px; top: -14px; border-left-width: 3px; border-top-width: 3px; border-top-left-radius: 12px; }
+    .aim-lock span:nth-child(2) { right: -14px; top: -14px; border-right-width: 3px; border-top-width: 3px; border-top-right-radius: 12px; }
+    .aim-lock span:nth-child(3) { left: -14px; bottom: -14px; border-left-width: 3px; border-bottom-width: 3px; border-bottom-left-radius: 12px; }
+    .aim-lock span:nth-child(4) { right: -14px; bottom: -14px; border-right-width: 3px; border-bottom-width: 3px; border-bottom-right-radius: 12px; }
+    .aim-lock.is-aiming span { opacity: 0; }
+    .aim-lock.is-aiming span:nth-child(1) { transform: translate(-22px, -22px); }
+    .aim-lock.is-aiming span:nth-child(2) { transform: translate(22px, -22px); }
+    .aim-lock.is-aiming span:nth-child(3) { transform: translate(-22px, 22px); }
+    .aim-lock.is-aiming span:nth-child(4) { transform: translate(22px, 22px); }
+    .aim-float { animation: aim-float 6s ease-in-out infinite; }
+    @keyframes aim-float { 50% { transform: translateY(-8px); } }
+    @media (prefers-reduced-motion: reduce) { .aim-spin, .aim-spin-rev, .aim-float { animation: none; } .aim-lock span { transition: none; } }
 
     /* Thumbnails (partials/modern/thumb): placeholder only when empty or broken. */
     [data-thumb] .thumb-ph { display: none; }
     [data-thumb][data-empty] .thumb-ph { display: flex; }
     [data-thumb][data-empty] .thumb-img { display: none; }
-    [data-dots] button { @apply h-2 w-2 rounded-full bg-white/50 transition-all; }
-    [data-dots] button.is-active { @apply w-7 bg-white; }
+    [data-dots] button { @apply h-2 w-2 rounded-full bg-ink/20 transition-all; }
+    [data-dots] button.is-active { @apply w-7 bg-brand-500; }
 }

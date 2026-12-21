@@ -8,27 +8,32 @@
 	@foreach ($groups as $group => $members)
 		<section>
 			@if ($group !== '')
-			<div class="flex items-baseline justify-between gap-4 border-b border-slate-200 pb-3">
-				<h2 class="text-xl font-bold">{{ $group }}</h2>
+			<div class="flex items-baseline justify-between gap-4 border-b border-slate-200 pb-3 first:mt-0">
+				<h3 class="text-xl font-bold">{{ $group }}</h3>
 				<span class="text-sm text-slate-400">{{ $members->count() }}</span>
 			</div>
 			@endif
 			@if ($members->contains(fn ($p) => $p->photo))
-			<ul class="mt-6 grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+			<ul class="mt-6 grid gap-5 md:grid-cols-2">
 				@foreach ($members as $person)
-				<li class="card flex gap-4 p-5">
-					@if ($person->photo)
-					<img src="{{ upload_url($person->photo) }}" alt="{{ $person->name }}" class="h-20 w-20 shrink-0 rounded-full object-cover ring-4 ring-mist" loading="lazy" onerror="this.onerror=null;this.src='/img/no_img.png'">
-					@else
-					<span class="flex h-20 w-20 shrink-0 items-center justify-center rounded-full bg-navy-800 text-lg font-semibold text-white">{{ $person->initials() }}</span>
-					@endif
-					<div class="min-w-0">
-						<h3 class="font-semibold leading-snug">
+				<li class="card flex gap-5 p-5">
+					<div class="h-32 w-28 shrink-0 overflow-hidden rounded-xl bg-mist sm:h-36 sm:w-32">
+						@if ($person->photo)
+						<img src="{{ upload_url($person->photo) }}" alt="{{ $person->name }}" class="h-full w-full object-cover" loading="lazy" onerror="this.onerror=null;this.src='/img/no_img.png'">
+						@else
+						<span class="flex h-full w-full items-center justify-center text-2xl font-bold text-brand-600">{{ $person->initials() }}</span>
+						@endif
+					</div>
+					<div class="min-w-0 py-1">
+						<h3 class="text-lg font-bold leading-snug">
 							@if ($person->homepage)<a href="{{ $person->homepage }}" target="_blank" rel="noopener" class="hover:text-brand-600">{{ $person->name }}</a>@else{{ $person->name }}@endif
 						</h3>
-						@if ($person->note)<p class="mt-0.5 text-xs font-semibold text-brand-600">{{ $person->note }}</p>@endif
-						@if ($person->research_interest)<p class="mt-2 text-sm leading-snug text-slate-600">{{ $person->research_interest }}</p>@endif
-						@if ($person->email)<a href="mailto:{{ $person->email }}" class="mt-2 block truncate text-xs text-slate-400 hover:text-brand-600">{{ $person->email }}</a>@endif
+						@if ($person->note)<span class="chip mt-1.5 bg-brand-50 text-brand-600">{{ $person->note }}</span>@endif
+						<dl class="mt-3 space-y-2 text-[13.5px]">
+							@if ($person->email)<div><dt class="text-xs font-semibold text-slate-400">Email</dt><dd><a href="mailto:{{ $person->email }}" class="break-all text-slate-600 hover:text-brand-600">{{ $person->email }}</a></dd></div>@endif
+							@if ($person->research_interest)<div><dt class="text-xs font-semibold text-slate-400">Research Interest</dt><dd class="text-slate-600">{{ $person->research_interest }}</dd></div>@endif
+						</dl>
+						@if ($person->homepage)<a href="{{ $person->homepage }}" target="_blank" rel="noopener" class="link-arrow mt-3 text-[13px]">Homepage <span aria-hidden="true">→</span></a>@endif
 					</div>
 				</li>
 				@endforeach

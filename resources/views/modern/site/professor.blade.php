@@ -8,7 +8,7 @@
 		<img src="{{ upload_url(setting('professor_images')['theme1'] ?? null) }}" alt="Professor Chang D. Yoo" class="aspect-square w-full rounded-2xl object-cover shadow-lg" onerror="this.onerror=null;this.src='/img/no_img.png'">
 		<div class="mt-5 flex flex-wrap gap-2">
 			<a href="{{ route('family.bio') }}" class="btn-primary">Biosketch</a>
-			@if ($cvUrl)<a href="{{ $cvUrl }}" target="_blank" rel="noopener" class="btn-ghost">CV</a>@endif
+			@if ($cvUrl)<a href="{{ $cvUrl }}" target="_blank" rel="noopener" class="more-btn">CV</a>@endif
 		</div>
 	</div>
 	<div>

@@ -1,9 +1,9 @@
-/* Phase 2 "modern" theme. Only views under resources/views/modern use these classes. */
+/*
+ * "Modern" theme: the original U-AIM layout (navy, photo banner, left sub-menu, sitemap footer)
+ * refined with cleaner type, spacing and cards. Only views under resources/views/modern use it.
+ */
 @import 'tailwindcss';
-@import '@fontsource/poppins/400.css';
-@import '@fontsource/poppins/500.css';
-@import '@fontsource/poppins/600.css';
-@import '@fontsource/poppins/700.css';
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 
 @source '../views/modern';
 @source '../views/layouts/modern.blade.php';
@@ -12,52 +12,63 @@
 @source '../views/partials/modern';
 
 @theme {
-    --font-sans: 'Poppins', 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', ui-sans-serif, system-ui, sans-serif;
-    /* Red from the U-AIM logo, navy from the old site. */
-    --color-brand-50: #fdf2f2;
-    --color-brand-100: #fbe3e4;
-    --color-brand-500: #c8161d;
-    --color-brand-600: #b3121b;
-    --color-brand-700: #8f0e15;
-    --color-navy-700: #123a63;
-    --color-navy-800: #0b2a4a;
-    --color-navy-900: #071c33;
-    --color-mist: #f1f5fa;
-    --color-leaf: #4c8a2f;
-    --color-sky: #0a6fc2;
+    --font-sans: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', ui-sans-serif, system-ui, sans-serif;
+    /* Navy of the original site (#074575 / #002440); red only as a small accent from the logo. */
+    --color-brand-50: #eef4fa;
+    --color-brand-100: #d8e6f2;
+    --color-brand-200: #b3cde4;
+    --color-brand-500: #0b5a94;
+    --color-brand-600: #074575;
+    --color-brand-700: #05375e;
+    --color-navy-800: #00305a;
+    --color-navy-900: #002440;
+    --color-ink: #1b2430;
+    --color-mist: #f5f7fa;
+    --color-accent: #c8161d;
 }
 
 @layer base {
     html { scroll-behavior: smooth; }
-    body { @apply bg-white font-sans text-slate-700 antialiased; }
-    h1, h2, h3, h4 { @apply text-slate-900; }
-    [x-cloak] { display: none !important; }
+    body { @apply bg-white font-sans text-[15px] text-slate-600 antialiased; letter-spacing: -0.01em; word-break: keep-all; }
+    h1, h2, h3, h4 { @apply text-ink; letter-spacing: -0.025em; }
 }
 
 @layer components {
-    .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
-    .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-brand-600; }
-    .section-title { @apply text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl; }
-    .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 transition hover:gap-2.5 hover:text-brand-700; }
-    .card { @apply rounded-xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg; }
-    .btn-primary { @apply inline-flex items-center gap-2 rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700; }
-    .btn-ghost { @apply inline-flex items-center gap-2 rounded-full border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-brand-600 hover:text-brand-600; }
+    .container-x { @apply mx-auto w-full max-w-[1300px] px-5 sm:px-8; }
+    .eyebrow { @apply inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.16em] text-brand-600; }
+    .eyebrow::before { content: ''; @apply h-px w-6 bg-brand-500; }
+    .section-title { @apply text-3xl font-bold sm:text-[2.5rem] sm:leading-tight; }
+    .more-btn { @apply inline-flex items-center gap-2 rounded-full border border-brand-600 px-5 py-2.5 text-[13px] font-semibold tracking-wide text-brand-600 transition hover:bg-brand-600 hover:text-white; }
+    .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 transition-all hover:gap-2.5; }
+    .card { @apply rounded-2xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-[0_18px_40px_-18px_rgba(7,69,117,0.35)]; }
     .chip { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-semibold; }
-    .hex { clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%); }
+    .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-700; }
+    .page-title { @apply border-b-2 border-ink pb-4 text-2xl font-bold sm:text-[1.75rem]; }
 
-    /* Admin-edited HTML (pages, posts, research topics). Keeps old markup readable without the old CSS. */
-    .rich { @apply leading-relaxed text-slate-700; }
-    .rich h1, .rich h2, .rich h3 { @apply mt-8 mb-3 text-xl font-bold text-slate-900; }
-    .rich h4, .rich h5 { @apply mt-6 mb-2 font-semibold text-slate-900; }
-    .rich p { @apply my-3; }
-    .rich a { @apply text-brand-600 underline decoration-brand-100 underline-offset-2 hover:decoration-brand-600; }
+    /* Scroll reveal (see modern.js). */
+    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+    /* Admin-edited HTML (pages, posts, research topics). */
+    .rich { @apply leading-[1.8] text-slate-600; }
+    .rich h1, .rich h2, .rich h3 { @apply mt-8 mb-3 text-xl font-bold text-ink; }
+    .rich h4, .rich h5 { @apply mt-6 mb-2 font-semibold text-ink; }
+    .rich p { @apply my-2.5; }
+    .rich a { @apply text-brand-600 underline decoration-brand-200 underline-offset-2 hover:decoration-brand-600; }
     .rich ul { @apply my-3 list-disc pl-6; }
     .rich ol { @apply my-3 list-decimal pl-6; }
     .rich img { @apply my-4 h-auto max-w-full rounded-lg; }
     .rich iframe { @apply my-4 aspect-video h-auto w-full max-w-3xl rounded-lg; }
     .rich table { @apply my-4 w-full border-collapse text-sm; }
     .rich th, .rich td { @apply border border-slate-200 px-3 py-2 align-top; }
-    .rich th { @apply bg-slate-50 font-semibold; }
+    .rich th { @apply bg-mist font-semibold; }
     .rich .fl_left { display: none; }
     .rich .fl_right, .rich .float_box { width: auto !important; float: none !important; }
+}
+
+@layer components {
+    [data-header].is-scrolled { @apply shadow-[0_6px_24px_-12px_rgba(0,36,64,0.25)]; }
+    [data-dots] button { @apply h-2 w-2 rounded-full bg-white/50 transition-all; }
+    [data-dots] button.is-active { @apply w-7 bg-white; }
 }

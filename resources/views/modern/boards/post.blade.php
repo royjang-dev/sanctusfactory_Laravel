@@ -40,7 +40,7 @@
 		<div class="sm:text-right">@if ($next)<p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Older</p><a href="{{ route('boards.post', [$board, $next]) }}" class="mt-1 line-clamp-2 font-medium hover:text-brand-600">{{ $next->title }}</a>@endif</div>
 	</nav>
 	@if (auth()->user()?->isAdmin())
-	<p class="mt-8"><a href="/admin/posts?tableFilters[board_id][value]={{ $board->id }}&tableSearch={{ urlencode($post->title) }}" class="btn-ghost">Edit in admin</a></p>
+	<p class="mt-8"><a href="/admin/posts?tableFilters[board_id][value]={{ $board->id }}&tableSearch={{ urlencode($post->title) }}" class="more-btn">Edit in admin</a></p>
 	@endif
 </article>
 @endsection

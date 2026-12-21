@@ -20,7 +20,7 @@
 		@endforelse
 	</ul>
 @else
-	<ul class="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+	<ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
 		@forelse ($posts as $post)
 		<li>
 			<a href="{{ route('boards.post', [$board, $post]) }}" class="card group flex h-full flex-col overflow-hidden">
@@ -40,13 +40,13 @@
 			</a>
 		</li>
 		@empty
-		<li class="rounded-xl bg-mist p-6 text-slate-600 sm:col-span-2 xl:col-span-3">No posts yet.</li>
+		<li class="rounded-xl bg-mist p-6 text-slate-600 sm:col-span-2 lg:col-span-3 xl:col-span-4">No posts yet.</li>
 		@endforelse
 	</ul>
 @endif
 
 @if (auth()->user()?->isAdmin())
-<p class="mt-8"><a href="/admin/posts?tableFilters[board_id][value]={{ $board->id }}" class="btn-ghost">Manage posts</a></p>
+<p class="mt-8"><a href="/admin/posts?tableFilters[board_id][value]={{ $board->id }}" class="more-btn">Manage posts</a></p>
 @endif
 
 <div class="mt-10">{{ $posts->links('pagination.modern') }}</div>

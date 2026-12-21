@@ -2,7 +2,7 @@
 
 @section('content')
 <section class="relative overflow-hidden bg-mist py-20">
-	<div aria-hidden="true" class="hex pointer-events-none absolute -left-32 top-10 h-96 w-[28rem] bg-white/70"></div>
+	
 	<div class="container-x relative">
 		<div class="mx-auto max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-xl sm:p-10">
 			<p class="eyebrow">U-AIM members</p>

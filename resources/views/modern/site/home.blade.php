@@ -27,7 +27,7 @@
 	unset($t);
 @endphp
 <section data-slider data-aim class="relative overflow-hidden bg-gradient-to-b from-brand-50 via-white to-white" aria-roledescription="carousel">
-	<div class="mx-auto grid w-full max-w-[1600px] items-center gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[minmax(0,0.5fr)_minmax(0,1.5fr)] lg:gap-10 lg:py-10">
+	<div class="mx-auto grid w-full max-w-[1500px] items-center gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,6fr)] lg:gap-12 lg:py-10">
 		<div class="reveal is-visible">
 			<p class="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-ink shadow-sm ring-1 ring-brand-100">
 				<span class="flex gap-1" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-aim-red"></span><span class="h-2 w-2 rounded-full bg-aim-green"></span><span class="h-2 w-2 rounded-full bg-aim-blue"></span></span>
@@ -110,7 +110,7 @@
 				<a href="{{ route('research.index') }}" class="group flex h-full flex-col overflow-hidden rounded-xl bg-white ring-1 ring-slate-200/80 transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-24px_rgba(0,30,0,0.35)] hover:ring-brand-200">
 					<div class="relative aspect-[16/10] overflow-hidden {{ $t['bg'] }}">
 						@if (! empty($t['photo']))
-						@include('partials.modern.thumb', ['url' => $t['img'], 'alt' => $t['title']])
+						@include('partials.modern.thumb', ['url' => $t['img'], 'alt' => $t['title'], 'fit' => 'cover'])
 						@else
 						<img src="{{ $t['img'] }}" alt="" class="mx-auto h-full w-auto transition duration-700 group-hover:scale-[1.04]" loading="lazy">
 						@endif

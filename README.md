@@ -68,4 +68,16 @@ folder with PHP 8.3. Steps: `composer install`, copy `.env.example` to `.env`, `
 - [x] Phase 1c: public pages with the current look
 - [x] Phase 1d: member login (`/login`, email or old ID; old passwords still work) and 301 redirects from old `.php` URLs
 - [ ] Phase 1e: lab member accounts, deploy to Gabia
-- [ ] Phase 2: new features and redesign
+- [ ] Phase 2: new features and redesign (in progress)
+  - [x] Modern theme (Tailwind, `resources/views/modern`), previewed with `?theme=modern`
+  - [x] People as structured records (`php artisan people:import`, admin > Content > People)
+
+## Themes
+
+The public site has two themes. `classic` is the old Gnuboard look (Phase 1) and `modern` is the Phase 2 redesign.
+Add `?theme=modern` (or `?theme=classic`) to any URL to preview a theme for the rest of the visit. To switch the
+default for everyone, edit the `theme` setting in the admin (Site > Settings) to `{"public": "modern"}`.
+
+Modern views live in `resources/views/modern/...` and override the classic view with the same name; pages that
+haven't been redesigned fall back to the classic view. CSS/JS are built with Vite (`npm install && npm run build`).
+`public/build` is committed because Gabia web hosting can't run Node.

@@ -1,0 +1,63 @@
+/* Phase 2 "modern" theme. Only views under resources/views/modern use these classes. */
+@import 'tailwindcss';
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/poppins/700.css';
+
+@source '../views/modern';
+@source '../views/layouts/modern.blade.php';
+@source '../views/layouts/modern-subpage.blade.php';
+@source '../views/pagination/modern.blade.php';
+@source '../views/partials/modern';
+
+@theme {
+    --font-sans: 'Poppins', 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', ui-sans-serif, system-ui, sans-serif;
+    /* Red from the U-AIM logo, navy from the old site. */
+    --color-brand-50: #fdf2f2;
+    --color-brand-100: #fbe3e4;
+    --color-brand-500: #c8161d;
+    --color-brand-600: #b3121b;
+    --color-brand-700: #8f0e15;
+    --color-navy-700: #123a63;
+    --color-navy-800: #0b2a4a;
+    --color-navy-900: #071c33;
+    --color-mist: #f1f5fa;
+    --color-leaf: #4c8a2f;
+    --color-sky: #0a6fc2;
+}
+
+@layer base {
+    html { scroll-behavior: smooth; }
+    body { @apply bg-white font-sans text-slate-700 antialiased; }
+    h1, h2, h3, h4 { @apply text-slate-900; }
+    [x-cloak] { display: none !important; }
+}
+
+@layer components {
+    .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+    .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-brand-600; }
+    .section-title { @apply text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl; }
+    .link-arrow { @apply inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 transition hover:gap-2.5 hover:text-brand-700; }
+    .card { @apply rounded-xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-0.5 hover:shadow-lg; }
+    .btn-primary { @apply inline-flex items-center gap-2 rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-700; }
+    .btn-ghost { @apply inline-flex items-center gap-2 rounded-full border border-slate-300 px-5 py-2.5 text-sm font-semibold text-slate-700 transition hover:border-brand-600 hover:text-brand-600; }
+    .chip { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-semibold; }
+    .hex { clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%); }
+
+    /* Admin-edited HTML (pages, posts, research topics). Keeps old markup readable without the old CSS. */
+    .rich { @apply leading-relaxed text-slate-700; }
+    .rich h1, .rich h2, .rich h3 { @apply mt-8 mb-3 text-xl font-bold text-slate-900; }
+    .rich h4, .rich h5 { @apply mt-6 mb-2 font-semibold text-slate-900; }
+    .rich p { @apply my-3; }
+    .rich a { @apply text-brand-600 underline decoration-brand-100 underline-offset-2 hover:decoration-brand-600; }
+    .rich ul { @apply my-3 list-disc pl-6; }
+    .rich ol { @apply my-3 list-decimal pl-6; }
+    .rich img { @apply my-4 h-auto max-w-full rounded-lg; }
+    .rich iframe { @apply my-4 aspect-video h-auto w-full max-w-3xl rounded-lg; }
+    .rich table { @apply my-4 w-full border-collapse text-sm; }
+    .rich th, .rich td { @apply border border-slate-200 px-3 py-2 align-top; }
+    .rich th { @apply bg-slate-50 font-semibold; }
+    .rich .fl_left { display: none; }
+    .rich .fl_right, .rich .float_box { width: auto !important; float: none !important; }
+}

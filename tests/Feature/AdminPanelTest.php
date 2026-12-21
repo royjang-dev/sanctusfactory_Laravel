@@ -20,9 +20,10 @@ class AdminPanelTest extends TestCase
         $pub->tags()->create(['position' => 1, 'label' => 'Audio']);
         $board = Board::create(['slug' => 'papers', 'name' => 'Papers']);
         Post::create(['board_id' => $board->id, 'title' => 'Hello']);
+        \App\Models\Person::create(['status' => 'member', 'name' => 'Test Person', 'photo' => '/img/q1.png']);
 
         foreach (['publications', 'publication-filters', 'research-areas', 'research-topics', 'research-articles', 'pages',
-            'content-blocks', 'boards', 'posts', 'popups', 'banners', 'users', 'settings'] as $slug) {
+            'content-blocks', 'boards', 'posts', 'popups', 'banners', 'users', 'settings', 'people'] as $slug) {
             $this->actingAs($admin)->get("/admin/$slug")->assertOk();
         }
     }

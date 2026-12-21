@@ -78,6 +78,9 @@ class LegacyImport extends Command
             return self::SUCCESS;
         }
 
+        // Settings that only exist in the new site survive a re-import.
+        $keep = DB::table('settings')->whereIn('key', ['theme'])->get()->map(fn ($r) => (array) $r)->all();
+
         Schema::disableForeignKeyConstraints();
         foreach (self::TARGET_TABLES as $table) {
             DB::table($table)->truncate();
@@ -94,6 +97,8 @@ class LegacyImport extends Command
         $this->importPopupsAndBanners();
         $this->importSettings();
         $this->importVisits();
+        DB::table('settings')->insertOrIgnore($keep ?: [['key' => 'theme', 'value' => json_encode(['public' => 'classic']), 'created_at' => now(), 'updated_at' => now()]]);
+        $this->call('people:import', ['--force' => true]);
 
         if ($this->option('copy-files')) {
             $this->copyFiles();

@@ -5,7 +5,9 @@ namespace App\Http\Controllers;
 use App\Models\Banner;
 use App\Models\ContentBlock;
 use App\Models\Page;
+use App\Models\Person;
 use App\Models\Post;
+use App\Models\Publication;
 use App\Models\ResearchArea;
 use App\Models\ResearchTopic;
 use Illuminate\Http\Request;
@@ -47,6 +49,14 @@ class SiteController extends Controller
             'centers' => ContentBlock::where('collection', 'research_centers')->where('is_visible', true)->orderBy('sort_order')->get(),
             'news' => $featured('media', 2),
             'papers' => $featured('papers', 6),
+            // Used by the modern theme only.
+            'areas' => ResearchArea::withCount('topics')->orderByDesc('sort_order')->get(),
+            'latestNews' => Post::with(['board', 'attachments'])
+                ->whereHas('board', fn ($q) => $q->whereIn('slug', ['media', 'papers']))
+                ->whereNull('parent_id')->where('is_secret', false)
+                ->orderByDesc('published_at')->orderByDesc('id')->limit(6)->get(),
+            'recentPubs' => Publication::with('tags')->where('is_visible', true)->where('section', 'major_conference')
+                ->orderByDesc('year')->orderByDesc('sort_order')->limit(6)->get(),
         ]);
     }
 
@@ -75,8 +85,13 @@ class SiteController extends Controller
         abort_unless(isset(self::FAMILY_PAGES[$page]), 404);
         [$slug, $subTitle] = self::FAMILY_PAGES[$page];
 
+        $status = ['research-associate-professor' => 'associate_professor', 'members' => 'member',
+            'visiting-students' => 'visiting', 'alumni' => 'alumni'][$page];
+
         return view('site.page', [
             'title' => 'Family', 'subTitle' => $subTitle, 'nav' => "family.$page", 'html' => $this->html($slug),
+            // Structured people records, used by the modern theme (the classic theme shows the HTML page).
+            'people' => Person::where('status', $status)->where('is_visible', true)->orderByDesc('sort_order')->get(),
         ]);
     }
 

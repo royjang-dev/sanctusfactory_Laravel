@@ -34,4 +34,13 @@ class PublicSiteTest extends TestCase
         $this->post('/login', ['login' => 'roy@example.test', 'password' => 'secret-pass'])->assertRedirect();
         $this->assertAuthenticated();
     }
+
+    public function test_links_use_https_behind_the_local_tunnel_only(): void
+    {
+        $this->withoutVite();
+        $headers = ['X-Forwarded-Proto' => 'https'];
+
+        $this->withServerVariables(['REMOTE_ADDR' => '127.0.0.1'])->get('/login', $headers)->assertOk()->assertSee('https://localhost/', false);
+        $this->withServerVariables(['REMOTE_ADDR' => '203.0.113.9'])->get('/login', $headers)->assertOk()->assertDontSee('https://localhost/', false);
+    }
 }

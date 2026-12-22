@@ -14,6 +14,9 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->web(append: [UseSiteTheme::class]);
+        // A tunnel running on this machine (cloudflared) forwards https visitors over plain http.
+        // Trust its headers so generated links and forms use https; other clients can't spoof them.
+        $middleware->trustProxies(at: ['127.0.0.1', '::1']);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

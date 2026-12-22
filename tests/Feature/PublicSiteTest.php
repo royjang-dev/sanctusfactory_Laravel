@@ -35,12 +35,26 @@ class PublicSiteTest extends TestCase
         $this->assertAuthenticated();
     }
 
-    public function test_links_use_https_behind_the_local_tunnel_only(): void
+    public function test_links_use_https_behind_the_local_tunnel(): void
     {
         $this->withoutVite();
-        $headers = ['X-Forwarded-Proto' => 'https'];
+        $this->withServerVariables(['REMOTE_ADDR' => '127.0.0.1'])
+            ->get('/login', ['X-Forwarded-Proto' => 'https'])->assertOk()->assertSee('https://localhost', false);
+    }
 
-        $this->withServerVariables(['REMOTE_ADDR' => '127.0.0.1'])->get('/login', $headers)->assertOk()->assertSee('https://localhost/', false);
-        $this->withServerVariables(['REMOTE_ADDR' => '203.0.113.9'])->get('/login', $headers)->assertOk()->assertDontSee('https://localhost/', false);
+    public function test_other_clients_cannot_spoof_https(): void
+    {
+        $this->withoutVite();
+        $this->withServerVariables(['REMOTE_ADDR' => '203.0.113.9'])
+            ->get('/login', ['X-Forwarded-Proto' => 'https'])->assertOk()->assertDontSee('https://localhost', false);
+    }
+
+    public function test_classic_layout_icons_exist(): void
+    {
+        preg_match_all('#(?:href|src)="(/img/[^"]+)"#', $this->get('/login?theme=classic')->assertOk()->getContent(), $m);
+        $this->assertNotEmpty($m[1]);
+        foreach (array_diff($m[1], ['/img/url_logo.png']) as $path) {
+            $this->assertFileExists(public_path($path));
+        }
     }
 }

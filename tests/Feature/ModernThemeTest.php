@@ -6,6 +6,7 @@ use App\Models\Board;
 use App\Models\Person;
 use App\Models\Post;
 use App\Support\PeopleHtmlParser;
+use App\Support\SoftwareHtmlParser;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
@@ -53,7 +54,7 @@ class ModernThemeTest extends TestCase
             .'<a href="https://github.com/x/y"><img src="/img/git.png" alt="git_down"></a></div></div>'
             .'<div class="text_wrap"><div class="box img"><img src="/img/list_img09.png"></div><div class="box txt"><h4>Old</h4><p>A</p><p>B</p><img src="/img/pdf_icon.png"></div></div></div>';
 
-        $items = \App\Support\SoftwareHtmlParser::parse($html);
+        $items = SoftwareHtmlParser::parse($html);
         $this->assertCount(2, $items);
         $this->assertSame('/data/editor/a.png', $items[0]['image']);
         $this->assertSame(['Paper', 'Code'], array_column($items[0]['links'], 'label'));

@@ -2,6 +2,7 @@
 
 namespace App\Console\Commands;
 
+use App\Support\LegacyContent;
 use Illuminate\Console\Attributes\AsCommand;
 use Illuminate\Console\Command;
 use Illuminate\Database\Connection;
@@ -99,6 +100,7 @@ class LegacyImport extends Command
         $this->importVisits();
         DB::table('settings')->insertOrIgnore($keep ?: [['key' => 'theme', 'value' => json_encode(['public' => 'classic']), 'created_at' => now(), 'updated_at' => now()]]);
         $this->call('people:import', ['--force' => true]);
+        LegacyContent::localizeLinks();
 
         if ($this->option('copy-files')) {
             $this->copyFiles();

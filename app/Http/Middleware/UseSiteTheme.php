@@ -3,6 +3,7 @@
 namespace App\Http\Middleware;
 
 use Closure;
+use Illuminate\Database\QueryException;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\View;
 use Symfony\Component\HttpFoundation\Response;
@@ -42,7 +43,7 @@ class UseSiteTheme
     {
         try {
             return setting('theme')['public'] ?? 'classic';
-        } catch (\Illuminate\Database\QueryException) {
+        } catch (QueryException) {
             return 'classic'; // database not migrated yet
         }
     }

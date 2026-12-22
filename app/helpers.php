@@ -1,5 +1,7 @@
 <?php
 
+use App\Models\Setting;
+
 if (! function_exists('upload_url')) {
     /** URL for a file stored on the uploads disk (public/data). External URLs and absolute paths pass through. */
     function upload_url(?string $path): ?string
@@ -18,6 +20,6 @@ if (! function_exists('upload_url')) {
 if (! function_exists('setting')) {
     function setting(string $key, mixed $default = null): mixed
     {
-        return \App\Models\Setting::get($key, $default);
+        return Setting::get($key, $default);
     }
 }

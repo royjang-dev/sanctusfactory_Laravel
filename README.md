@@ -83,8 +83,7 @@ haven't been redesigned fall back to the classic view. CSS/JS are built with Vit
 `public/build` is committed because Gabia web hosting can't run Node.
 
 The modern home banner shows the banner photos large, with
-"lock-on" corners on each new photo. The three Research Topics images on the home page are our own SVG drawings in
-`public/img/topics/` (no licensing concerns); replace a file there to change one.
+"lock-on" corners on each new photo. Replace a file in `public/img/topics/` to change a Research Topics image.
 
 Research Topics photos (`public/img/topics/*.jpg`): diffusion.jpg by Jumping Jax and multimodal-llm.jpg by Growtika,
 both from Unsplash (Unsplash License, free to use); physical-ai.jpg is the lab's own robot (from the SBS interview post).

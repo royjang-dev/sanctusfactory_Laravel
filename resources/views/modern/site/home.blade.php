@@ -15,16 +15,10 @@
 @php
 	$lead = $banners->first(fn ($b) => $b->caption1) ?? $banners->first();
 	$topics = [
-		['title' => 'Image · Video · Audio · Speech Diffusion', 'short' => 'Diffusion', 'img' => '/img/topics/diffusion.svg', 'dot' => 'bg-aim-green', 'bg' => 'bg-[#eaf6e6]', 'text' => 'Generative diffusion models that create and edit images, video, audio and speech.'],
-		['title' => 'Multimodal LLM', 'short' => 'Multimodal LLM', 'img' => '/img/topics/multimodal-llm.svg', 'dot' => 'bg-aim-blue', 'bg' => 'bg-[#e8f1fa]', 'text' => 'Large language models that see, hear and read, reasoning across every modality.'],
-		['title' => 'Physical AI', 'short' => 'Physical AI', 'img' => '/img/topics/physical-ai.svg', 'dot' => 'bg-aim-red', 'bg' => 'bg-[#fbeeee]', 'text' => 'Robots that understand instructions and act in the real world, from LLMs to control.'],
+		['title' => 'Image · Video · Audio · Speech Diffusion', 'img' => '/img/topics/diffusion.jpg', 'dot' => 'bg-aim-green', 'bg' => 'bg-[#eaf6e6]', 'text' => 'Generative diffusion models that create and edit images, video, audio and speech.'],
+		['title' => 'Multimodal LLM', 'img' => '/img/topics/multimodal-llm.jpg', 'dot' => 'bg-aim-blue', 'bg' => 'bg-[#e8f1fa]', 'text' => 'Large language models that see, hear and read, reasoning across every modality.'],
+		['title' => 'Physical AI', 'img' => '/img/topics/physical-ai.jpg', 'dot' => 'bg-aim-red', 'bg' => 'bg-[#fbeeee]', 'text' => 'Robots that understand instructions and act in the real world, from LLMs to control.'],
 	];
-	// Prefer real figures from the lab's papers (public/img/topics/*.jpg); the drawn .svg is the fallback.
-	foreach ($topics as &$t) {
-		$jpg = preg_replace('/\.svg$/', '.jpg', $t['img']);
-		if (is_file(public_path($jpg))) { $t['img'] = $jpg; $t['photo'] = true; }
-	}
-	unset($t);
 @endphp
 <section data-slider data-aim class="relative overflow-hidden bg-gradient-to-b from-brand-50 via-white to-white" aria-roledescription="carousel">
 	<div class="mx-auto grid w-full max-w-[1500px] items-center gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,6fr)] lg:gap-12 lg:py-10">
@@ -109,11 +103,7 @@
 			<li class="reveal" style="transition-delay: {{ $loop->index * 90 }}ms">
 				<a href="{{ route('research.index') }}" class="group flex h-full flex-col overflow-hidden rounded-xl bg-white ring-1 ring-slate-200/80 transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-24px_rgba(0,30,0,0.35)] hover:ring-brand-200">
 					<div class="relative aspect-[16/10] overflow-hidden {{ $t['bg'] }}">
-						@if (! empty($t['photo']))
 						@include('partials.modern.thumb', ['url' => $t['img'], 'alt' => $t['title'], 'fit' => 'cover'])
-						@else
-						<img src="{{ $t['img'] }}" alt="" class="mx-auto h-full w-auto transition duration-700 group-hover:scale-[1.04]" loading="lazy">
-						@endif
 					</div>
 					<div class="p-5">
 						<h4 class="flex items-start gap-2 text-[15.5px] font-bold leading-snug group-hover:text-brand-600"><span class="mt-1.5 h-2 w-2 shrink-0 rounded-full {{ $t['dot'] }}" aria-hidden="true"></span>{{ $t['title'] }}</h4>

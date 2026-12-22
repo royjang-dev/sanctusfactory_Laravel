@@ -3,34 +3,31 @@
 namespace App\Filament\Resources\Posts;
 
 use App\Filament\Resources\Posts\Pages\ManagePosts;
+use App\Models\Board;
 use App\Models\Post;
 use BackedEnum;
-use UnitEnum;
 use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\CodeEditor;
 use Filament\Forms\Components\CodeEditor\Enums\Language;
-use Filament\Forms\Components\ColorPicker;
 use Filament\Forms\Components\DateTimePicker;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\KeyValue;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
-use Filament\Forms\Components\TagsInput;
 use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\Toggle;
 use Filament\Resources\Resource;
-use Filament\Schemas\Components\Section;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\IconColumn;
-use Filament\Tables\Columns\ImageColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
+use UnitEnum;
 
 class PostResource extends Resource
 {
@@ -46,7 +43,7 @@ class PostResource extends Resource
 
     protected static ?string $recordTitleAttribute = 'title';
 
-    public static function getEloquentQuery(): \Illuminate\Database\Eloquent\Builder
+    public static function getEloquentQuery(): Builder
     {
         return parent::getEloquentQuery()->whereNull('parent_id');
     }
@@ -57,7 +54,7 @@ class PostResource extends Resource
             ->columns(2)
             ->components([
                 Select::make('board_id')->relationship('board', 'name')->required()->live(),
-                Select::make('category')->options(fn ($get) => collect(\App\Models\Board::find($get('board_id'))?->categories ?? [])->mapWithKeys(fn ($c) => [$c => $c])->all()),
+                Select::make('category')->options(fn ($get) => collect(Board::find($get('board_id'))?->categories ?? [])->mapWithKeys(fn ($c) => [$c => $c])->all()),
                 TextInput::make('title')->required()->columnSpanFull(),
                 TextInput::make('author_name'),
                 DateTimePicker::make('published_at')->default(now()),
@@ -71,7 +68,7 @@ class PostResource extends Resource
                         'original_name' => filled($data['original_name'] ?? null) ? $data['original_name'] : $record->original_name,
                     ]))->columnSpanFull()->columns(2)
                     ->schema([
-                        FileUpload::make('path')->label('File')->disk('uploads')->directory(fn ($get) => 'file/'.(\App\Models\Board::find($get('../../board_id'))?->slug ?? 'misc'))
+                        FileUpload::make('path')->label('File')->disk('uploads')->directory(fn ($get) => 'file/'.(Board::find($get('../../board_id'))?->slug ?? 'misc'))
                             ->storeFileNamesIn('original_name')->visibility('public')
                             ->required(fn ($record) => $record === null),
                         TextInput::make('original_name')->label('File name'),

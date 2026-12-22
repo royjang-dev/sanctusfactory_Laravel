@@ -10,6 +10,7 @@ use App\Models\Post;
 use App\Models\Publication;
 use App\Models\ResearchArea;
 use App\Models\ResearchTopic;
+use App\Support\SoftwareHtmlParser;
 use Illuminate\Http\Request;
 
 class SiteController extends Controller
@@ -50,13 +51,10 @@ class SiteController extends Controller
             'news' => $featured('media', 2),
             'papers' => $featured('papers', 6),
             // Used by the modern theme only.
-            'areas' => ResearchArea::withCount('topics')->orderByDesc('sort_order')->get(),
             'latestNews' => Post::with(['board', 'attachments'])
                 ->whereHas('board', fn ($q) => $q->whereIn('slug', ['media', 'papers']))
                 ->whereNull('parent_id')->where('is_secret', false)
                 ->orderByDesc('published_at')->orderByDesc('id')->limit(6)->get(),
-            'recentPubs' => Publication::with('tags')->where('is_visible', true)->where('section', 'major_conference')
-                ->orderByDesc('year')->orderByDesc('sort_order')->limit(6)->get(),
             'stats' => [
                 'publications' => Publication::where('is_visible', true)->count(),
                 'members' => Person::where('is_visible', true)->where('status', 'member')->count(),
@@ -123,7 +121,7 @@ class SiteController extends Controller
 
         return view('site.page', [
             'title' => 'Research', 'subTitle' => $subTitle, 'nav' => "research.$page", 'html' => $html, 'wrap' => false,
-            'software' => $page === 'software' ? \App\Support\SoftwareHtmlParser::parse($html) : [],
+            'software' => $page === 'software' ? SoftwareHtmlParser::parse($html) : [],
         ]);
     }
 

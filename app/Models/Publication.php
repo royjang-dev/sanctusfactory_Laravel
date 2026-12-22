@@ -3,6 +3,8 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Support\Str;
 
 class Publication extends Model
 {
@@ -27,7 +29,7 @@ class Publication extends Model
 
     protected $casts = ['published_at' => 'datetime', 'is_visible' => 'boolean'];
 
-    public function tags(): \Illuminate\Database\Eloquent\Relations\HasMany
+    public function tags(): HasMany
     {
         return $this->hasMany(PublicationTag::class)->orderBy('position');
     }
@@ -56,7 +58,7 @@ class Publication extends Model
             return self::text($m[1]);
         }
 
-        return \Illuminate\Support\Str::before($this->venueText(), ' (');
+        return Str::before($this->venueText(), ' (');
     }
 
     /** First link worth showing on the title: PDF, else project, else OpenReview. */

@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class PublicationTag extends Model
 {
@@ -10,7 +11,7 @@ class PublicationTag extends Model
 
     public $timestamps = false;
 
-    public function publication(): \Illuminate\Database\Eloquent\Relations\BelongsTo
+    public function publication(): BelongsTo
     {
         return $this->belongsTo(Publication::class);
     }

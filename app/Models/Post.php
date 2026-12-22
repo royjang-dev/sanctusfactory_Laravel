@@ -3,6 +3,8 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Post extends Model
 {
@@ -10,22 +12,22 @@ class Post extends Model
 
     protected $casts = ['extra' => 'array', 'published_at' => 'datetime', 'is_notice' => 'boolean', 'is_secret' => 'boolean', 'is_featured' => 'boolean'];
 
-    public function board(): \Illuminate\Database\Eloquent\Relations\BelongsTo
+    public function board(): BelongsTo
     {
         return $this->belongsTo(Board::class);
     }
 
-    public function user(): \Illuminate\Database\Eloquent\Relations\BelongsTo
+    public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
     }
 
-    public function comments(): \Illuminate\Database\Eloquent\Relations\HasMany
+    public function comments(): HasMany
     {
         return $this->hasMany(Post::class, 'parent_id');
     }
 
-    public function attachments(): \Illuminate\Database\Eloquent\Relations\HasMany
+    public function attachments(): HasMany
     {
         return $this->hasMany(Attachment::class)->orderBy('sort_order');
     }

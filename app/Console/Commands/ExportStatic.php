@@ -184,12 +184,28 @@ class ExportStatic extends Command
             ];
         })->all());
 
-        foreach (['related_links' => 'related-links', 'lectures' => 'lectures'] as $slug => $file) {
-            $this->write($file, ['html' => $this->html(Page::where('slug', $slug)->value('content'), $file)]);
-        }
+        $this->write('related-links', ['html' => $this->html(Page::where('slug', 'related_links')->value('content'), 'related-links')]);
+        $this->write('lectures', $this->lectures((string) Page::where('slug', 'lectures')->value('content')));
 
         $this->write('software', array_map(fn ($s, $i) => $this->compact(['image' => $this->file($s['image'], 'software/'.Str::limit(Str::slug($s['title']), 60, ''))] + $s),
             $items = SoftwareHtmlParser::parse((string) Page::where('slug', 'software')->value('content')), array_keys($items)));
+    }
+
+    /** The Lectures page as groups of courses: name, course code and terms. */
+    private function lectures(string $html): array
+    {
+        $groups = [];
+        foreach (array_slice(preg_split('#<h3[^>]*>#', $html), 1) as $part) {
+            [$title, $body] = explode('</h3>', $part, 2);
+            preg_match_all('#<dt>(.*?)</dt>(.*?)(?=<dt>|$)#s', $body, $m, PREG_SET_ORDER);
+            $groups[] = ['title' => $this->text($title), 'courses' => array_map(function ($c) {
+                preg_match('/^(.*?)\s*(\([^()]*\))?$/u', $this->text($c[1]), $name);
+
+                return ['name' => $name[1], 'code' => $name[2] ?? '', 'terms' => preg_split('/\s*,\s*/', $this->text($c[2]))];
+            }, $m)];
+        }
+
+        return $groups;
     }
 
     /** Topic text: the old site's detail page for that topic (the topics' own text field only ever held test data). */
@@ -278,7 +294,7 @@ class ExportStatic extends Command
                     'kind' => $p->section === 'major_journal' ? 'journal' : null,
                     'tags' => $tags,
                     'links' => $this->compact([
-                        'PDF' => $p->pdf_url ?: $this->file($p->pdf_file, 'papers/'.$file.'-'.$p->id), 'Code' => $p->github_url, 'Project' => $p->project_url,
+                        'PDF' => (str_starts_with((string) $p->pdf_url, 'http') ? $p->pdf_url : null) ?: $this->file($p->pdf_file, 'papers/'.$file.'-'.$p->id), 'Code' => $p->github_url, 'Project' => $p->project_url,
                         'OpenReview' => $p->openreview_url, 'Video' => $p->youtube_url, 'Slides' => $p->slides_url, 'Dataset' => $p->dataset_url ?: $dataset,
                     ]),
                 ]);

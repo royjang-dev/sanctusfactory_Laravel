@@ -27,7 +27,8 @@ export const nav = [
     ] },
     { label: 'News', url: '/news/', key: 'news' },
     { label: 'Lectures', url: '/lectures/', key: 'lectures' },
-    ...(site.intranetUrl ? [{ label: 'Intranet', url: site.intranetUrl, key: 'intranet' }] : []),
+    // Not clickable until "intranetUrl" in site.json has the address of the lab server.
+    { label: 'Intranet', url: site.intranetUrl || null, key: 'intranet' },
 ];
 
 export const isActive = (current, item) =>

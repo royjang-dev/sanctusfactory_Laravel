@@ -1,5 +1,5 @@
 {
-    "title": "Artificial Intelligence Machine Learning Lab.",
+    "title": "Artificial Intelligence\nMachine Learning Lab",
     "tagline": "Established under the guidance of Professor Chang D. Yoo at KAIST.",
     "notice": "CAUSALSENSE coming soon!",
     "banners": [
@@ -19,21 +19,25 @@
     },
     "workingOn": [
         {
-            "title": "Physical AI",
-            "text": "Exploring robot intelligence through reinforcement learning combined with large language models (LLMs).",
-            "image": "/media/home/physical-ai.webp",
+            "title": "Image · Video · Audio · Speech Diffusion",
+            "text": "Generative diffusion models that create and edit images, video, audio and speech.",
+            "image": "/media/home/image-video-speech-diffusion.webp",
+            "fit": "contain",
+            "color": "green",
             "link": "/research/"
         },
         {
             "title": "Agentic AI",
             "text": "Developing agentic AI systems that autonomously plan, reason, use tools, and execute complex tasks to achieve defined goals.",
             "image": "/media/home/agentic-ai.webp",
+            "color": "blue",
             "link": "/research/"
         },
         {
-            "title": "Image, Video, Speech Diffusion",
-            "text": "Research on generative diffusion models for generating and editing images, videos, and speech.",
-            "image": "/media/home/image-video-speech-diffusion.webp",
+            "title": "Physical AI",
+            "text": "Exploring robot intelligence through reinforcement learning combined with large language models (LLMs).",
+            "image": "/img/topics/physical-ai.jpg",
+            "color": "red",
             "link": "/research/"
         }
     ],

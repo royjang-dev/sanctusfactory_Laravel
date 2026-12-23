@@ -8,7 +8,7 @@ Edit the files in `src/data/`, on GitHub (open the file, press the pencil, commi
 
 | What | File |
 | --- | --- |
-| Home page: title, notice, banner photos, cards, research centers | `home.json`, `home-topics.json` |
+| Home page: title, notice, banner photos, cards, research centers | `home.json` |
 | Announcements on the home page (shown between two dates) | `popups.json` |
 | News, paper news, activity | `news.json`, `paper-news.json`, `activity.json` |
 | Professor | `professor.json` |

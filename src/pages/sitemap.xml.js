@@ -7,7 +7,7 @@ import { url } from '../lib/url.js';
 export const GET = ({ site }) => {
     const paths = new Set([
         '/', '/family/bio/',
-        ...nav.flatMap((item) => [item.url, ...(item.children ?? []).map((c) => c.url)]).filter((u) => u.startsWith('/')),
+        ...nav.flatMap((item) => [item.url, ...(item.children ?? []).map((c) => c.url)]).filter((u) => u?.startsWith('/')),
         ...Object.keys(publicationPages).map((list) => `/publications/${list}/`),
         ...research.flatMap((a) => a.topics.filter((t) => t.html).map((t) => `/research/topics/${t.slug}/`)),
         ...Object.values(boards).flatMap((b) => b.posts.map((p) => `${b.base}${p.id}/`)),

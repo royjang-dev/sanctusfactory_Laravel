@@ -30,7 +30,7 @@ const side = sideMenu && children.length > 1;
 
 	<div class:list={['container-x py-10 lg:py-12', side && 'grid gap-10 lg:grid-cols-[210px_minmax(0,1fr)] lg:gap-16']}>
 		{side && (
-		<aside class="min-w-0 lg:sticky lg:top-28 lg:self-start">
+		<aside class="min-w-0 lg:sticky lg:top-32 lg:self-start">
 			<ul class="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:gap-0 lg:overflow-visible lg:border-y lg:border-slate-200 lg:pb-0">
 				{children.map((child) => {
 					const active = isActive(nav, child);

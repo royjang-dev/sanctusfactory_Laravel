@@ -28,6 +28,8 @@
 
 @layer base {
     html { scroll-behavior: smooth; }
+    :root { --header: 72px; }
+    @media (min-width: 64rem) { :root { --header: 96px; } }
     body { @apply bg-white font-sans text-[15px] text-[#4c5a48] antialiased; letter-spacing: -0.01em; word-break: keep-all; }
     h1, h2, h3, h4 { @apply text-ink; letter-spacing: -0.025em; }
 }

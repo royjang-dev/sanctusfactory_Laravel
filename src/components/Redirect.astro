@@ -1,0 +1,17 @@
+---
+/** Sends an old address to its new page. */
+import { url } from '../lib/url.js';
+
+const target = url(Astro.props.to);
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>U-AIM · KAIST</title>
+	<meta name="robots" content="noindex">
+	<link rel="canonical" href={new URL(target, Astro.site)}>
+	<meta http-equiv="refresh" content={`0; url=${target}`}>
+</head>
+<body><a href={target}>This page has moved.</a></body>
+</html>

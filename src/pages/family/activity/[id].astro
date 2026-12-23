@@ -1,0 +1,7 @@
+---
+import Post from '../../../components/Post.astro';
+import { boards, postPaths } from '../../../lib/boards.js';
+
+export const getStaticPaths = () => postPaths(boards.activity);
+---
+<Post board={boards.activity} {...Astro.props} />

@@ -1,0 +1,36 @@
+---
+/** One page of a board (News, Papers, Activity) as cards, with page numbers. */
+import { cover } from '../lib/boards.js';
+import { shortDate } from '../lib/text.js';
+import { url } from '../lib/url.js';
+import Thumb from './Thumb.astro';
+
+const { page, base } = Astro.props;
+const address = (n) => url(n === 1 ? base : `${base}page/${n}/`);
+const numbers = Array.from({ length: page.lastPage }, (_, i) => i + 1);
+---
+<ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+	{page.data.map((post) => (
+	<li>
+		<a href={url(`${base}${post.id}/`)} class="card group flex h-full flex-col overflow-hidden">
+			<div class="relative aspect-[16/10] overflow-hidden">
+				<Thumb src={cover(post)} alt={post.title} />
+				{post.notice && <span class="chip absolute left-3 top-3 bg-brand-600 text-white">Notice</span>}
+			</div>
+			<div class="flex flex-1 flex-col p-5">
+				{post.date && <time class="text-xs text-slate-500" datetime={post.date}>{shortDate(post.date)}</time>}
+				<h3 class="mt-1.5 line-clamp-3 font-semibold leading-snug text-slate-900 group-hover:text-brand-600">{post.title}</h3>
+			</div>
+		</a>
+	</li>
+	))}
+</ul>
+{page.lastPage > 1 && (
+<nav aria-label="Pagination" class="mt-10 flex flex-wrap items-center justify-center gap-1 text-sm">
+	{page.currentPage > 1 && <a href={address(page.currentPage - 1)} rel="prev" class="rounded-full px-3 py-2 text-slate-600 hover:bg-slate-100" aria-label="Previous">←</a>}
+	{numbers.map((n) => n === page.currentPage
+		? <span aria-current="page" class="flex h-9 min-w-9 items-center justify-center rounded-full bg-brand-600 px-3 font-semibold text-white">{n}</span>
+		: <a href={address(n)} class="flex h-9 min-w-9 items-center justify-center rounded-full px-3 text-slate-600 hover:bg-slate-100">{n}</a>)}
+	{page.currentPage < page.lastPage && <a href={address(page.currentPage + 1)} rel="next" class="rounded-full px-3 py-2 text-slate-600 hover:bg-slate-100" aria-label="Next">→</a>}
+</nav>
+)}

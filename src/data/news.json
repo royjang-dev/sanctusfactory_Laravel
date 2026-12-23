@@ -1,0 +1,1250 @@
+[
+    {
+        "id": 145,
+        "date": "2026-10-24",
+        "title": "[News] Professor Chang D. Yoo Appointed as Area Chair for ICML 2027",
+        "images": [
+            "/media/news/145.webp"
+        ],
+        "html": "Professor Chang D. Yoo has been invited to serve as an Area Chair for the Forty-fourth International Conference on Machine Learning (ICML 2027)."
+    },
+    {
+        "id": 144,
+        "date": "2026-09-15",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/144.webp"
+        ],
+        "html": "In this fall semester of 2026, AIM lab has three new master students, Eunho Chung, Amirreza Valaei, and Mohammad Mahdi Razmjoo (pictured from left to right).\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 143,
+        "date": "2026-09-09",
+        "title": "[Internship] Amazon Internship",
+        "featured": true,
+        "images": [
+            "/media/news/143.webp",
+            "/media/news/143-2.webp"
+        ],
+        "html": "우리 연구실의 윤희석 박사과정과 Joshua 박사과정이 Amazon 인턴십에 선발되었습니다.\n두 학생은 각각 미국 시애틀과 보스턴에서 인턴십을 수행하며, 다양한 연구 경험을 쌓고 연구 역량을 한층 더 발전시킬 예정입니다.\n진심으로 축하드립니다!\nWe are pleased to announce that Heeseok Yoon (Ph.D. candidate) and Tee Joshua Tian Jin (Ph.D. candidate) from our lab have been selected for internships at Amazon.\nHeeseok Yoon will carry out his internship in Seattle, Washington, while Tee Joshua Tian Jin will conduct his internship in Boston, Massachusetts, where they will gain valuable research experience.\nCongratulations on this great opportunity!"
+    },
+    {
+        "id": 142,
+        "date": "2026-08-26",
+        "title": "[교수 임용] 강해용 박사, 덕성여자대학교 디지털소프트웨어공학부 전임교원 임용",
+        "featured": true,
+        "images": [
+            "/media/news/142.webp"
+        ],
+        "html": "우리 연구실 졸업생인 강해용 박사가 2026년 9월 1일부로 덕성여자대학교 디지털소프트웨어공학부 전임교원으로 임용되었습니다.\n강해용 박사는 한국에서 고등학교를 졸업한 후 일본에서 한일이공계국비유학생으로 학사와 석사과정을 마치고, KAIST 전기및전자공학부에서 박사학위를 취득하였습니다. 박사학위 취득 후에는 곧바로 창업에 도전하여 수년간 AI 기술의 사업화를 이끌었으며, 성공적인 Exit을 경험한 뒤 학계로 복귀하였습니다. 한국과 일본에서의 교육·연구 경험에 더해 창업과 기술사업화까지 경험한 독특한 이력을 갖고 있습니다.\n강 박사는 대규모 언어 모델(Large Language Models, LLMs), 연속 학습(Continual Learning), 매개변수 효율적 파인튜닝(Parameter-Efficient Fine-Tuning, PEFT)을 주요 연구 분야로 연구를 수행해 왔으며, 연구 성과를 인공지능 분야의 주요 국제 학술대회인 ICML, ICLR과 대표적인 국제 저널인 IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 등에 발표하였습니다.\n덕성여자대학교에서는 기존의 LLM 및 연속 학습 연구를 기반으로 연구 영역을 Continual Adaptive AI, AI Agents, Physical AI로 확장하여, 변화하는 환경과 새로운 경험으로부터 지속적으로 학습하고 적응할 수 있는 지능형 AI 시스템을 연구할 예정입니다.\n한국에서 시작하여 일본과 KAIST에서 학업과 연구를 이어가고, 창업과 기술사업화를 거쳐 새로운 학문적 도전을 시작하는 강해용 박사의 전임교원 임용을 진심으로 축하드립니다.\n----------\nWe are pleased to announce that Dr. Haeyong Kang, a former member of Prof. Chang D. Yoo’s laboratory (U-AIM) in the School of Electrical Engineering at KAIST, has been appointed as a faculty member in the School of Digital Software Engineering at Duksung Women’s University, effective September 1, 2026.\nAfter graduating from high school in Korea, Dr. Kang pursued his bachelor’s and master’s degrees as Korea-Japan Joint Government Scholarship Program's student in Japan before completing his Ph.D. in Electrical Engineering at KAIST. Following his Ph.D., he embarked on an entrepreneurial journey, spending several years commercializing AI technologies and achieving a successful startup exit before returning to academia. His career thus brings together diverse academic experiences in Korea and Japan with hands-on experience in entrepreneurship and technology commercialization.\nDr. Kang’s research interests include Large Language Models (LLMs), Continual Learning, and Parameter-Efficient Fine-Tuning (PEFT). His research has been published at leading international AI conferences, including ICML and ICLR, as well as in IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI).\nAt Duksung Women’s University, Dr. Kang plans to expand his research toward Continual Adaptive AI, AI Agents, and Physical AI, with the goal of developing intelligent AI systems capable of continuously learning and adapting to changing environments and new experiences.\nWe sincerely congratulate Dr. Kang on his faculty appointment and wish him great success in this exciting new chapter of his academic career."
+    },
+    {
+        "id": 141,
+        "date": "2026-08-20",
+        "title": "[News] Professor Chang D. Yoo Appointed as a Senior Program Committe for ICLR 2027",
+        "images": [
+            "/media/news/141.webp"
+        ],
+        "html": "Professor Chang D. Yoo has been invited to serve as a Senior Program Committe for the Fifteenth International Conference on Learning Representations (ICLR 2027)."
+    },
+    {
+        "id": 140,
+        "date": "2026-08-11",
+        "title": "과기정통부 「AX선도 창업가형 인재양성센터」 최종 선정 및 AX DeepTech Bridge Center 개소",
+        "images": [
+            "/media/news/140.webp"
+        ],
+        "html": "우리 연구실이 과학기술정보통신부와 정보통신기획평가원(IITP)이 추진하는 AI·디지털 기반 창업인재양성 사업에 최종 선정되었습니다.\n이와 관련된 기사 링크는 아래와 같습니다.\nLink: https://ee.kaist.ac.kr/research-achieve/%ea%b3%bc%ea%b8%b0%ec%a0%95%ed%86%b5%eb%b6%80-%e3%80%8cax%ec%84%a0%eb%8f%84-%ec%b0%bd%ec%97%85%ea%b0%80%ed%98%95-%ec%9d%b8%ec%9e%ac%ec%96%91%ec%84%b1%ec%84%bc%ed%84%b0%e3%80%8d-%ec%b5%9c%ec%a2%85/"
+    },
+    {
+        "id": 139,
+        "date": "2026-08-07",
+        "title": "[파이낸셜 뉴스] \"피지컬 AI, 똑똑함보다 믿을 수 있다는 '신뢰도'가 핵심\" - 유창동 교수님 인터뷰",
+        "images": [
+            "/media/news/139.webp",
+            "/media/news/139-2.webp",
+            "/media/news/139-3.webp",
+            "/media/news/139-4.webp",
+            "/media/news/139-5.webp"
+        ],
+        "html": "파이낸셜뉴스에 유창동 교수님의 인터뷰가 소개되었습니다.\n해당 인터뷰에서는 피지컬 AI의 개념과 현재 기술 수준, 글로벌 경쟁 구도, 그리고 한국이 제조 데이터와 산업 현장을 기반으로 어떤 경쟁력을 확보해야 하는지에 대한 견해를 심도 있게 다루고 있습니다.\n또한 우리 연구실에서 개발한 VOTP(Video-based Optimal Transport Preference) 기술을 통해 피지컬 AI의 핵심 과제인 데이터 효율성과 선호 학습 문제를 어떻게 해결할 수 있는지도 함께 소개되었습니다.\n기사 원문: https://www.fnnews.com/news/202608051848474522"
+    },
+    {
+        "id": 138,
+        "date": "2026-07-26",
+        "title": "[News] Professor Chang D. Yoo Appointed as Area Chair for AAAI 2027",
+        "images": [
+            "/media/news/138.webp"
+        ],
+        "html": "Professor Chang D. Yoo has been invited to serve as an Area Chair for the 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027)."
+    },
+    {
+        "id": 137,
+        "date": "2026-06-29",
+        "title": "[SBS 뉴스] 피지컬 AI 학습법의 진화 – 유창동 교수님 인터뷰",
+        "featured": true,
+        "images": [
+            "/media/news/137.webp",
+            "/media/news/137-2.webp",
+            "/media/news/137-3.webp"
+        ],
+        "youtube": "1CSjr_TR1Lw",
+        "html": "우리 연구실이 SBS 8뉴스 「로봇이 ‘좋은 행동’을 배우려면?… 피지컬 AI 학습법의 진화」 보도에 소개되었습니다.\n이번 뉴스에서는 유창동 교수님의 인터뷰와 함께, 우리 연구실의 피지컬 AI(Physical AI) 연구 및 실험 현장이 소개되었습니다.\nOur lab was featured in the SBS 8 News report, “How Can Robots Learn ‘Good Behavior’? The Evolution of Physical AI Training.”\nThe news segment included an interview with Prof. Yoo and showcased our lab’s Physical AI research and experimental environment.\nVideo: https://www.youtube.com/watch?v=1CSjr_TR1Lw"
+    },
+    {
+        "id": 136,
+        "date": "2026-06-11",
+        "title": "[인공지능신문] “사람처럼 판단하는 로봇, 생각보다 빨리 온다.”...KAIST, 피지컬 AI 핵심 난제 해결",
+        "images": [
+            "/media/news/136.webp"
+        ],
+        "html": "기사 제목: “사람처럼 판단하는 로봇, 생각보다 빨리 온다.”...KAIST, 피지컬 AI 핵심 난제 해결\nhttps://www.aitimes.kr/news/articleView.html?idxno=40420&amp;fbclid=IwY2xjawSXMktleHRuA2FlbQIxMQBicmlkETFKVDBld24ycDZnYkpEREZqc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHkzNreY9F0y9bhvr1dWGEMgkAJUwsBuomP_bz4YeYjHJBXnK__HflSjGCm4w_aem_v5KGp9jQRGm8YUoNcquf6w\n우리 연구실에서 수행한 Physical AI 연구 성과가 인공지능 신문에 게재되었습니다.\nOur Physical AI research has been featured in AI Times."
+    },
+    {
+        "id": 135,
+        "date": "2026-06-11",
+        "title": "[조선일보] 영상 몇 개만 보여줘도 로봇이 학습한다…KAIST, 피지컬 AI 원천기술 개발",
+        "featured": true,
+        "images": [
+            "/media/news/135.webp"
+        ],
+        "html": "기사 제목: 영상 몇 개만 보여줘도 로봇이 학습한다…KAIST, 피지컬 AI 원천기술 개발\nhttps://www.chosun.com/economy/science/2026/06/07/NVEUJ7HMH5CT7OC24SMGOP56UM/\n우리 연구실에서 수행한 Physical AI 연구 성과가 조선일보에 게재되었습니다.\nOur Physical AI research has been featured in The Chosun Media."
+    },
+    {
+        "id": 134,
+        "date": "2026-06-01",
+        "title": "[News] ICML 2026 Oral Presentation",
+        "images": [
+            "/media/news/134.webp",
+            "/media/news/134-2.webp",
+            "/media/news/134-3.webp"
+        ],
+        "html": "We are pleased to announce that our research paper, \"Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning\" by Tung Minh Luu, Hwanhee Kim, Younghwan Lee, and Chang D. Yoo, has been selected for an Oral Presentation at the International Conference on Machine Learning (ICML 2026).\nAmong 23,918 submissions, only 168 papers were selected for oral presentations, corresponding to an acceptance rate of approximately 0.7%.\nCongratulations to all authors on this outstanding achievement, and thank you for your hard work and dedication!"
+    },
+    {
+        "id": 133,
+        "date": "2026-03-25",
+        "title": "[News] Professor Chang D. Yoo Appointed as Area Chair for NeurIPS 2026",
+        "images": [
+            "/media/news/133.webp"
+        ],
+        "html": "Professor Chang D. Yoo has been invited to serve as an Area Chair for the NeurIPS 2026 (The Fortieth Annual Conference on Neural Information Processing Systems)."
+    },
+    {
+        "id": 132,
+        "date": "2026-02-25",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/132.webp"
+        ],
+        "html": "In this spring semester of 2026, AIM lab has two new master students, Hyeon Seo Yun, and Seungmin Cha (pictured from left to right).\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 131,
+        "date": "2026-01-28",
+        "title": "[교수 임용] 윤선재 박사 중앙대학교 소프트웨어대학 AI학과 전임교원 임용",
+        "images": [
+            "/media/news/131.webp"
+        ],
+        "html": "우리 연구실 U-AIM(Artificial Intelligence &amp; Machine Learning Lab) 졸업생 윤선재 박사가 2026년 3월 1일부로 중앙대학교 소프트웨어대학 AI학과 전임교원으로 임용되었습니다.\n윤선재 박사는 2025년 2월 KAIST 전기 및 전자공학부에서 박사학위를 취득한 후 현재까지 KAIST 정보전자연구소에서 연수연구원으로 근무 중입니다.\n주요 연구 분야는 생성형 인공지능으로 “확산형 모델 기반 비디오 편집”이라는 주제로 박사학위논문을 발표하여 박사학위 우수 논문상을 수상하였으며, NeurIPS, ICML, ICCV 등 인공지능 분야 다수의 논문을 발표하였습니다.\n진심으로 축하드립니다 :)\n[Faculty Appointment] Dr. Sunjae Yoon Appointed as Faculty in the Department of AI, College of Software, Chung-Ang University\nWe are pleased to announce that Dr. Sunjae Yoon, an alumnus of our lab, has been appointed as faculty in the Department of Artificial Intelligence, College of Software, Chung-Ang University, effective March 1, 2026.\nDr. Yoon received his Ph.D. in Electrical Engineering from KAIST in February 2025 and is currently a Research Fellow at the KAIST Institute for Information &amp; Electronics Research.\nHis primary research interests are in generative artificial intelligence. His doctoral dissertation, titled “Diffusion Model-Based Video Editing,” received the Outstanding Ph.D. Dissertation Award, and he has published numerous papers in leading AI conferences, including NeurIPS, ICML, and ICCV.\nWe extend our sincere congratulations on this well-deserved achievement!"
+    },
+    {
+        "id": 130,
+        "date": "2025-12-29",
+        "title": "[News] Professor Chang D. Yoo Appointed as Area Chair for ECCV 2026",
+        "images": [
+            "/media/news/130.webp"
+        ],
+        "html": "Professor Chang D. Yoo has been invited to serve as an Area Chair for the European Conference on Computer Vision (ECCV) 2026."
+    },
+    {
+        "id": 129,
+        "date": "2025-11-21",
+        "title": "[News] Professor Chang D. Yoo Appointed as Local Chair for ICML 2026",
+        "images": [
+            "/media/news/129.webp"
+        ],
+        "html": "Professor Chang D. Yoo has been invited to serve as a Local Chair for the 43rd International Conference on Machine Learning (ICML 2026)."
+    },
+    {
+        "id": 128,
+        "date": "2025-10-24",
+        "title": "Eunseop Yoon Selected as a 2025 Google PhD Fellow",
+        "images": [
+            "/media/news/128.webp",
+            "/media/news/128-2.webp"
+        ],
+        "html": "우리 연구실 윤은섭 박사과정이 ‘2025 구글 PhD 펠로우’에 선정되었습니다.\n진심으로 축하드립니다!\nOur PhD student Eunseop Yoon has been selected as a 2025 Google PhD Fellow.\nCongratulations on this remarkable achievement!\nlink:\nhttps://research.google/programs-and-events/phd-fellowship/recipients/"
+    },
+    {
+        "id": 125,
+        "date": "2025-09-10",
+        "title": "[Internship] Naver Labs Internship",
+        "images": [
+            "/media/news/125.webp",
+            "/media/news/125-2.webp"
+        ],
+        "html": "우리 연구실 구관형 박사과정이 Naver Labs 인턴십에 선발되었습니다.\n구관형 박사과정은 많은 것을 배우고 오겠다고 다짐하였습니다..!\n진심으로 축하드립니다!\nWe are pleased to announce that Gwanhyeong Koo (Ph.D. candidate) from our lab has been selected for an internship at Naver Labs.\nCongratulations on this opportunity!"
+    },
+    {
+        "id": 124,
+        "date": "2025-09-10",
+        "title": "[Internship] Microsoft Research Asia Internship",
+        "images": [
+            "/media/news/124.webp",
+            "/media/news/124-2.webp"
+        ],
+        "html": "우리 연구실 홍지우 박사과정과 윤희석 박사과정이 Microsoft Research Asia 인턴십에 선발되었습니다.\n두 학생은 앞으로 베이징에 위치한 Microsoft Research Asia에서 인턴십을 수행하며 연구 경험을 쌓게 됩니다.\n진심으로 축하드립니다!\nWe are pleased to announce that Jiwoo Hong (Ph.D. candidate) and Heeseok Yoon (Ph.D. candidate) from our lab have been selected for an internship at Microsoft Research Asia.\nThey will join the Beijing office of Microsoft Research Asia to carry out their internship and gain valuable research experience.\nCongratulations on this great opportunity!"
+    },
+    {
+        "id": 123,
+        "date": "2025-09-10",
+        "title": "[Scholarship] 삼성전자 로보틱스 인재양성 프로그램(REPS) 장학생 선정",
+        "images": [
+            "/media/news/123.webp",
+            "/media/news/123-2.webp"
+        ],
+        "html": "우리 연구실 이영환 석사과정이 삼성전자 로보틱스 인재양성 프로그램 (REPS: Robotics Educational Program for Samsung Electronics) 장학생으로 선정되었습니다.\n이영환 석사과정은 앞으로 삼성전자의 지원을 받아 연구와 학업을 이어가게 됩니다.\n자세한 내용은 KAIST 로보틱스 프로그램 홈페이지를 참고하시기 바랍니다.\n진심으로 축하드립니다!\n[Scholarship] Selected for the Samsung Electronics Robotics Educational Program (REPS)\nWe are delighted to announce that Mr. Young Hwan Lee, a Master’s student in our lab, has been selected as a scholar of the Samsung Electronics Robotics Educational Program (REPS).\nWith the support of Samsung Electronics, he will continue his research and academic journey in the field of robotics.\nFor more details, please visit the KAIST Robotics Program Website.\nCongratulations on this remarkable achievement!"
+    },
+    {
+        "id": 122,
+        "date": "2025-09-10",
+        "title": "[Fellowship] Jang Young Sil Fellow Program",
+        "images": [
+            "/media/news/122.webp"
+        ],
+        "html": "우리 연구실 Pham Xuan Trung 연구원이 장영실 펠로우 프로그램에 선정되었습니다.\n진심으로 축하드립니다!\nWe are pleased to announce that Mr. Pham Xuan Trung from our lab has been selected for the Jang Young Sil Fellow Program.\nCongratulations on this great achievement!"
+    },
+    {
+        "id": 121,
+        "date": "2025-08-27",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/121.webp"
+        ],
+        "html": "In this fall semester of 2025, AIM lab has three new master students, Kyuwon Kim, Seungyeon Ryu and Dahua Feng (pictured from left to right).\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 120,
+        "date": "2025-08-04",
+        "title": "유창동 교수님 [조선일보]: '소버린 AI' 외치기 전에 오용 막을 철학부터 만들자 (2025.08.03)",
+        "images": [
+            "/media/news/120.webp"
+        ],
+        "html": "유창동 교수님께서 \"소버린 AI 외치기 전에 오용 막을 철학부터 만들자 \"주제로 기사를 발간하셨습니다.\n자세한 기사의 내용은 아래의 링크 참고 바랍니다.\n기사 링크\n링크: https://www.chosun.com/opinion/contribution/2025/08/03/6Z4YATKCHFCWHBVAN55MGMJQEQ/?outputType=amp"
+    },
+    {
+        "id": 119,
+        "date": "2025-08-01",
+        "title": "[홍보/PR] Physical AI를 위한 차세대 강화학습 프레임워크 ‘ERL-VLM’ 및 ‘PLARE’ 개발 / EE Prof. Changdong Yoo’s research team develops next-generation reinforcement learning frameworks for Physical AI: ‘ERL-VLM’ and ‘PLARE",
+        "images": [
+            "/media/news/119.webp",
+            "/media/news/119-2.webp",
+            "/media/news/119-3.webp",
+            "/media/news/119-4.webp"
+        ],
+        "html": "우리 연구실의 연구 성과가 학과에 홍보되었습니다.\n제목: 전기및전자공학부 유창동 교수팀, Physical AI를 위한 차세대 강화학습 프레임워크 ‘ERL-VLM’ 및 ‘PLARE’ 개발\n링크: https://ee.kaist.ac.kr/research-achieve/physical-ai%eb%a5%bc-%ec%9c%84%ed%95%9c-%ec%b0%a8%ec%84%b8%eb%8c%80-%ea%b0%95%ed%99%94%ed%95%99%ec%8a%b5-%ed%94%84%eb%a0%88%ec%9e%84%ec%9b%8c%ed%81%ac-erl-vlm-%eb%b0%8f-plar/"
+    },
+    {
+        "id": 118,
+        "date": "2025-08-01",
+        "title": "[News] Professor Chang D. Yoo Appointed to AAAI-26 Senior Program Committee",
+        "images": [
+            "/media/news/118.webp"
+        ],
+        "html": "Professor Chang D. Yoo has been invited to serve on the Senior Program Committee for the 40th AAAI Conference on Artificial Intelligence (AAAI-26)."
+    },
+    {
+        "id": 117,
+        "date": "2025-07-30",
+        "title": "[임원 승진] 주시현 석사 졸업생 현대차그룹 상무 승진",
+        "images": [
+            "/media/news/117.webp",
+            "/media/news/117-2.webp"
+        ],
+        "html": "우리 연구실 U-AIM(Artificial Intelligence &amp; Machine Learning Lab) 졸업생 주시현 석사(지도교수: 유창동)가 현대자동차그룹 최연소 신임 상무(임원)로 승진하였습니다. (24.12.10)\n주시현 상무는 2011년 2월에 U-AIM 연구실에서 인공지능 및 머신러닝 분야로 석사학위를 취득한 후, 현대자동차그룹에 입사하여 로보틱스지능SW팀장(책임연구원)으로 재직해 왔습니다. 그동안 현대자동차그룹의 로보틱스 및 소프트웨어 기술 개발을 선도하며 탁월한 연구 역량과 리더십을 발휘해왔고, 이번 인사에서 조직 내 두터운 신뢰를 바탕으로 최연소 상무로 발탁되었습니다.\n주시현 상무는 현재 로봇 지능화를 위한 영상 및 음성 기반 인공지능 모델 SW 기술을 연구 개발하고 있습니다. 실내외 배송, 패트롤, 공장 보전 등 다양한 로봇 서비스의 구현과 실환경 검증 및 기술 양산화를 위한 연구를 수행 중이며, 이전에는 딥러닝 및 기계학습 기반의 제스처 및 필기 인식 기술 개발로 차량 양산 적용의 성과를 낸 바 있습니다. 주시현 상무는 앞으로 현대자동차그룹의 로보틱스와 인공지능 기술 경쟁력 강화에 핵심적인 역할을 수행할 것으로 기대됩니다.\n기사 링크: https://www.joongang.co.kr/article/25298831\n------------------------------------------\nSihyun Joo, a graduate of our department’s Artificial Intelligence &amp; Machine Learning Lab (U-AIM) under the supervision of Professor Chang D. Yoo, has been promoted to the youngest Executive Director at Hyundai Motor Group.\nMr. Joo obtained his master's degree in artificial intelligence and machine learning from the U-AIM Lab in February 2011. Following graduation, he joined Hyundai Motor Group, where he has served as the Robotics Intelligence Software Team Leader (Principal Researcher). Throughout his career, he has demonstrated outstanding research capabilities and leadership, significantly contributing to the advancement of robotics and software technologies within the group. This recent promotion recognizes the deep trust and respect he has earned within the organization.\nHis current research focuses on AI-driven software technologies for robotic intelligence, particularly vision and voice-based AI models. He has implemented and validated various robotic systems and services such as indoor and outdoor delivery, patrol, and factory maintenance, while also working towards enhancing the mass production readiness of these technologies. Earlier in his career, he successfully developed deep learning and machine learning-based gesture and handwriting recognition technologies, which were effectively integrated into production vehicles.\nMr. Joo is expected to play a crucial role in strengthening Hyundai Motor Group’s competitiveness in robotics and AI technologies."
+    },
+    {
+        "id": 116,
+        "date": "2025-05-23",
+        "title": "[News] Professor Chang D. Yoo to Be Appointed Post-Tenure Professor in 2029",
+        "images": [
+            "/media/news/116.webp"
+        ],
+        "html": "유창동 교수님께서 정년 후 교수로 임명되셨습니다.\n축하드립니다!\nWe are pleased to announce that Professor Chang D. Yoo will be appointed as a Post-Tenure Professor in 2029.\nCongratulations on your continued academic leadership!"
+    },
+    {
+        "id": 115,
+        "date": "2025-04-10",
+        "title": "[Graduation Award] Outstanding Dissertation Award",
+        "images": [
+            "/media/news/115.webp"
+        ],
+        "html": "[졸업 수상 소식] 우수논문상 수상\n우리 연구실을 졸업한 윤선재 박사의 박사학위 논문이 전기및전자공학부 우수 학위논문상을 수상하였습니다.\n상장과 메달이 함께 수여되었습니다.\n진심으로 축하드립니다!\n[Graduation Award] Outstanding Dissertation Award\nDr. Sunjae Yoon, who recently graduated from our lab, has received the Outstanding Dissertation Award from the School of Electrical Engineering.\nThe award includes a certificate and a medal.\nCongratulations on this well-deserved honor!"
+    },
+    {
+        "id": 114,
+        "date": "2025-02-24",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/114.webp"
+        ],
+        "html": "In the Spring 2024 semester, the AIM Lab is pleased to welcome four new Master’s students: Hongbin Choe, Hwanhee Kim, Abu Hanif, and Siwoo Lim (pictured from left to right).\nWe look forward to their contributions and achievements in the lab.\nWelcome to AIM Lab!"
+    },
+    {
+        "id": 113,
+        "date": "2025-02-24",
+        "title": "[Graduation] PhD/Master student",
+        "images": [
+            "/media/news/113.webp",
+            "/media/news/113-2.webp"
+        ],
+        "html": "Our lab students, Sunjae and Jun Yeop, have graduated this semester.\nThe graduation ceremony was attended by Sunjae, Jun Yeop, and Gwan Hyeong.\nAfter graduation, Sunjae will remain in our lab as a postdoctoral researcher, Jun Yeop has received his Master’s degree, and Gwan Hyeong will continue in our PhD program.\nCongratulations to all graduating students!!"
+    },
+    {
+        "id": 112,
+        "date": "2024-11-29",
+        "title": "[임원 승진] 이선일 박사 삼성전자 상무 승진",
+        "images": [
+            "/media/news/112.webp",
+            "/media/news/112-2.webp"
+        ],
+        "html": "&lt;이선일 박사&gt;\n우리 연구실 U-AIM(Artificial Intelligence &amp; Machine Learning Lab) 졸업생 이선일 박사가 삼성리서치 상무로 승진하였습니다.\n이선일 박사는 2008년 KAIST에서 박사학위를 취득한 후 삼성전자에 합류하여 현재 Visual Technology Team에서 Principal Engineer로 활동해 왔습니다.\n또한 HEVC, AVS2 등 여러 비디오 코딩 표준 개발에 적극적으로 기여하였으며, 연구 분야는 비디오 코딩, AI 기반 다차원 신호 처리, 차세대 디스플레이 기술 등으로, 관련 기술 발전에 크게 공헌해왔습니다. 이선일 박사는 앞으로 삼성전자의 연구개발 역량을 강화하는데 중요한 역할을 할 것으로 기대됩니다.\n<dr.>\nTitle: Dr. Sunil Lee Promoted to Vice President at Samsung Electronics\nDr. Sunil Lee, a graduate of U-AIM (Artificial Intelligence &amp; Machine Learning Lab) under the supervision of Professor Chang D. Yoo, has been promoted to Vice President at Samsung Electronics.\nDr. Lee earned his Ph.D. from KAIST in 2008 and joined Samsung Electronics, where he has been serving as a Principal Engineer in the Visual Technology Team. He has made significant contributions to the development of various video coding standards, including HEVC and AVS2. His research areas include video coding, AI-based multi-dimensional signal processing, and next-generation display technologies, greatly advancing these fields.\nDr. Lee is expected to play a pivotal role in advancing Samsung Electronics' research and development capabilities in the future.\nBio:\n■ Education\nB.S. EE, Yonsei University, Feb. 2001.\nM.S. EE, KAIST, Feb. 2002.\nPh.D. EE, KAIST, Feb. 2008.\n■ Employment\nPost-Doctoral Researcher, KAIST, Mar. 2008 – Aug. 2008.\nSenior Engineer, Samsung Electronics Co., Ltd., Sep. 2008 – present.\nPrincipal Engineer, Visual Technology Team, Samsung Research.\n■ Research Topics\nVideo Coding Standards: HEVC, AVS2\nAI-based Multi-dimensional Signal Processing\nNext-generation Display Technology</dr.>"
+    },
+    {
+        "id": 111,
+        "date": "2024-10-28",
+        "title": "[Awards] 2024 SNUBH Datathon 대상 수상",
+        "images": [
+            "/media/news/111.webp",
+            "/media/news/111-2.webp",
+            "/media/news/111-3.webp"
+        ],
+        "html": "2024 분당서울대학교병원 급성신손상 데이터톤에서 우리 연구실 소속 홍지우, 구관형, 이영환, 윤선재 학생이 대상을 수상했습니다.\n수상을 진심으로 축하드립니다!\n링크: https://ee.kaist.ac.kr/research-achieve/ee-%EC%9C%A0%EC%B0%BD%EB%8F%99-%EA%B5%90%EC%88%98%EB%8B%98-%EC%97%B0%EA%B5%AC%EC%8B%A4-2024-%EB%B6%84%EB%8B%B9%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90-%EA%B8%89%EC%84%B1/\nThis work was supported by Institute for Information &amp; communications Technology Planning &amp; Evaluation (IITP) grant funded by the Korea government(MSIT) (No.RS-2021-II211381, Development of Causal AI through Video Understanding and Reinforcement Learning, and Its Applications to Real Environments) and partly supported by Institute of Information &amp; communications Technology Planning &amp; Evaluation (IITP) grant funded by the Korea government(MSIT) (No.RS-2022-II220184, 2022-0-00184, Development and Study of AI Technologies to Inexpensively Conform to Evolving Policy on Ethics) and partly supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government(MSIT) (No. 2022R1A2C2012706)"
+    },
+    {
+        "id": 110,
+        "date": "2024-10-14",
+        "title": "유창동 교수님 [동아사이언스]: \"인공지능과 물리학의 경계를 허물다\" 기사 발간 (2024.10.11)",
+        "images": [
+            "/media/news/110.webp"
+        ],
+        "html": "유창동 교수님이 동아사이언스 \"[과학자가 해설하는 노벨상] 인공지능과 물리학의 경계를 허물다\" 기사를 발간하셨습니다.\n자세한 내용은 아래 기사에서 확인할 수 있습니다!\n기사 링크: https://v.daum.net/v/20241011120013034"
+    },
+    {
+        "id": 109,
+        "date": "2024-08-29",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/109.webp"
+        ],
+        "html": "In this fall semester of 2024, AIM lab has two new master students, Jaehyun Jang and Xuran Zheng.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 108,
+        "date": "2024-08-01",
+        "title": "[Awards] Best Paper Award in KAIA 2024",
+        "images": [
+            "/media/news/108.webp",
+            "/media/news/108-2.webp"
+        ],
+        "html": "&lt;(좌측부터) 윤희석 석박통합과정, 윤은섭 박사과정, 유창동 교수&gt;\nHee Suk Yoon got excellent paper award from Korea Artificial intelligence Association (KAIA) 2024\n우리 연구실 윤희석 석박통합과정이 2024 한국인공지능 학술대회에서 “BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation”을 발표하여 우수 논문상을 수상하였습니다.\n수상을 축하드립니다!\n[공저자]\n윤희석 석박통합과정\n윤은섭 박사과정\n유창동 교수님"
+    },
+    {
+        "id": 107,
+        "date": "2024-07-02",
+        "title": "[Graduation] Master student",
+        "images": [
+            "/media/news/107.webp"
+        ],
+        "html": "The master student in our AIM lab (Gwanhyeong Koo) graduates in this August.\nHe will be starting his PhD in our lab from the next semester.\nCongratulations to all graduating students!!"
+    },
+    {
+        "id": 100,
+        "date": "2024-01-25",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/100.webp"
+        ],
+        "html": "In this spring semester of 2024, AIM lab has one new master students, YoungHwan Lee.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 99,
+        "date": "2023-11-29",
+        "title": "[Awards] Best Paper Award in KAIA 2023",
+        "images": [
+            "/media/news/99.webp"
+        ],
+        "html": "Sunjae Yoon got Best Paper Award from Korea Artificial Intelligence Association (KAIA) 2023.\n우리 연구실 윤선재 박사과정이 2023 한국인공지능 학술대회에서 \"Pivotal Prompt Tuning for Dynamic Video Editing\"을 발표하여 최 우수 논문상을 수상하였습니다.\n수상을 축하드립니다!\n[공저자]\n윤선재 박사과정\n구관형 석사과정\n홍지우 박사과정\n윤희석 석박통합과정\n유창동 교수님"
+    },
+    {
+        "id": 98,
+        "date": "2023-11-21",
+        "title": "[Graduation] Master student",
+        "images": [
+            "/media/news/98.webp",
+            "/media/news/98-2.webp"
+        ],
+        "html": "The master student in our AIM lab (Eun Seop Yoon, Soo Hwan Eom) graduate in the spring semester.\nCongratulations to all graduating students!!"
+    },
+    {
+        "id": 97,
+        "date": "2023-11-21",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/97.webp",
+            "/media/news/97-2.webp",
+            "/media/news/97-3.webp"
+        ],
+        "html": "In this fall semester of 2023, AIM lab has 2 new master students.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 96,
+        "date": "2023-07-01",
+        "title": "유창동 교수님 [ITBizNews]: 네이버, 3차 뉴스 알고리즘 검토위 발족…위원장에 유창동 KAIST 교수",
+        "images": [
+            "/media/news/96.webp"
+        ],
+        "html": "유창동 교수님께서 \"네이버, 3차 뉴스 알고리즘 검토위 발족…위원장에 유창동 KAIST 교수\"를 주제로 알고리즘 검토 위원장 엮임에 대한 내용이 기사로 발간되었습니다.\n자세한 기사의 내용은 아래의 링크 참고 바랍니다.\n기사 링크\nhttps://www.itbiznews.com/news/articleView.html?idxno=103849"
+    },
+    {
+        "id": 95,
+        "date": "2023-06-09",
+        "title": "유창동 교수님 [중앙일보]: 인류의 잠재적 위험 AI…인간의 감시망 안에 넣어야 2023.05.29",
+        "images": [
+            "/media/news/95.webp"
+        ],
+        "html": "유창동 교수님께서 \"인류의 잠재적 위험 AI…인간의 감시망 안에 넣어야\" 주제로 기사를 발간하셨습니다.\n자세한 기사의 내용은 아래의 링크 참고 바랍니다.\n기사 링크\nhttps://www.joongang.co.kr/article/25165913#home"
+    },
+    {
+        "id": 94,
+        "date": "2023-04-15",
+        "title": "유창동 교수님 [중앙일보]: ‘양날의 검’초거대 인공지능…축복인가 재앙인가 2023.04.10",
+        "images": [
+            "/media/news/94.webp"
+        ],
+        "html": "유창동 교수님께서 \"양날의 검’초거대 인공지능…축복인가 재앙인가\" 주제로 기사를 발간하셨습니다.\n자세한 기사의 내용은 아래의 링크 참고 바랍니다.\n기사 링크\nhttps://www.joongang.co.kr/article/25153742#home"
+    },
+    {
+        "id": 93,
+        "date": "2023-04-03",
+        "title": "[교수 임용] 김광수 연구 교수 전북대학교 교수 임용",
+        "images": [
+            "/media/news/93.webp"
+        ],
+        "html": "우리 학부 U-AIM(Artificial Intelligence &amp; Machine Learning Lab) 연구실 김광수 연구 교수님께서 2023년 3월 1일부로 전북대학교 교수로 임용 되었습니다.\n축하드립니다 :)\nResearch associate professor Gwangsu Kim of U-AIM (Artificial &amp; Machine Learning) Lab became a professor at Jeonbuk National University as of March 1. 2023. Congratulation :)"
+    },
+    {
+        "id": 92,
+        "date": "2023-04-03",
+        "title": "[Awards] Best Dissertation Award in the School of Electrical Engineering (Thang Vu)",
+        "images": [
+            "/media/news/92.webp"
+        ],
+        "html": "Congratulation!\nThang Vu (Ph.D.) from U-AIM received Best Dissertation Award in the School of Electrical Engineering for his Ph.D. graduation!"
+    },
+    {
+        "id": 91,
+        "date": "2023-04-03",
+        "title": "유창동 교수님 [조선일보]: \"어떤 AI가 가짜 정보 퍼뜨리는지 감별하는 기술 선점해야\" 기사 발간 (2023.01.26)",
+        "images": [
+            "/media/news/91.webp"
+        ],
+        "html": "유창동 교수님께서 \"어떤 AI가 가짜 정보 퍼뜨리는지 감별하는 기술 선점해야\" 주제로 기사를 발간하셨습니다.\n자세한 기사의 내용은 아래의 링크 참고 바랍니다.\n기사 링크\nhttps://www.chosun.com/opinion/contribution/2023/01/25/NKSTVRTINBCHXKQPCOURUYUTG4/"
+    },
+    {
+        "id": 89,
+        "date": "2023-04-03",
+        "title": "[교수 임용] 김성웅 박사 고려대학교 AI대학원 부교수 임용",
+        "images": [
+            "/media/news/89.webp"
+        ],
+        "html": "우리 학부 U-AIM(Artificial Intelligence &amp; Machine Learning Lab) 졸업생 김성웅 박사(지도교수: 유창동)가 2023년 3월 1일부로 고려대학교 AI대학원 부교수로 임용 되었습니다. 김성웅 박사는 2011년 2월 KAIST 박사학위를 취득하고 퀄컴(Qualcomm)과 카카오 브레인(Kakao Brain)에서 근무하였습니다. 주 연구 분야는 인공지능, 영상 그리고 음성 처리이며, NeurIPS, PAMI, CVPR, ICML, AAAI 등 국제우수학술지 및 학술회의에 다수의 논문을 발표하였습니다. 김 박사는 앞으로 범용 인공지능 기술 연구를 수행할 예정입니다.\nBio:\n■ Education\n- B.S. EE, KAIST, Aug, 2004.\n- Ph.D. EE, KAIST, Aug, 2011. (Supervisor: Chang D. Yoo, Research Area: Machine Learning)\n- Research Internship, National ICT Australia (NICTA), w/ Alex Smola, July 2008.\n- Research Internship, Microsoft Research Cambridge, w/ Pushmeet Kohli and Sebastian Nowozin, May 2010.\n■ Employment\n- Post Doc., KAIST, Sep. 2011 – Mar. 2012.\n- Staff Engineer, Qualcomm Research Korea, Mar. 2012 – Aug. 2017.\n- Research Scientist, Kakao Brain, Sep. 2017 – Feb. 2023."
+    },
+    {
+        "id": 88,
+        "date": "2022-10-01",
+        "title": "유창동 교수님 [조선일보]: \"AI가 제조업 경쟁력 가른다\" 기사 발간 (2022.09.28)",
+        "images": [
+            "/media/news/88.webp"
+        ],
+        "html": "아래의 링크 참고 바랍니다.\n기사 링크\nhttp://digitalchosun.dizzo.com/site/data/html_dir/2022/09/28/2022092882156.html"
+    },
+    {
+        "id": 87,
+        "date": "2022-09-30",
+        "title": "유창동 교수님 [KTV 국민방송]: 규제시스템 혁신을 통한 경제활력 제고 과련 인터뷰 (22.09.19)",
+        "images": [
+            "/media/news/87.webp"
+        ],
+        "html": "아래 링크 참조\nhttps://www.ktv.go.kr/program/home/PG2220024D/content/656355\n19분 18초 부터"
+    },
+    {
+        "id": 86,
+        "date": "2022-08-26",
+        "title": "유창동 교수님 [AI타임스]: AI가 편향성 문제를 극복하는 방법 기사 발간 (2022.05.19)",
+        "images": [
+            "/media/news/86.webp"
+        ],
+        "html": "아래의 링크 참고 바랍니다.\n기사 링크\nhttp://www.aitimes.com/news/articleView.html?idxno=144682"
+    },
+    {
+        "id": 85,
+        "date": "2022-04-12",
+        "title": "유창동 교수님 [중앙일보]: 'AI 공정성' 관련 인터뷰 중앙일보 기사 발간 (2022.04.11)",
+        "images": [
+            "/media/news/85.webp"
+        ],
+        "html": "아래의 링크 참고 바랍니다.\n기사 링크\nhttps://www.joongang.co.kr/article/25062353#home"
+    },
+    {
+        "id": 84,
+        "date": "2022-03-07",
+        "title": "유창동 교수님 [조선일보]: 'AI 공정성' 관련 인터뷰 조선일보 기사 발간 (2022.03.16)",
+        "images": [
+            "/media/news/84.webp"
+        ],
+        "html": "하단 링크 참조.\n관련 기사\nhttps://www.chosun.com/economy/tech_it/2022/03/17/GVZFNZTIVNEJLLZ46S3PXLQ3Y4/"
+    },
+    {
+        "id": 83,
+        "date": "2021-12-21",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/83.webp"
+        ],
+        "html": "In this spring semester of 2022, AIM lab has 3 new master students.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 82,
+        "date": "2021-10-10",
+        "title": "유창동 교수님 [매일경제 TV]: 경세제민 촉, 인공지능의 오늘과 내일 방영 (2021년 07월 13일)",
+        "images": [
+            "/media/news/82.webp"
+        ],
+        "youtube": "M5qK1yJ_YKE",
+        "html": "하단 링크 참조.\n관련 영상\nhttps://www.youtube.com/watch?v=M5qK1yJ_YKE\n관련 기사\nhttps://www.mk.co.kr/news/culture/view/2021/07/672670/"
+    },
+    {
+        "id": 80,
+        "date": "2021-05-25",
+        "title": "[Project] SW-스타랩 project 2021 Launching",
+        "images": [
+            "/media/news/80.webp"
+        ],
+        "html": "Congratulations. AIM Lab is now carrying out the 2021 SW-STAR Lab Project.\nThis year, 6 Labs including AIM Lab are selected as the national research project lab \"software Star Lab project\"."
+    },
+    {
+        "id": 79,
+        "date": "2021-04-07",
+        "title": "[Awards] Best Paper Award in EE Department (Junyeong Kim)",
+        "images": [
+            "/media/news/79.webp"
+        ],
+        "html": "Congratulation!\nJunyeong Kim (Ph.D) from our lab got a Best Paper Award from the EE Department as a Ph.D graduation!"
+    },
+    {
+        "id": 77,
+        "date": "2021-01-06",
+        "title": "[Defense] Junyoeng Kim successfully passed Ph.D defense",
+        "images": [
+            "/media/news/77.webp"
+        ],
+        "html": "Ph.D candidate Junyoeng Kim successfully passed his Ph.D defense.\nThesis: \"Deep Learning Approaches for Multimodal Video Question Answering\"\nCongratulations!"
+    },
+    {
+        "id": 76,
+        "date": "2021-01-06",
+        "title": "[Graduation] Master student",
+        "images": [
+            "/media/news/76.webp"
+        ],
+        "html": "The master student in our AIM lab (Sunjae Yoon) graduates in this February.\nCongratulations to all graduating students!!"
+    },
+    {
+        "id": 75,
+        "date": "2020-01-14",
+        "title": "[New faces] New members in AIM lab Admin",
+        "images": [
+            "/media/news/75.webp"
+        ],
+        "html": "In this spring semester of this year, AIM lab has 3 new master students.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 74,
+        "date": "2019-12-20",
+        "title": "[Defense] Seungjae Lee successfully passed Ph.D defense",
+        "images": [
+            "/media/news/74.webp"
+        ],
+        "html": "Ph.D candidate Seungjae Lee successfully passed his Ph.D defense.\nThesis: \"Study on Efficient Feature Extraction and Neural Architecture Engineering for Visual Search\"\nCongratulations!"
+    },
+    {
+        "id": 73,
+        "date": "2019-12-03",
+        "title": "[Seminar] From Feedforward-Designed Convolutional Neural Networks (FF-CNNs) to Successive Subspace Learning (SSL)",
+        "images": [
+            "/media/news/73.webp",
+            "/media/news/73-2.webp"
+        ],
+        "html": "The following seminar was given by Professor C.-C.Jay Kuo from University of Southern California. The title is \"From Feedforward-Designed Convolutional Neural Networks (FF-CNNs) to Successive Subspace Learning (SSL)\"."
+    },
+    {
+        "id": 72,
+        "date": "2019-11-22",
+        "title": "[Conference] KAIA Autumn Annual Conference",
+        "images": [
+            "/media/news/72.webp",
+            "/media/news/72-2.webp",
+            "/media/news/72-3.webp"
+        ],
+        "html": "KAIA Autumn Annual Conference 2019 took place between 14-16 November, 2019, in Yangjae Education and Culture Center, Seoul, Korea.\nProfessor Chang D. Yoo served as the general chair of this conference.\nmore information: http://aiassociation.kr/Conference/ConferenceView.asp?AC=0&amp;CODE=CC20190901&amp;CpPage=51#CONF"
+    },
+    {
+        "id": 71,
+        "date": "2019-11-04",
+        "title": "[News] Report in news",
+        "images": [
+            "/media/news/71.webp"
+        ],
+        "html": "In news, an article related to our professor Chang D. Yoo is reported. The title is \"5개大 AI 대학원, 국내 첫 공동 설명회 15일 개최\".\nMore details: http://www.aitimes.kr/news/articleView.html?idxno=14602"
+    },
+    {
+        "id": 70,
+        "date": "2019-09-09",
+        "title": "[News] Report in news Admin",
+        "images": [
+            "/media/news/70.webp"
+        ],
+        "html": "In news, an article related to our professor Chang D. Yoo is reported. The title is \"고려대 인공지능 대학원 개원, \"산업체,현장에서 필요한 고급 인력 양성할 것\".\nMore details: http://www.kidd.co.kr/news/210956"
+    },
+    {
+        "id": 69,
+        "date": "2019-09-09",
+        "title": "[News] Report in news Admin",
+        "images": [
+            "/media/news/69.webp"
+        ],
+        "html": "In news, an article related to our professor Chang D. Yoo is reported. The title is \"'인간 vs AI' 승자는 누구... 미리보는 '알파로(AlphaLaw) 경진대회\".\nMore details: https://www.edaily.co.kr/news/read?newsId=03142246622591256&amp;mediaCodeNo=257&amp;OutLnkChk=Y"
+    },
+    {
+        "id": 68,
+        "date": "2019-09-03",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/68.webp"
+        ],
+        "html": "In this fall semester of this year, AIM lab has 5 new master students.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 67,
+        "date": "2019-07-10",
+        "title": "[Proposal] Seungjae Lee successfully passed Ph.D proposal",
+        "images": [
+            "/media/news/67.webp"
+        ],
+        "html": "Ph.D candidate Seungjae Lee successfully passed his Ph.D proposal.\nThesis: \"Study on Efficient Feature Extraction and Neural Architecture Engineering for Visual Search\"\nCongratulations!"
+    },
+    {
+        "id": 66,
+        "date": "2019-07-10",
+        "title": "[Defense] Donghoon Lee successfully passed Ph.D defense",
+        "images": [
+            "/media/news/66.webp"
+        ],
+        "html": "Ph.D candidate Donghoon Lee successfully passed his Ph.D defense.\nThesis: \"Learning to Augment Influential Data\"\nCongratulations!"
+    },
+    {
+        "id": 65,
+        "date": "2019-07-10",
+        "title": "[Defense] Hyunsin Park successfully passed Ph.D defense",
+        "images": [
+            "/media/news/65.webp"
+        ],
+        "html": "Ph.D candidate Hyunsin Park successfully passed his Ph.D defense.\nThesis: \"Learnable Gammatone Filterbank and Energy Normalized Gated Convolutional Network for Environmental Sound Classification\"\nCongratulations!"
+    },
+    {
+        "id": 64,
+        "date": "2019-07-10",
+        "title": "[Defense] Jongmin Kim successfully passed Ph.D defense",
+        "images": [
+            "/media/news/64.webp"
+        ],
+        "html": "Ph.D candidate Jongmin Kim successfully passed his Ph.D defense.\nThesis: \"Learning with Edge-labeling Graph: Applications to Image Segmentation and Few-shot Learning\"\nCongratulations!"
+    },
+    {
+        "id": 63,
+        "date": "2019-07-08",
+        "title": "[Project] AI Fairness Research Center Opening Ceremony Admin",
+        "images": [
+            "/media/news/63.webp",
+            "/media/news/63-2.webp"
+        ],
+        "html": "The AI Fairness Research Center Opening Ceremony was held on 8th, July, 2019 at KAIST LG Innovation Hall."
+    },
+    {
+        "id": 62,
+        "date": "2019-07-01",
+        "title": "[Awards] Winning Two Industry Attention Awards at IEIE Summer Conference 2019",
+        "images": [
+            "/media/news/62.webp"
+        ],
+        "html": "Two MS candidates (Minuk Ma and Hobin Ryu) win the Industry Attention Awards at IEEE Summer Conference 2019.\nMinuk Ma: Industry Attention Award from LG Electronics\nHobin Ryu: Industry Attention Award from Hyundai Motors\nCongratulations!"
+    },
+    {
+        "id": 61,
+        "date": "2019-03-26",
+        "title": "[Proposal] Donghoon Lee successfully passed Ph.D proposal",
+        "images": [
+            "/media/news/61.webp"
+        ],
+        "html": "Ph.D candidate Donghoon Lee successfully passed his Ph.D proposal.\nCongratulations to all Ph.D candidates!!"
+    },
+    {
+        "id": 60,
+        "date": "2019-03-26",
+        "title": "[Proposal] Hyunsin Park successfully passed Ph.D proposal",
+        "images": [
+            "/media/news/60.webp"
+        ],
+        "html": "Ph.D candidate Hyunsin Park successfully passed his Ph.D proposal.\nCongratulations to all Ph.D candidates!!"
+    },
+    {
+        "id": 59,
+        "date": "2019-03-26",
+        "title": "[Proposal] Jongmin Kim successfully passed Ph.D proposal",
+        "images": [
+            "/media/news/59.webp"
+        ],
+        "html": "Ph.D candidate Jongmin Kim successfully passed his Ph.D proposal.\nCongratulations to all Ph.D candidates!!"
+    },
+    {
+        "id": 58,
+        "date": "2019-02-18",
+        "title": "[Graduation] Master students",
+        "images": [
+            "/media/news/58.webp"
+        ],
+        "html": "The master students in our AIM lab(Jaewon Lee, and Kangmin Bae) graduates in this February.\nCongratulations to all graduating students!!"
+    },
+    {
+        "id": 57,
+        "date": "2019-01-08",
+        "title": "[New faces] New members in AIM lab Admin",
+        "images": [
+            "/media/news/57.webp"
+        ],
+        "html": "In this spring semester of this year, AIM lab has 2 new master students.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 56,
+        "date": "2018-10-24",
+        "title": "[Workshop] IWDW 2018",
+        "images": [
+            "/media/news/56.webp",
+            "/media/news/56-2.webp",
+            "/media/news/56-3.webp"
+        ],
+        "html": "International Workshop on Digital Forensic and Watermarking (IWDW) 2018 took place 22-24 Oct, 2018, in the Maison Glad, Jeju, Korea.\nProfessor Chang D. Yoo was served as the general chair.\nmore information: http://iwdw2018.org/"
+    },
+    {
+        "id": 55,
+        "date": "2018-10-12",
+        "title": "[News] Report in KAIST news",
+        "images": [
+            "/media/news/55.webp",
+            "/media/news/55-2.webp"
+        ],
+        "html": "In KAIST news, an article related to our professor Chang D. Yoo is reported. The title of it is \"이건재 교수, 유창동 교수, 유연 압전 화자인식 음성센서 개발\".\nMore details: here"
+    },
+    {
+        "id": 54,
+        "date": "2018-09-04",
+        "title": "[New faces] New members in AIM lab",
+        "images": [
+            "/media/news/54.webp"
+        ],
+        "html": "In this fall semester of this year, AIM lab has 5 new master students and 1 new Ph.D student.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 53,
+        "date": "2018-09-04",
+        "title": "[Challenge] Perceptual Image Restoration and Manipulation 2018",
+        "images": [
+            "/media/news/53.webp"
+        ],
+        "html": "TEAM_ALEX won in the challenge of Perceptual Image Restoration and Manipulation (PIRM) 2018 in conjuction with ECCV 2018, that is track of 'Perceptual Image Enhancement on Smartphones'."
+    },
+    {
+        "id": 52,
+        "date": "2018-09-04",
+        "title": "[Workshop] Machine Learning Tutorial 2018",
+        "images": [
+            "/media/news/52.webp"
+        ],
+        "html": "Machine Learning Tutorial (MLT) 2018 took place 6-8 August, 2018, in the N1, Kaist, Daejon, Korea.\nProfessor Chang D. Yoo was served as the organizing committee.\nmore information: http://machinelearning.or.kr/"
+    },
+    {
+        "id": 51,
+        "date": "2018-09-04",
+        "title": "[Conference] IEEE/IEIE ICCE-Asia 2018 Admin",
+        "images": [
+            "/media/news/51.webp"
+        ],
+        "html": "IEEE/IEIE ICCE-Asia 2018 took place 24-26 June, 2018, in the Ramada Plaza Hotel, Jeju, Korea.\nProfessor Chang D. Yoo was served as the organizing committee.\nmore information: https://ctsoc.ieee.org/images/files/pdf/Call_for_papers/IEEE-IEIE-ICCE-Asia-2018.pdf"
+    },
+    {
+        "id": 50,
+        "date": "2018-01-05",
+        "title": "[New faces] New members in AIM lab Admin",
+        "images": [
+            "/media/news/50.webp"
+        ],
+        "html": "In this year, AIM lab has 6 new master students.\nWelcome to our AIM lab!!"
+    },
+    {
+        "id": 49,
+        "date": "2018-01-05",
+        "title": "[Graduation] Master students",
+        "images": [
+            "/media/news/49.webp"
+        ],
+        "html": "The master students in our AIM lab(Hyunwoo Nam, Ohchul Kwon, Minsu Kim, Hyojung Han, Fei Pan) graduates in this February.\nCongratulations to all graduating students!!"
+    },
+    {
+        "id": 48,
+        "date": "2017-12-03",
+        "title": "[AI competition]AIM lab won 3rd place",
+        "images": [
+            "/media/news/48.webp"
+        ],
+        "html": "AIM lab participated in AI worldcup competition.\nAIM lab won 3rd place in AI worldcup competition.\nThe participants were Seongjin Cho, Junyeong Kim, Sunghun Kang and Vu Van Thang.\nCongratulations to all participants~~!!"
+    },
+    {
+        "id": 47,
+        "date": "2017-11-30",
+        "title": "[Project]VTT-AI center open up",
+        "images": [
+            "/media/news/47.webp"
+        ],
+        "html": "On Nov. 1st, our AIM lab established VTT-AI center.\nVTT-AI center will research AI technology to pass the Visual Turing Test very successfully."
+    },
+    {
+        "id": 46,
+        "date": "2017-11-29",
+        "title": "[Defense]Sanghyuk Park successfully defensed Ph.D dissertation",
+        "images": [
+            "/media/news/46.webp"
+        ],
+        "html": "Ph.D candidate Sanghyuk Park successfully passed their Ph.D dissertation defense.\nThe title of Sanghyuk's dissertation was \"Deep Spiral Convolutional Neural Network for Single Image Super-Resolution and Image Enhancement\".\nCongratulations on Janghoon &amp; Sanghyuk's completion of his degree!"
+    },
+    {
+        "id": 45,
+        "date": "2017-09-11",
+        "title": "[Defense]Janghoon Cho successfully defensed Ph.D dissertation",
+        "images": [
+            "/media/news/45.webp"
+        ],
+        "html": "Ph.D candidate Janghoon Cho successfully passed their Ph.D dissertation defense.\nThe title of Janghoon's dissertation was \"Summarizing Distribution: Submodular Probability Density Cover\".\nCongratulations on Janghoon &amp; Sanghyuk's completion of his degree!"
+    },
+    {
+        "id": 44,
+        "date": "2017-09-11",
+        "title": "[Project]Video Turing Test Kick-off Workshop Admin",
+        "images": [
+            "/media/news/44.webp"
+        ],
+        "html": "AIM lab. started new project called Video Turing Test(VTT). On Sep. 8. 2017. AIM lab hosted the kick-off workshop of the new project. Workshop was very successful."
+    },
+    {
+        "id": 43,
+        "date": "2017-09-06",
+        "title": "[URP Program]Second place at KAIST URP",
+        "images": [
+            "/media/news/43.webp"
+        ],
+        "html": "Dawit Mureja got second place at KAIST URP competition. Research topic was \"Developing new mechanisms to enhance the performance of Neural Turing\nmachines for one-shot learning\".\nCongratulations!"
+    },
+    {
+        "id": 42,
+        "date": "2016-11-03",
+        "title": "[Challenge] Team KAIST-SLSP participated in ILSVRC 2016",
+        "images": [
+            "/media/news/42.webp",
+            "/media/news/42-2.webp"
+        ],
+        "html": "Team KAIST-SLSP participated in Imagenet Large Scale Visual Recognition Challenge 2016 (ILSVRC 2016) and ranked 7th place in object detection part (DET), and 5th place in object detection from video (VID)."
+    },
+    {
+        "id": 41,
+        "date": "2016-05-09",
+        "title": "[Workshop]Theory and Exercise in Deep Learning Admin",
+        "images": [
+            "/media/news/41.webp"
+        ],
+        "html": "IEIE Workshop 'Theory and Exercise in Deep Learning' successfully took place in Multi-purpose Hall, IT Convergence Building(N1),KAIST, Daejeon, Korea\nthrough Apr. 29– 30, 2016. This workshop introduced simple tools used in deep learning such as Caffe, Torch, and Theano,\nand how to use them in practical deep learning tasks."
+    },
+    {
+        "id": 40,
+        "date": "2016-05-09",
+        "title": "[Workshop] Machine Learning Tutorial 2016 Admin",
+        "images": [
+            "/media/news/40.webp"
+        ],
+        "html": "'Machine Learning Tutorial 2016’ successfully took place in Multi-purpose Hall, IT Convergence Building(N1), KAIST, Daejeon, Korea through Mar. 24 – 27,\n2016. This tutorial offered an overview of basic and advanced topics in machine learning through\ntheoretical and practical lectures given by leading researchers in the field.\nMore information: http://www.machinelearning.or.kr/"
+    },
+    {
+        "id": 39,
+        "date": "2016-01-27",
+        "title": "[Graduation] Two MS candidates graduate from SLSP in February 2016.",
+        "images": [
+            "/media/news/39.webp"
+        ],
+        "html": "SLSP has two graduates this February, who have spent memorable times and developed their research capacity for two years.\nHaving made several achievements, MS candidates M i n g o o S o n g and Sunghun Kang are supposed to graduate from SLSP.\nM i n g o o wrote a thesis titled \"Multimodal Representation: Kneser-Ney Smoothing/Skip-gram based Neural Language Model\" while Sunghun's thesis was named \"A Study on Audiovisual Deep Features for Video Categorization.\"\nCongratulations!"
+    },
+    {
+        "id": 38,
+        "date": "2015-12-11",
+        "title": "[Seminar] Finding human disease genes using animal models, evolutionary constraints and regulatory information",
+        "images": [
+            "/media/news/38.webp"
+        ],
+        "html": "The following lecture will be given by Dr. Hyunji Noh themed \"Finding human disease genes using animal models, evolutionary constraints and regulatory information.\""
+    },
+    {
+        "id": 37,
+        "date": "2015-09-24",
+        "title": "[Visiting Professor] Dr. Jin Taisong",
+        "images": [
+            "/media/news/37.webp"
+        ],
+        "html": "Since this September, Professor Jin Taisong (김태송 교수님) has joined SLSP as Visiting Professor for one year.\nDr. Jin received his Ph. D degree from the Beijing Institute of Technology, China, and is currently Assistant Professor in the Department of Computer Science at Xiamen Univeristy, China.\nHis reseach interests include machine learning and computer vision.\nCurrently, he has focused on exploiting manifold learning and sparse learning models to develop novel methods to enhance classification performance.\nOn September 14 and 21, Professor Jin held talks for the School of Electrical Engineering on manifold learning and its applications."
+    },
+    {
+        "id": 36,
+        "date": "2015-09-03",
+        "title": "[Graduation] MS candidate Changhoon Lee graduates from SLSP",
+        "images": [
+            "/media/news/36.webp"
+        ],
+        "html": "Master's candidate Changhoon Lee graduated from and left SLSP in Autumn 2015, with memories over 2 years.\nEarlier this year, Changhoon got his paper \"Segment-wise Online Learning based on Greedy Algorithm For Real-time Multi-target Tracking\" published in ICIP."
+    },
+    {
+        "id": 35,
+        "date": "2015-06-18",
+        "title": "[Activity] Regular Summer Training",
+        "images": [
+            "/media/news/35.webp"
+        ],
+        "html": "SLSP will hold the summer training for 2015 at Jeju island from June 20 to 23.\nThe members will also attend the annual IEIE conference.\nTwo conference papers using deep learning will be presented at the poster session for signal processing."
+    },
+    {
+        "id": 34,
+        "date": "2015-05-08",
+        "title": "[EE Seminar] Jinho Choi held Ph. D Seminar for EE Department",
+        "images": [
+            "/media/news/34.webp"
+        ],
+        "html": "Ph. D candidate Jinho Choi had a presentation for the Ph. D seminar course hosted by the Department of Electrical Engineering.\nHe gave his presentation about his recent journal paper \"Underdetermined High-Resolution DOA Estimation: A 2pth-Order Source-Signal/Noise Subspace Constrained Optimization” which was recently published in IEEE Transactions on Signal Processing\"."
+    },
+    {
+        "id": 33,
+        "date": "2015-05-04",
+        "title": "[Invitation Lecture] Dr. Frank K. Soong visits SLSP and KAIST",
+        "images": [
+            "/media/news/33.webp"
+        ],
+        "html": "Invited lecturer Dr. Frank K. Soong will visit SLSP and KAIST on the 6th of May for his lecture about Search for the “Elementary Particles” in Human ; Can we render a monolingual speaker’s speech in a different language?\nThe lecture will be held at Wooribyul Seminar Room, Electrical Building (E3-2), starting from 2 p.m.\nDr. Soong has been a principal researcher and research manager of the Speech part at Microsoft Asia, Beijing, China.\nThe below contents may be helpful to understand his more detailed contributions and career as a senior researcher.\nAbstract\nIn this talk, we will raise a challenging question: Can we find the “elementary particles” of a person’s speech in one language and use them for rendering his/her voice in a different language? A positive “yes” answer and the found “elementary particles” can then have many useful applications, e.g. mixed code text-to-speech (TTS), language learning, speech-to-speech translation, etc. We try to answer the question by limiting ourselves first to how to train a TTS of a target language with speech corpus collected from a speaker in his own mother tongue, which is different from the target language, along with a speech corpus recorded by a reference speaker (in the same target language). We then use “trajectory tiling algorithm,” invented by us for synthesizing high quality, unit selection TTS, to “tile” the trajectories of all sentences in the reference speaker’s corpus with the most appropriate speech segments in the monolingual speaker’s data. To make the tiling proper across two different (reference and source) speakers, the difference between their speech signals needs to be equalized with appropriate vocal tract length normalization, e.g., a bilinear warping function or formant mapping. All tiled sentences are then used to train a new HMM-based TTS of the monolingual speaker but in the reference speaker’s language. Different length units of the ‘elementary particles” have been tried and a label-less frame length (10 ms) segments have been found to yield the best TTS quality. Some preliminary results also show that training a speech recognizer with speech data of different languages tends to improve the ASR performance in each individual language. Also, in addition to the fact that audio “elementary particles” of human speech in different languages can be discovered as frame-level speech segments, the mouth shapes of a mono-lingual speaker have also been found adequate for rendering the lips movement of talking heads in different languages. Various demos will be shown to illustrate our findings.\n55470a183fdea5082a526c3a.png\nFrank K. Soong is a Principal Researcher and Research Manager, Speech Group, Microsoft Research Asia (MSRA), Beijing, China, where he works on fundamental research on speech and its practical applications. His professional research career spans over 30 years, first with Bell Labs, US, then with ATR, Japan, before joining MSRA in 2004. At Bell Labs, he worked on stochastic modeling of speech signals, optimal decoder algorithm, speech analysis and coding, speech and speaker recognition. He was responsible for developing the recognition algorithm which was developed into voice-activated mobile phone products rated by the Mobile Office Magazine (Apr. 1993) as the “outstandingly the best”. He is a co-recipient of the Bell Labs President Gold Award for developing the Bell Labs Automatic Speech Recognition (BLASR) software package.\nHe has served as a member of the Speech and Language Technical Committee, IEEE Signal Processing Society and other society functions, including Associate Editor of the IEEE Speech and Audio Transactions and chairing IEEE Workshop. He published extensively with more than 200 papers and co-edited a widely used reference book, Automatic Speech and Speech Recognition- Advanced Topics, Kluwer, 1996. He is a visiting professor of the Chinese University of Hong Kong (CUHK) and a few other top-rated universities in China. He is also the co-Director of the National MSRA-CUHK Joint Research Lab. He got his BS, MS and PhD from National Taiwan Univ., Univ. of Rhode Island, and Stanford Univ, all in Electrical Eng. He is an IEEE Fellow “for contributions to digital processing of speech”."
+    },
+    {
+        "id": 32,
+        "date": "2015-05-04",
+        "title": "[Lab Seminar] Dr. Sungwoong Kim visited SLSP",
+        "images": [
+            "/media/news/32.webp"
+        ],
+        "html": "Dr. Sungwoong Kim, an SLSP graduate, visited his home lab last Wednesday.\nHe provided advice and guidance to his juniors about image segmentation and other tasks, especially involving his novel SMM algorithm.\nIn addition, Dr. Kim gave a presentation about efficient feature learning methods applying the exisitng CRF-CNN model.\nDr. Kim has actively worked at Qualcomm Korea since his graduation in 2011."
+    },
+    {
+        "id": 31,
+        "date": "2015-04-07",
+        "title": "[Picnic] SLSP will have a picnic for Spring 2015 Admin",
+        "images": [
+            "/media/news/31.webp"
+        ],
+        "html": "SLSP is going to have a picnic for the spring season of this year.\nThe members are planning to enjoy a moment with a lot of delicious barbecues and strawberries at the lunchtime of the 8th, April.\nLet's have fun at the party!"
+    },
+    {
+        "id": 30,
+        "date": "2015-03-28",
+        "title": "[Lab Seminar] Youngjoo Seo presented a seminar for action recognition",
+        "images": [
+            "/media/news/30.webp"
+        ],
+        "html": "Doctoral candidate Youngjoo Seo presented a lab seminar on the 25th, Wednesday, featuring \"Discovering What is a moving object in video?: Application to action recognition\".\nIn the presentation, he brought up a problem in weakly supervised learning about object detection, especially in cases of moving objects.\nWith an introduction to his invented algorithm, latent clustering SVM (LCSVM), he suggested a possibility of solving the problem while reducing the complexity but showing improvement.\nThe core of the algorithm can be cited as the clustering of plausible or similar features, which consist of an input and latent variables.\nAs part of the seminar, Master candidate Mingoo Song also took part in the delivery of his knowledge about the construction of object trajectory candidates which is a combined research field of multiple object proposal and multiple object tracking."
+    },
+    {
+        "id": 29,
+        "date": "2015-03-19",
+        "title": "[Lab Seminar] Sanghyuk Park presented a seminar for complex video scene analysis Admin",
+        "images": [
+            "/media/news/29.webp"
+        ],
+        "html": "Doctoral candidate Sanghyuk Park presented a lab seminar on the 12th, Thursday, featuring \"Discovering Representative Behavior Pattern based on Kernelized Collaborative Pattern Learning for Complex Video Scene Analysis\".\nHe began with explaining several objectives of this research, such as analyzing patterns of recurrent behavior and detecting abnormal behaviors,\nwhile setting the motivation as the need for the capability of automatically analyzing video to detect and determine interesting/specific events in complex scene analysis.\nIn the seminar, the main part, the discovery of representative behavior pattern, was separated into two subparts, linear and non-linear behavior pattern learning, with which his detailed algorithm to propose was contained.\nIt is expected that the proposed algorithm can discover the representative behavior patterns accurately by considering correlation among multi-scale behavior patterns in the complex video scene."
+    },
+    {
+        "id": 28,
+        "date": "2015-02-23",
+        "title": "[Defense] Jinho Choi Successfully Defended Ph.D Dissertation",
+        "images": [
+            "/media/news/28.webp"
+        ],
+        "html": "Doctoral candidate Jinho Choi successfully finished his dissertation defense in the recent presentation, held on the 11th, before the committee.\nHis thesis was \"Underdetermined High-Resolution DOA Estimation: A 2pth-Order Source-Signal/Noise Subspace Constrained Optimization\".\nCongratulations on Jinho's completion of his degree!"
+    },
+    {
+        "id": 27,
+        "date": "2015-02-15",
+        "title": "[Graduation] Tae-ho Kim, Yongcheon Na Admin",
+        "images": [
+            "/media/news/27.webp"
+        ],
+        "html": "Two Master's degree candidates of SLSP had their graduation ceremony on the 13th, February.\nOne of the graduates, Tae-ho Kim, has decided to continue his research as a Ph.D candidate from March.\nAnd the other, Yongcheon Na, who entered Hyundai Motor last January, will focus on his career as a researcher for the car manufacturer.\nCongratulations!"
+    },
+    {
+        "id": 26,
+        "date": "2015-02-02",
+        "title": "[Welcome] New Master's Degree Candidates",
+        "images": [
+            "/media/news/26.webp"
+        ],
+        "html": "SLSP welcomes newly coming Master's degree candidates in 2015 - Junyeong Kim, Hyungwoo Park.\nJunyeong and Hyungwoo have joined SLSP and started research in machine learning since January, 2015.\nBest wishes to Junyeong and Hyungwoo!"
+    },
+    {
+        "id": 25,
+        "date": "2015-02-01",
+        "title": "[Activity] Regular Winter Training Admin",
+        "images": [
+            "/media/news/25.webp"
+        ],
+        "html": "SLSP will hold the regular winter training for 2015 at Mt. Deokyu, Muju, Jeolla Province, South Korea.\nIt is expected to be an exhilarating time for all the members and the event will give an opportunity to invigorate research eagerness.\nIn the event, the members will go skiing, have a cooking competition, enjoy a spa, and so on.\nSLSP, let's have fun in Muju for 3 days from the 25th to the 27th of February!"
+    },
+    {
+        "id": 24,
+        "date": "2015-01-16",
+        "title": "[Workshop] Machine Learning Tutorial 2015 Admin",
+        "images": [
+            "/media/news/24.webp"
+        ],
+        "html": "'Machine Learning Tutorial 2015’ will take place in Fusion Hall, KI Building, KAIST, Daejeon, Korea through Jan. 27 – 31,\n2015. This tutorial will offer an overview of basic and advanced topics in machine learning through\ntheoretical and practical lectures given by leading researchers in the field.\nMore information: http://www.machinelearning.or.kr/"
+    },
+    {
+        "id": 22,
+        "date": "2013-12-22",
+        "title": "[Sanghyuk Park] winning the Best Paper Awards at IEEK Summer Conference 2013 Admin",
+        "images": [
+            "/media/news/22.webp"
+        ],
+        "html": "A Ph.D candidate; Sanghyuk Park was given the Best Paper Award at IEEK Summer Conference 2013.\nCongratulations!"
+    },
+    {
+        "id": 23,
+        "date": "2013-12-20",
+        "title": "[Jinho Choi] Second prize at E5 KAIST",
+        "images": [
+            "/media/news/23.webp"
+        ],
+        "html": "A Ph.D candidate; Jinho Choi was given the Second prize at E5 KAIST that helps students develop their ideas and found their own firms.\nCongratulations!"
+    },
+    {
+        "id": 21,
+        "date": "2013-11-28",
+        "title": "[Seminar] Autoassociative Learning with Modular Recurrent Networks: Brain-Like Cognitive Machine Learning",
+        "images": [
+            "/media/news/21.webp"
+        ],
+        "html": "Title : Autoassociative Learning with Modular Recurrent Networks: Brain-Like Cognitive Machine Learning\nDate : November 29 (Friday), 2013 15:00\nLocation : N24 Bldg., Room 1104 Multimedia Studio\nSpeaker :Byoung-Tak Zhang, Seoul National University\nAbstract:\n학습시스템(learning systems)은 환경과의 상호작용을 통한 경험적 데이터로부터 지식을 습득하여 스스로 성능을 향상하는 시스템이다. 기계학습(machine learning)은 현재 정보검색, 데이터마이닝, 인터넷 서비스, 음성인식, 컴퓨터비전, 로보틱스, 무인자동차 등 다양한 분야에 적용되고 있다. 그러나 이러한 실제적인 응용에도 불구하고 사람의 학습 능력과 비교할 때 현재의 기계학습 기술은 아직 많은 발전을 필요로 한다. 본 세미나에서는 최근 기계학습 기술의 성공사례와 그 한계를 살펴보고 향후 연구 방향에 대해서 논의하고자 한다. 특히 인지과학(cognitive science) 관점에서 뇌의 연상기억(recall memory) 능력을 모사하는 생성적 기계학습 기술의 중요성을 살펴보고, 그 기반이 되는 뇌신경망(brain networks)의 구조와 기능적 조직 원리를 분석한다. 이 원리를 구현하는 기계학습 기술의 사례로서 발표자의 연구실에서 개발하고 있는 하이퍼네트워크(hypernetwork) 모델을 소개한다. 하이퍼네트워크는 아주 많은 수의 작은 신경모듈들이 재귀적으로 연결된 모듈재귀신경망 구조(modular recurrent neural network)를 가지는 확률적 자기연상 학습 (autoassociative learning) 모델이다. 핵심 아이디어는 두 가지로서, i) 모듈 개념의 도입을 통해서 다양한 패턴조각들을 로컬 메모리에 명시적으로 저장함으로써 고전적인 재귀신경망 모델에서의 학습 속도와 수렴성 문제를 해결하였으며, ii) 그래프 공간에서의 베이지안 몬테칼로 샘플링(Bayesian Monte Carlo sampling)을 통해서 정규화된 구조학습(regularized structure learning)을 함으로써 빠르고 점진적인 일반화가 가능하다. 스마트 폰과 스마트TV에서의 사용자 라이프 로그 데이터 모델링과 비디오 데이터로부터의 멀티모달 개념학습에의 활용 사례를 통해서 모듈화된 재귀신경망 모델의 자기연상적 학습 특성을 분석한다.\nBio:\nYByoung-Tak Zhang (장병탁)\nURL: http://bi.snu.ac.kr/~btzhang/\n1997-present: Professor of Computer Science and Engineering, Seoul National University\n2012-present: Director of the Institute of Cognitive Science, Seoul National University\n2011-2012: President of the Korean Society for Artificial Intelligence (KSAI)\n2007-2008: Visiting Professor, Samsung Advanced Institute of Technology, Giheung\n2004-2005: Visiting Scientist, MIT CSAIL and Brain and Cognitive Sciences, Cambridge, MA\n1992-1995: Research Fellow, German National Research Center for Information Technology (GMD, now Fraunhofer Institutes), St. Augustin/Bonn, Germany\n1988-1992: Ph.D. in Computer Science, University of Bonn, Germany. Awarded POSCO Scholarship for Studying Abroad\n1982-1988: B.S. and M.S. in Computer Science and Engineering, Seoul National University"
+    },
+    {
+        "id": 20,
+        "date": "2013-11-01",
+        "title": "[Seminar] Unsupervised Learning of Representations Admin",
+        "images": [
+            "/media/news/20.webp"
+        ],
+        "html": "Title : Unsupervised learning of representations\nDate : November 4 (Monday), 2013 14:00\nLocation : N24 Bldg., Room 1102\nSpeaker :Professor Yoshua Bengio/Department of Computer Science and Operations Research/University of Montreal\nAbstract:\nDeep learning research has been successful beyond expectations in the last few years, both in terms of academic impact and industrial fallout, e.g., with companies such as Google, Microsoft, Baidu, or Facebook investing heavily and releasing products based on deep learning. However, many fundamental challenges on the road to AI remain and will be the focus of this talk. We raise the question of what is a good representation and how to help the learner disentangle the underlying factors of representation using broad priors. For this purpose we explain the geometric and probabilistic aspects of regularized auto-encoders. They are shown to be manifold learning algorithms, i.e., exploiting priors about the concentration of probability mass, while at the same time being generative models that estimate the data generating distribution. Finally, we discuss a fundamental challenge for probabilistic models involving many random variables (for unsupervised or structured output learning, for example), having to do with the marginalization required during training and for inference. We suggest that current approximations (e.g. based on MCMC or variational methods) may be fundamentally insufficient for complex inputs for which the number of major modes (even when conditioning on the input) is very large and these modes are separated by vast low-density regions. We propose a novel alternative to maximum likelihood (which includes dependency networks as a special case) called Generative Stochastic Networks, which tries to learn a simpler (but conditional) distribution, whose normalization constant would be easier to approximate. That conditional distribution is the transition operator of a Markov chain whose stationary distribution is the one estimated by the learner.\nBio:\nYoshua Bengio is Full Professor of the Department of Computer Science and Operations Research,head of the Machine Learning Laboratory (LISA), CIFAR Fellow in the Neural Computation and Adaptive Perception program, Canada Research Chair in Statistical Learning Algorithms, and he also holds the NSERC-Ubisoft industrial chair. His main research ambition is to understand principles of learning that yield intelligence. He teaches a graduate course in Machine Learning (IFT6266) and supervises a large group of graduate students and post-docs. His research is widely cited (over 10300 citations found by Google Scholar in 2012, with an H-index of 45). Yoshua Bengio is currently action editor for the Journal of Machine Learning Research, editor forFoundations and Trends in Machine Learning, and has been associate editor for the Machine Learning Journal and the IEEE Transactions on Neural Networks. Yoshua Bengio was Program Chair for NIPS'2008 and General Chair for NIPS'2009 (NIPS is the flagship conference in the areas of learning algorithms and neural computation). Since 1999, he has been co-organizing the Learning Workshop with Yann Le Cun, with whom he has also created theInternational Conference on Representation Learning (ICLR). He has also organized or co-organized numerous other events, such as the ICML'2012 Representation Learning Workshop, the NIPS'2011 Deep Learning and Unsupervised Feature Learning Workshop, the NIPS'2010 Deep Learning and Unsupervised Feature Learning Workshop, the ICML'2009 Workshop on Learning Feature Hierarchies and the NIPS'2007 Deep Learning Workshop."
+    },
+    {
+        "id": 19,
+        "date": "2013-08-08",
+        "title": "[Workshop] IEEK Summer Conference 2013 Admin",
+        "images": [
+            "/media/news/19.webp"
+        ],
+        "links": [
+            "http://confer.ieekweb.org"
+        ],
+        "html": "IEEK Summer Conference 2013 took place 3-7 July 2013, in The Jeju Grand Hotel, Jeju, Korea.\nProfessor Chang D. Yoo was served as the organizing committee.\nmore information : http://confer.ieekweb.org"
+    },
+    {
+        "id": 18,
+        "date": "2013-05-21",
+        "title": "[Seminar] Introduction to Nonparameteric Bayesian Statistical Modeling",
+        "images": [
+            "/media/news/18.webp"
+        ],
+        "html": "Date: 2013.5.8(Wed.) 16:00\nVenue: Wooribyul Seminar room. Dept. of EE(E3-2)\nSpeaker: Professor Yeonseung Chung/Department of Mathematical Sciences/KAIST\nTitle: Introduction to Nonparameteric Bayesian Statistical Modeling\nAbstract :\nIn this talk, a brief introduction to Nonparameteric (NP) Bayesian statistical modeling will be given. Following the description of some key components of Bayesian statistical modeling, the lecture starts with some complicated statistical modeling problems for which parametric modeling may have limitations and moves to NP Bayes methodology for the complex modeling. Focuses will be on NP Bayes approaches involving Gaussian process (GP), Dirichlet process (DP), extensions of DP, Beta process, and Indian Buffet process. If time permits, computation-based inference procedure focusing on Markov Chain Monte Carlo (MCMC) will also be discussed. The lecture will be concluded with a summary and some discussions of future research directions.\nBio:\nACADEMIC TRAINING\nB.S. in Statistics, Korea University, Korea, 2000\nM.S. in Biostatistics, University of North Carolina, Chapel Hill, USA, 2005\nPh.D. in Biostatistics, University of North Carolina, Chapel Hill, USA, 2009\nDissertation : Nonparamertric Bayes inference for conditional distribution modeling\nAdvisor : Prof. David Dunson\nACADEMIC APPOINTMENTS\nAssistant Professor, Dept. of Mathematical Sciences, KAIST, Korea, January, 2011 - present\nResearch Associate, Dept. of Biostatistics, Harvard School of Public Health, USA, 2010 - 2011\nPost-doctoral Research Fellow, Dept. of Biostatistics, Harvard School of Public Health, USA, 2009 - 2010\nPre-doctoral Research Fellow, Division of Biostatistics, NIEHS, NIH, USA, 2007-2009\nGraduate Industry Trainee, GlaxoSmithKline, Durham, USA, 2005-2007\nGraduate Research Assistant, Lineberger Comprehensive Cancer Center, UNC-CH, USA. 2003-2005"
+    },
+    {
+        "id": 17,
+        "date": "2013-01-25",
+        "title": "[Sanghyuk Park] Samsung Human Tech Paper Contest Admin",
+        "images": [
+            "/media/news/17.webp"
+        ],
+        "html": "Sanghyuk Park, Ph. D Candidate in SLSP lab, awarded a Bronze medal from the 19th Samsung Human Tech Paper Award in 2013 which was given by Samsung Electronics.\nTitle: Discovering Linear Structure between Local and Global Behavior Patterns: Application to Complex Scene Analysis\n[Previous Awards]\nJinho Choi: 19th Samsung Human Tech Paper Award, Gold (2013)\nSeokhwn Jo: 17th Samsung Human Tech Paper Award, Silver (2011)\nSungwoong Kim, Sungrack Yun: 16th Samsung Human Tech Paper Award, Bronze (2010)\nSanggyun Kim: 14th Samsung Human Tech Paper Award, Honorable Mention (2008)\nSunil Lee: 13th Samsung Human Tech Paper Award, Honorable Mention (2007)\nSeungjae Lee: 11th Samsung Human Tech Paper Award, Honorable Mention (2005)\nJinsu Seo: 8th Samsung Human Tech Paper Award, Bronze (2002)"
+    },
+    {
+        "id": 16,
+        "date": "2012-11-26",
+        "title": "[Notice] Year-end Party! Admin",
+        "images": [
+            "/media/news/16.webp"
+        ],
+        "html": "Year-end party is planned to be held at Seoul on December 28th.\nGraduate members will also be participating.\n송년회가 12월 28일에 계획되어 있습니다.\n연구실 졸업생 선배님들도 많이 참석하시니 함께 많이들 참여해 주세요."
+    },
+    {
+        "id": 15,
+        "date": "2012-11-23",
+        "title": "[Seminar] An Alternative Approach To Handling Missing Data By Deleting Completely Observed Records",
+        "images": [
+            "/media/news/15.webp"
+        ],
+        "html": "Title : An Alternative Approach To Handling Missing Data By Deleting Completely Observed Records\nDate : November 22 (Thursday), 2012 14:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker :Professor Myunghee Paik/Department of Statistics/Seoul National University\nAbstract:\nIn the literature on approaches to missing data, the prevailing paradigms are the likelihood method, imputation, and inverse probability weighting methods. We introduce a recently proposed alternative approach that is easy to implement, namely, deletion.\nWe demonstrate how this approach can be applied in longitudinal settings such as GEE and the Cox model with missing covariates. The method is compared to other approaches by simulation studies and data analysis from the Northern Manhattan Stroke study.\nBio:\nACADEMIC TRAINING\nSeoul National University 1981 B.S. Nutrition\nUniversity of Pittsburgh 1984 M.S. Epidemiology\nUniversity of Pittsburgh 1987 Ph.D. Biostatistics"
+    },
+    {
+        "id": 14,
+        "date": "2012-11-23",
+        "title": "[Seminar] Overview of Finding Needles in a Haystack",
+        "images": [
+            "/media/news/14.webp"
+        ],
+        "html": "Title : Overview of Finding Needles in a Haystack\nDate : November 23 (Tuesday), 2012 13:30\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Professor Woncheol Jang/Department of Statistics/Seoul National University\nAbstract:\nIn this talk, I give an overview of some challenging problems in signal processing, needles-in-a-haystack problems where many different noisy effects are observed, but only a small fraction can be expected be truly significant. Recent developments in global tests such as Higher Criticism can deal with needles-in-a-haystack and rare-weak models in which rare and weak signals are buried in Gaussian noise in high dimensional data. I will also discuss applications in astronomy.\nBio:\n학력\n서울대 계산통계학과 학사 , 1991\n서울대 계산통계학과 통계학 석사, 1993\nTexas A&amp;M University 통계학과. 통계학 석사, 1998\nCarnegie Mellon University 통계학과 통계학 박사, 2003\n경력\n- 공군사관학교 교관, 1993-1996,\n- Carnegie Mellon University, Research Associate, 2003-2004\n- Duke University, Visiting Assistant Professor, 2004-2006\n- University of Georgia, Assistant Professor of Biostatistics, 2006-2012\n- 서울대학교 통계학과 부교수, 2012, 8- 현재"
+    },
+    {
+        "id": 13,
+        "date": "2012-10-19",
+        "title": "[Seminar] Multiple Kernel Learning Admin",
+        "images": [
+            "/media/news/13.webp"
+        ],
+        "html": "Title : Multiple Kernel Learning\nDate : October 23 (Tuesday), 2012 14:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Dr. Maius Kloft/ Berlin Institute of Technology\nAbstract:\nIn real-world applications such as bioinformatics and computer vision, data frequently arises from multiple heterogeneous sources or is represented by various complementary views -- or kernels! --, the right choice of which being unknown. Unfortunately, classical approaches to multiple kernel learning (MKL) are rarely observed to outperform trivial\nbaselines in practical applications. To this end, we have developed the Lp-norm MKL methodology, which turns out being both more efficient and more accurate than previous approaches to MKL, allowing us to deal with up to ten thousands of data points and thousands of kernels at the same time. Empirical applications of Lp-norm MKL to diverse, challenging problems from the domains of bioinformatics and computer vision show that Lp-norm MKL achieves accuracies that surpass the state-of-the-art. The proposed\ntechniques are underpinned by deep foundations in the theory of learning: we prove tight lower and upper bounds on the local and global Rademacher complexities of Lp-norm MKL, which yield faster excess risk bounds than previous works.\nBIO:\nIn Dec 2012, Marius Kloft is starting as a joint postdoc at the Courant Institute of Mathematical Sciences (New York University) and the Memorial Sloan-Kettering Cancer Center, New York. Currently, he is a postdoc at the Machine Learning Laboratory, Berlin Institute of Technology (TU Berlin), headed by Klaus-Robert Müller. From 2007-2011, he was a PhD student in the machine learning program of TU Berlin, being co-advised by Gilles Blanchard and Peter L. Bartlett, whose learning theory group at UC Berkeley I visited from October 2009 to October 2010. In 2006, he received a diploma (MSc equivalent) in mathematics from the University of Marburg with a thesis in algebraic geometry."
+    },
+    {
+        "id": 12,
+        "date": "2012-09-24",
+        "title": "[Seminar] Toward Brain Computer Interfacing: Algorithms for on-line Differentiation of Neuroelectric Activities",
+        "images": [
+            "/media/news/12.webp"
+        ],
+        "html": "Title : Toward Brain Computer Interfacing: Algorithms for on-line Differentiation of Neuroelectric Activities\nDate : September 9 (Tuesday), 2012 10:30\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Klaus-Robert Müller, ML Group, TU Berlin, BNFT Berlin and Dept of Brain and Cognitive Engineering, Korea University\nAbstract: Brain Computer Interfacing (BCI) aims at making use of brain signals for e.g. the control of objects, spelling, gaming and so on. This talk will first provide a brief overview of Brain Computer Interface from a machine learning and signal processing perspective. In particular it shows the wealth, the complexity and the difficulties of the data available, a truely enormous challenge: In real-time a multi-variate very strongly noise contaminated data stream is to be processed and neuroelectric activities are to be accurately differentiated in real time.\nFinally, I report in more detail about the Berlin Brain Computer (BBCI) Interface that is based on EEG signals and take the audience all the way from the measured signal, the preprocessing and filtering, the classification to the respective application. BCI as a new channel for man-machine communication is discussed in a clincial setting and for gaming."
+    },
+    {
+        "id": 11,
+        "date": "2012-09-23",
+        "title": "[Seminar] Activity Recognition for Real-world Scenarios",
+        "images": [
+            "/media/news/11.webp"
+        ],
+        "html": "Title : Activity Recognition for Real-world Scenarios\nDate : September 24 (Monday), 2012 14:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Dr. Michael S. Ryoo / NASA's Jet Propulsion Laboratory\nAbstract: Human activity recognition, an automated detection of ongoing events from video data, is an important research area obtaining an increasing amount of public interest. Its applications include surveillance systems, content-based web-video search, and a variety of systems that involve interactions between humans and machines such as robots and autonomous vehicles. In this talk, we particularly focus on an important activity recognition problem crucial for real-world systems: human activity prediction. The objective of activity 'prediction' is to identify an ongoing activity in its early stage (i.e., before it is fully progressed) from streaming videos, which is essential to prevent dangerous activities and accidents from happening. We introduce the prediction problem, present the prediction methodologies using spatio-temporal features, and discuss their applications."
+    },
+    {
+        "id": 10,
+        "date": "2012-06-25",
+        "title": "[Seminar] Robust Kernel Regression for Machine Learning",
+        "images": [
+            "/media/news/10.webp"
+        ],
+        "html": "Title : Green Machine Learning Methods\nDate : July 3 (Tuesday), 2012 15:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Prof. S.Y Kung/ Department of Electrical Engineering of Princeton\nAbstract: Regression analysis has been a major theoretical pillar for supervised machine learning as it is applicable to various identification and classification problems. Aiming at robust regressors, two major approaches have been adopted. The first category contains a variety of regularization techniques whose principle lies in incorporating both the error and penalty terms into the cost function. It is represented by the ridge regressor. Other prominent examples include RBF approximation networks by Poggio and Girosi [1990] and Least-Squares SVM introduced by Suykens and Vandewalle [1999].\nThe second category is based on the premise that robustness of the regressor could be enhanced by explicitly accounting for measurement errors in the independent variables. This is known as errors-in-variables models in statistics and is relatively new to the machine learning community. Based on such models, we have developed an approach named perturbation-regularized (PR) regressor. (1) It can yield a desirable smoothing effect on the regressor result. (2) It can enhance the robustness of classification results. (3) The regressor can facilitate identification and removal of outliers from the training dataset (a notion closely related to PPDA).\nThere is no doubt that a regressor would certainly yield a better estimation if the original input is directly available. Additional estimation error will inevitably occur due to the fact the input information is only indirectly available under the errors-in-variables model. Our PR regression analysis is founded on an effective decoupling between the usages of direct and indirect information. Our main result is a \"Two-Projection Theorem\". It facilitates the error analysis by effectively dividing the estimation into two stages. More exactly, the first estimation (i.e. projection) reveals the effect of output noise and model-induced error (caused by under-represented regressors). Then, the second projection leads to a tradeoff analysis between order and error. This facilitates our determination of a practical order of kernel regressor (under the Gaussian assumption). By making use of the property of orthogonal polynomials, the regressor may be expressed as a linear combination of many simple Hermit Estimators, each focusing on one (and only one) orthogonal polynomial.\nUltimately, the two-projection analysis leads to a closed-form formula for two FAQs: ``What error is for a given regressor order?\" or ``What order should be adopted in order to achieve a specified error?\" Based on simulation on synthetic data (on nonlinear Inverse System Identification), performances of ridge and PR regressors are compared. Several examples on the order/error tradeoff will be highlighted. The issues raised on the outliers also prompt a PPDA classifier, enhancing the inference accuracy by removal of “anti-support” training vectors. Based on simulation on the MIT-BIH ECG dataset, the effectiveness of the proposed methods will be demonstrated"
+    },
+    {
+        "id": 9,
+        "date": "2012-06-25",
+        "title": "[Seminar] Green Machine Learning Methods Admin",
+        "images": [
+            "/media/news/9.webp"
+        ],
+        "html": "Title : Green Machine Learning Methods\nDate : July 2 (Monday), 2012 15:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Prof. S.Y Kung/ Department of Electrical Engineering of Princeton\nAbstract: Green machine learning technology is vital for many mobile devices, especially in those applications where power-on is constantly required. Such siutations arise in for example BCI, pace makers, and mobile security-alarms. On the other hand, a kernel-based approach has rapidly positioned itself as a mainstream machine learning approach. To ensure its suitability for green IT applications, the kernel approach must be examined from the perspective of its computational efficiency and power consumption; especially, how the kernel method copes with the curse of dimensionality in terms of feature size (M) and/or training dataset (N). While the kernel approach holds some advantage when M is relatively large, it tends to be more susceptible to high learning/inference cost when N is extremelylarge. The latter scenario is commonly encountered in biomedical applications, such as seizure or arrhythmia detection, where the number of training data easily approaches 100K or higher.\nIn this research, the kernel methods are re-examined, and to a certain extent, re-designed so as to arrive at an optimal tradeoff between design freedom and computational complexity. Two main results of the study are as follows: First, we propose a fast-PDA (Perturbed Discriminant Analysis) scheme and show that it is computationally efficient in the learning phase and operable in low-power in the inference phase. Second, such an efficient learning scheme can afford incorporation of an outlier removal scheme so as to improve the prediction accuracy. This results in a novel Prunned-PDA (PPDA) classifier, in which harmful “anti-support” training vectors are identified and removed iteratively. Based on our simulation on the MIT-BIH ECG dataset, it can be demonstrated that the proposed method has a short time for learning, consumes low power for prediction, and delivers a high detection accuracy."
+    },
+    {
+        "id": 8,
+        "date": "2012-01-13",
+        "title": "[Workshop] Machine Learning Tutorial 2012 Admin",
+        "images": [
+            "/media/news/8.webp"
+        ],
+        "html": "'Machine Learning Tutorial 2012’ will take place in The High1 Resort, Jeongseon Korea through Feb. 2 – 4,\n2012. This tutorial will offer an overview of basic and advanced topics in machine learning through\ntheoretical and practical lectures given by leading researchers in the field."
+    },
+    {
+        "id": 7,
+        "date": "2012-01-13",
+        "title": "[ICOTEC2011] Keynote speech on ICOTEC 2011",
+        "images": [
+            "/media/news/7.webp"
+        ],
+        "html": "Professor Chang D. Yoo delivered keynote speech titled with ‘Identification of Plagiarism and Near-\nDuplicate Multimedia Contents’ on ICOTEC 2011( International Copyright Technology Conference 2011) which\nwas held through Nov. 17-18, 2011 at Coex, Seoul Korea."
+    },
+    {
+        "id": 6,
+        "date": "2011-09-21",
+        "title": "[Seminar] Blind Source Separation with Binary Sources",
+        "images": [
+            "/media/news/6.webp"
+        ],
+        "html": "A seminar titled \"Blind Source Separation with Binary Sources \" was held in KAIST.\nTitle : Blind Source Separation with Binary Sources\nDate : September 16 (Friday), 2011 14:00~16:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Prof. Konstantinos Diamantaras/ Department of Informatics, echnological Education Institute (T.E.I.) of Thessaloniki\nAbstract :\nWe propose a new method for the blind separation of multiple binary signals from a single general nonlinear mixture. In addition to the usual independence assumption on the input signals our key hypothesis is the asymmetry of the source probabilities. This condition allows us to express the output probability distribution as a linear mixture of the sources. We then proceed to solve the problem using known linear BSS methods for the binary underdetermined case. The method is based on clustering avoiding costly iterative optimization. Our simulations demonstrate successful separation for up to four sources. The problem however grows exponentially with the number of sources n, and the dataset size required for accurate estimation may become prohibitively large for large n."
+    },
+    {
+        "id": 5,
+        "date": "2011-09-21",
+        "title": "[Seminar] Bayesian Nonparametric Statistics and Nonparametric Priors",
+        "images": [
+            "/media/news/5.webp"
+        ],
+        "html": "A seminar titled \"Bayesian Nonparametric Statistics and Nonparametric Priors\" was held in KAIST.\nTitle : Bayesian Nonparametric Statistics and Nonparametric Priors\nDate : August 18 (Thursday), 2011 14:00~16:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Prof. Jaeyong Lee/ Department of Statistics, Seoul National University\nAbstract :\nThe Dirichlet process has been the center piece of the Bayesian nonparametric modeling and has rich applications. The NTR process and species sampling model are extensions of Dirichlet process with specific application areas.In this talk, I will go over the basic theory of these classes of nonparametric priors."
+    },
+    {
+        "id": 4,
+        "date": "2011-09-21",
+        "title": "[Seminar] Sparse Regression with Incentive",
+        "images": [
+            "/media/news/4.webp"
+        ],
+        "html": "A seminar titled \"Sparse Regression with Incentive\" was held in KAIST.\nTitle : Sparse Regression with Incentive\nDate : July 29, 2011 14:00~16:00\nLocation : Wooribyul Seminar Room(#2201), Department of Electrical Engineering\nSpeaker : Prof. Yongdai Kim / Department of Statistics, Seoul National University\nAbstract :\nSpare regularization methods for high dimensional regression have received much attention\nrecently as an alternative of subset selection methods. Examples are lasso (Tibshirani 1996),\nbridge regression (1993), scad (2001), to name just few. An advantage of sparse regularization\nmethods is that it gives a stable estimator with automatic variable selection and hence the\nresulting estimator performs well in prediction. Also, sparse regularization methods have\nmany desirable properties when the true model is sparse.\nHowever, there are several disadvantages of sparse regularization methods as discussed\nby Zou and Hastie (2005). First, when p &gt; n, the solution has at most n many nonzero\ncoefficients. Second, if there is a group of covariates whose correlations are very high, the\nsolution usually takes one covariate from the group and does not care which one is selected.\nThird, empirically, where there high correlations between covariates, the prediction perfor-\nmance of sparse solutions are dominated by non-sparse solutions such as ridge regression\n(Tibshirani 1996) where all of the highly correlated covariates are used.\nHence, there is a need of less sparse solutions than the aforementioned sparse regulariza-\ntion methods. To make a less sparse solution, Zou and Hastie (2005) proposed the elastic\nnet penalty, which is a linear combination of the lasso and ridge penalties. Friedman and\nPopescu (2004) proposed the gradient directed regularization which is a modified gradient\ndescent method where more than one predictor variables are updated at each iteration.\nIncentive sparse regression\nThere are limitations in the elastic net and modified gradient directed regularization.\nThe elastic net requires the rescaling of the solution to avoid overshrinkage. Even though\nZou and Hastie (2005) proposed the rescaling factor heuristically for linear regression, it is\nnot clear how to rescale the solution for other problems such as logistic regression. The\nestimator of the gradient directed regularization is not defined by a minimizer of a penalized\nempirical risk and hence it is difficult to study properties of the estimator.\nIn this talk, we propose a new regularization method called the sparse regression with\nincentive (SRI) to overcome deficiencies of the elastic net and gradient directed regulariza-\ntion. Advantages of the SRI over the elastic net and gradient directed regularization is that\nthe estimator is defined by a minimizer of a penalized empirical risk and it does not require\nan ad-hoc post-rescaling as the elastic net does. Also, we can incorporate prior information\nof the group structure of covariates."
+    },
+    {
+        "id": 3,
+        "date": "2011-04-27",
+        "title": "Awarded Core Research Fund (NRF) Admin",
+        "images": [
+            "/media/news/3.webp"
+        ],
+        "html": "SLSP lab. has been awarded the core research fund from the National Research Foundation of Korea."
+    },
+    {
+        "id": 2,
+        "date": "2011-04-27",
+        "title": "[Taesup Kim] Overseas Visit Memoir Contest",
+        "images": [
+            "/media/news/2.webp"
+        ],
+        "html": "Taesup Kim, MS candidate in SLSP lab, was selected as the recipient of 'Outstanding Memoir' at the overseas visit memoir contest for master course students sponsored by the second year funding of BK21 5-year project."
+    },
+    {
+        "id": 1,
+        "date": "2011-03-29",
+        "title": "[Seokhwan Jo] Samsung Human Tech Paper Contest",
+        "images": [
+            "/media/news/1.webp"
+        ],
+        "html": "Seokhwan Jo, Ph. D in SLSP lab, awarded a Silver medal from the 17th Samsung Human Tech Paper Award in 2011 which was given by Samsung Electronics.\nTitle: Melody Tracking based on Sequential Bayesian Model\n[Previous Awards]\nSungwoong Kim, Sungrack Yun: 16th Samsung Human Tech Paper Award, Bronze (2010)\nSanggyun Kim: 14th Samsung Human Tech Paper Award, Honorable Mention (2008)\nSunil Lee: 13th Samsung Human Tech Paper Award, Honorable Mention (2007)\nSeungjae Lee: 11th Samsung Human Tech Paper Award, Honorable Mention (2005)\nJinsu Seo: 8th Samsung Human Tech Paper Award, Bronze (2002)"
+    }
+]

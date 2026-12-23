@@ -1,0 +1,22 @@
+---
+import Rich from '../../components/Rich.astro';
+import professor from '../../data/professor.json';
+import Page from '../../layouts/Page.astro';
+import { url } from '../../lib/url.js';
+---
+<Page title="Professor" nav="family.professor">
+	<div class="grid gap-10 md:grid-cols-[260px_minmax(0,1fr)]">
+		<div>
+			<img src={url(professor.photo)} alt={`Professor ${professor.name}`} class="aspect-square w-full rounded-2xl object-cover shadow-lg">
+			<div class="mt-5 flex flex-wrap gap-2">
+				<a href={url('/family/bio/')} class="btn-primary">Biosketch</a>
+				{professor.cv && <a href={url(professor.cv)} target="_blank" rel="noopener" class="more-btn">CV</a>}
+			</div>
+		</div>
+		<div>
+			<p class="eyebrow">Principal Investigator</p>
+			<h2 class="mt-2 text-3xl font-bold">{professor.name} <span class="text-xl font-medium text-slate-400">{professor.nameKorean}</span></h2>
+			<Rich text={professor.html} class="mt-4" />
+		</div>
+	</div>
+</Page>

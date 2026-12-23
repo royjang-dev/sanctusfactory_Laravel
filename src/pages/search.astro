@@ -1,0 +1,12 @@
+---
+import Page from '../layouts/Page.astro';
+import { url } from '../lib/url.js';
+---
+<Page title="Search" nav="search" hideTitle noindex>
+	<form action={url('/search/')} method="get" class="flex max-w-2xl gap-3" role="search">
+		<input type="search" name="keyword" aria-label="Search" placeholder="Search news, projects, papers, people…" class="w-full rounded-full border border-slate-300 px-5 py-3 text-sm outline-none focus:border-brand-600 focus:ring-4 focus:ring-brand-100">
+		<button class="btn-primary shrink-0">Search</button>
+	</form>
+	<div data-results data-base={url('/')} aria-live="polite"></div>
+	<script>import '../scripts/search.js';</script>
+</Page>

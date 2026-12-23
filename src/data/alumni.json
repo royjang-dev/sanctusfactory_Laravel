@@ -1,0 +1,574 @@
+[
+    {
+        "group": "Ph.D Course",
+        "people": [
+            {
+                "name": "Jin Soo Seo",
+                "note": "Ph.D. (2005)",
+                "thesis": "Robust Image Watermarking Based on Geometrically Invariant Regions.",
+                "affiliation": "Kangnung National University, Professor."
+            },
+            {
+                "name": "Sang Gyun Kim",
+                "note": "Ph.D. (2008)",
+                "thesis": "Underdetermined Blind Source Separation by Latent Component Estimation.",
+                "affiliation": "Kyungpook University/Stanford Research Scientist."
+            },
+            {
+                "name": "Sun Il Lee",
+                "note": "Ph.D. (2008)",
+                "thesis": "Robust Video Fingerprinting for Content-Based Video Identification.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Min Ho Jin",
+                "note": "Ph.D. (2009)",
+                "thesis": "Quantum-inspired Hashing for Multimedia Identification.",
+                "affiliation": "Google (SF, USA)."
+            },
+            {
+                "name": "Dal Won Jang",
+                "note": "Ph.D. (2010)",
+                "thesis": "Distance Metric Lerning for Content Identification.",
+                "affiliation": "KETI."
+            },
+            {
+                "name": "Seok Hwan Jo",
+                "note": "Ph.D. (2011)",
+                "thesis": "Melody Extraction based on Dynamic Bayesian Network.",
+                "affiliation": "SK Telecom T-Brain."
+            },
+            {
+                "name": "Sung Woong Kim",
+                "note": "Ph.D. (2011)",
+                "thesis": "Task-specific Image Partitioning based on Discriminative Higher-Order Correlation Clustering.",
+                "affiliation": "AI department, Korea University, Professor."
+            },
+            {
+                "name": "Sung Rak Yun",
+                "note": "Ph.D. (2012)",
+                "thesis": "A Co-Classification Framework for Transfer Learning Using a Semi-Supervised Topic Model.",
+                "affiliation": "Qualcomm."
+            },
+            {
+                "name": "Jin Ho Choi",
+                "note": "Ph.D. (2015)",
+                "thesis": "Underdetermined High-Resolution DOA Estimation: A 2pth-Order Source-Signal/Noise Subspace Constrained Optimization.",
+                "affiliation": "Smart Ear CEO."
+            },
+            {
+                "name": "Sang Hyuk Park",
+                "note": "Ph.D. (2018)",
+                "thesis": "Deep Spiral Convolutional Neural Network for Single Image Super-Resolution and Image Enhancement.",
+                "affiliation": "Naver."
+            },
+            {
+                "name": "Jang Hoon Cho",
+                "note": "Ph.D. (2018)",
+                "thesis": "Summarizing Distribution: Submodular Probability Density Cover.",
+                "affiliation": "Qualcomm AI."
+            },
+            {
+                "name": "Jong Min Kim",
+                "note": "Ph.D. (2019)",
+                "thesis": "Learning with Edge-labeling Graph: Applications to Image Segmentation and Few-shot Learning.",
+                "affiliation": "Kakao Brain."
+            },
+            {
+                "name": "Dong Hoon Lee",
+                "note": "Ph.D. (2019)",
+                "thesis": "Learning to Augment Influential Data.",
+                "affiliation": "Kakao Brain."
+            },
+            {
+                "name": "Hyun Sin Park",
+                "note": "Ph.D. (2019)",
+                "thesis": "Learnable Gammatone Filterbank and Energy Normalized Gated Convolutional Network for Environmental Sound Classification.",
+                "affiliation": "Qualcomm."
+            },
+            {
+                "name": "Seung Jae Lee",
+                "note": "Ph.D. (2020)",
+                "thesis": "Study on Efficient Feature Extraction and Neural Architecture Engineering for Visual Search.",
+                "affiliation": "ETRI."
+            },
+            {
+                "name": "Jun yeong Kim",
+                "note": "Ph.D. (2021)",
+                "thesis": "Deep Learning Based Approaches for Multimodal Video Question Answering.",
+                "affiliation": "Chung-Ang University, Professor."
+            },
+            {
+                "name": "Thang Vu",
+                "note": "Ph.D. (2023)",
+                "thesis": "From Unimodal to Multimodal Learning with Adaptive Alignment for 2D-3D VIsual Recognition.",
+                "affiliation": "Toyota Research Institute (TRI), San Francisco, USA."
+            },
+            {
+                "name": "Hae Yong Kang",
+                "note": "Ph.D. (2023)",
+                "thesis": "Forget-free Subnetworks for Life-long Learning.",
+                "affiliation": "Duksung Women's University, Professor."
+            },
+            {
+                "name": "Seong Jin Cho",
+                "note": "Ph.D. (2024)",
+                "thesis": "Active learning based on the least disagree metric (LDM) between predictors.",
+                "affiliation": "KIOM."
+            },
+            {
+                "name": "Sunjae Yoon",
+                "note": "Ph.D. (2025.02)",
+                "thesis": "Diffusion-based Video Editing.",
+                "affiliation": "Chung-Ang University, Professor."
+            },
+            {
+                "name": "Pham Xuan Trung",
+                "note": "Ph.D. (2025.08)",
+                "thesis": "Multimodal Masked Diffusion-based Generative Models: Innovations and Applications.",
+                "affiliation": "Post-doc U-AIM lab."
+            },
+            {
+                "name": "Nguyen Xuan Thanh",
+                "note": "Ph.D. (2026.08)",
+                "thesis": "Efficient and High-Performace Diffusion-Based Policy Learning for Offline Reinforcement Learning.",
+                "affiliation": "Laplacian Robotics."
+            }
+        ]
+    },
+    {
+        "group": "M.S.",
+        "people": [
+            {
+                "name": "Won Il Lee",
+                "note": "M.S. (2001)",
+                "thesis": "Tandemless Transcoding between AMR and EVRC speech coders.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Seok Hyun Yoon",
+                "note": "M.S. (2002)",
+                "thesis": "A Novel Speech Enhancement based on Speech/Noise-dominant Decision in Time-Frequency Domain.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Jong Wook Kim",
+                "note": "M.S. (2002)",
+                "thesis": "Subspace Speech Enhancement Based on Selective Projection Method and Psychoacoustic Model.",
+                "affiliation": "Pantech."
+            },
+            {
+                "name": "Soo Young Woo",
+                "note": "M.S. (2003)",
+                "thesis": "Robust Feature extraction using Lombard effect compensation filter.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Gyu Chul Jang",
+                "note": "M.S. (2003)",
+                "thesis": "Improvements in speaker adaptation with weighted training.",
+                "affiliation": "21st Century Patent & Law Firm."
+            },
+            {
+                "name": "Dal Won Jang",
+                "note": "M.S. (2003)",
+                "thesis": "A Novel Transcoding Algorithm for G.729A and SMV Speech Codecs via Direct Parameter Transformation.",
+                "affiliation": "KETI."
+            },
+            {
+                "name": "Sun Il Lee",
+                "note": "M.S. (2003)",
+                "thesis": "Novel Tandemless Transcoding Algorithm for AMR and EVRC Speech Coders.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Min Ho Jin",
+                "note": "M.S. (2004)",
+                "thesis": "An Out-of Vocabulary Rejection Technique usign Anti-phoneme Model and On-line Garbage Model in Hidden Markov Model.",
+                "affiliation": "Google (SF, USA)"
+            },
+            {
+                "name": "Seong Ho Seo",
+                "note": "M.S. (2004)",
+                "thesis": "A Transcoding Algorithm for G.723.1 and SMV Speech Coders via Direct Parameter Transformation.",
+                "affiliation": "Pai Chai University, Professor."
+            },
+            {
+                "name": "Jong Kwan Lee",
+                "note": "M.S. (2004)",
+                "thesis": "A De-noising Method using Teager Energy Operator and Wiener Filter for Speech Recognizer.",
+                "affiliation": "Republic of Korea Army."
+            },
+            {
+                "name": "Seung Jae Lee",
+                "note": "M.S. (2005)",
+                "thesis": "A Secure SVD-Based Watermarking Method for Image Content Authentication.",
+                "affiliation": "ETRI."
+            },
+            {
+                "name": "Chang Sun Park",
+                "note": "M.S. (2005)",
+                "thesis": "Single Channel Subband Blind Source Separation Using Temporal Dependency of Speech via Viterbi Algorithm.",
+                "affiliation": "Hyundai Heavy Industries Corporation."
+            },
+            {
+                "name": "So Young Park",
+                "note": "M.S. (2006)",
+                "thesis": "Analysis and Compensation of Korean Lombard Speech based on Phoneme Dependent Cepstral Characteristic and Pitch Information.",
+                "affiliation": "Korea Electric Power Corporation."
+            },
+            {
+                "name": "Seok Hwan Jo",
+                "note": "M.S. (2006)",
+                "thesis": "Melody Extraction based on Dynamic Bayesian Network.",
+                "affiliation": "SK Telecom T-Brain."
+            },
+            {
+                "name": "Jun Sung Kim",
+                "note": "M.S. (2006)",
+                "thesis": "A Novel Crosstalk Cancellation for 3D Audio.",
+                "affiliation": "Patent Attorney."
+            },
+            {
+                "name": "Kyoung Ran Mun",
+                "note": "M.S. (2007)",
+                "thesis": "The Database Construction Method Using Region-conserving Hashing Function for the High-speed Search of the Audio Fingerprinting System.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Sung Woong Kim",
+                "note": "M.S. (2007)",
+                "thesis": "Task-specific Image Partitioning based on Discriminative Higher-Order Correlation Clustering.",
+                "affiliation": "Kakao Brain"
+            },
+            {
+                "name": "Jin Ho Choi",
+                "note": "M.S. (2008)",
+                "thesis": "Time Delay Estimation Based on Pitch Harmonics Weight and Wiener Gain for Robust Speaker Localization.",
+                "affiliation": "Smart Ear CEO."
+            },
+            {
+                "name": "Do Hyun Lee",
+                "note": "M.S. (2009)",
+                "thesis": "Stereo Matching Based on Under- and Over-segmentation, and Occlusion Handling.",
+                "affiliation": "LG Electronics."
+            },
+            {
+                "name": "Yoon Seob Kim",
+                "note": "M.S. (2010)",
+                "thesis": "Blockwised Active Source Number Estimation for Blind Source Separation.",
+                "affiliation": "Industrial Bank of Korea."
+            },
+            {
+                "name": "Jae Wook Kim",
+                "note": "M.S. (2010)",
+                "thesis": "HMM-Based Note Onset Detection of Natural Humming for Query by Humming Systems.",
+                "affiliation": "Korea University, Research Professor."
+            },
+            {
+                "name": "Swastik Kayastha",
+                "note": "M.S. (2010)",
+                "thesis": "Confident Component Detectors for Face Detection.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Youn Sung Park",
+                "note": "M.S. (2010)",
+                "thesis": "Parametric Emotional Singing Voice Synthesis.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Jong Min Kim",
+                "note": "M.S. (2010)",
+                "thesis": "Learning with Edge-labeling Graph: Applications to Image Segmentation and Few-shot Learning.",
+                "affiliation": "Kakao Brain."
+            },
+            {
+                "name": "Dong Hoon Lee",
+                "note": "M.S. (2010)",
+                "thesis": "Face Clustering via Penalized Ncut.",
+                "affiliation": "Kakao Brain."
+            },
+            {
+                "name": "Si Hyun Joo",
+                "note": "M.S. (2011)",
+                "thesis": "Melody Extraction based on MMSE of Harmonic Coded Structure.",
+                "affiliation": "Hyundai Motors."
+            },
+            {
+                "name": "Seung Ryul Baek",
+                "note": "M.S. (2011)",
+                "thesis": "Learning a discriminative histogram representation for histogram intersection kernel (HIK).",
+                "affiliation": "UNIST Computer Science & Engineering Professor."
+            },
+            {
+                "name": "Jang Hoon Cho",
+                "note": "M.S. (2011)",
+                "thesis": "Underdetermined convolutive blind source separation based on a three-stage approach.",
+                "affiliation": "Qualcomm AI."
+            },
+            {
+                "name": "Tae Sup Kim",
+                "note": "M.S. (2011)",
+                "thesis": "Music analysis via a nonparametric baysian model: discovering latent musical hierarchical structure based on musical components and sub genres.",
+                "affiliation": "SNU Dept. Data Science Professor."
+            },
+            {
+                "name": "Jun Young Chung",
+                "note": "M.S. (2012)",
+                "thesis": "Sparsity sharing Embedding for Face Verification.",
+                "affiliation": "Deepmind."
+            },
+            {
+                "name": "Sang Hun Park",
+                "note": "M.S. (2012)",
+                "thesis": "Melody Extraction using Melody Pitch/Non-melody Pitch Classification."
+            },
+            {
+                "name": "Ju Wan Lee",
+                "note": "M.S. (2012)",
+                "thesis": "Generative Model for Music Similarity.",
+                "affiliation": "LG Electronics."
+            },
+            {
+                "name": "Young Joo Seo",
+                "note": "M.S. (2013)",
+                "thesis": "Occlusion boundary detection and Figure/ground assignment based on correlation clustering algorithm in a single image.",
+                "affiliation": "EPFL."
+            },
+            {
+                "name": "Young Ook Song",
+                "note": "M.S. (2013)",
+                "thesis": "Joint estimation of Pose and Facial Landmark using boosted parallel random ferns.",
+                "affiliation": "Hynix."
+            },
+            {
+                "name": "Jae Sik Yoon",
+                "note": "M.S. (2014)",
+                "thesis": "A tree-structured discriminative dictionary learning for classification.",
+                "affiliation": "SAP."
+            },
+            {
+                "name": "Jung Kyu Kang",
+                "note": "M.S. (2014)",
+                "thesis": "Mutual Incoherence Discriminative dictionary learning for Non-negative sparse representation in classification.",
+                "affiliation": "ETRI."
+            },
+            {
+                "name": "Ho Yong Jang",
+                "note": "M.S. (2014)",
+                "thesis": "Large margin and dropout learning of sum-product networks.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Yu Na Seo",
+                "note": "M.S. (2014)",
+                "thesis": "Salient object detection using bipartite dictionary.",
+                "affiliation": "LG Electronics."
+            },
+            {
+                "name": "Yong Cheon Na",
+                "note": "M.S. (2015)",
+                "thesis": "Maximum Margin Learning with sub-SPNs for Cell Classification.",
+                "affiliation": "Hyundai Motor."
+            },
+            {
+                "name": "Tae Ho Kim",
+                "note": "M.S. (2015)",
+                "thesis": "Automatic Speech Recognition using Semi-Markov Model and Deep Neural Network.",
+                "affiliation": "Nota Incorporated CEO."
+            },
+            {
+                "name": "Chang Hoon Lee",
+                "note": "M.S. (2015)",
+                "thesis": "Segment-wise Online Learning based on Greedy Algorithm For Real-time Multi-target Tracking.",
+                "affiliation": "Professional Diving Instructor."
+            },
+            {
+                "name": "Min Goo Song",
+                "note": "M.S. (2016)",
+                "thesis": "Multimodal Representation: Kneser-Ney Smoothing/Skip-gram based Neural Language Model.",
+                "affiliation": "KAIST KI."
+            },
+            {
+                "name": "Sung Hun Kang",
+                "note": "M.S. (2016)",
+                "thesis": "A Study on Audiovisual Deep Features for Video Categorization.",
+                "affiliation": "Ph.D Candidate."
+            },
+            {
+                "name": "Jun Yeong Kim",
+                "note": "M.S. (2017)",
+                "thesis": "Partial Person Re-identification with Convolutional Neural Network and Attention model.",
+                "affiliation": "Chung-Ang University, Professor."
+            },
+            {
+                "name": "Hyeong Woo Park",
+                "note": "M.S. (2017)",
+                "thesis": "Super-resolution using texture guidance deep neural network.",
+                "affiliation": "Qualcomm AI."
+            },
+            {
+                "name": "Sang Hyuk Lee",
+                "note": "M.S. (2018)",
+                "thesis": "Classification of Neurological Diseases by Single Nucleotide Polymorphism using Position-wise Histogram Comparison and Deep Neural Network.",
+                "affiliation": "PUBG Corp."
+            },
+            {
+                "name": "Oh Chul Kwon",
+                "note": "M.S. (2018)",
+                "thesis": "Deep Bi-Directional LSTM Attention via Multi Order Difference Feature for Action recognition.",
+                "affiliation": "Yonsei Unversity, Professional Staff."
+            },
+            {
+                "name": "Pan Fei",
+                "note": "M.S. (2018)",
+                "thesis": "Deep Recursive Segmentation Networks.",
+                "affiliation": "Ph.D candidate of Robotics and Computer Vision lab."
+            },
+            {
+                "name": "Min Su Kim",
+                "note": "M.S. (2018)",
+                "thesis": "Where is your Player : Deep Pixel-wise visual localization on Baseball Game Data via text-phrase.",
+                "affiliation": "LG Energy Solution."
+            },
+            {
+                "name": "Hyo Jung Han",
+                "note": "M.S. (2018)",
+                "thesis": "Associative Scene Semantic Segmentation.",
+                "affiliation": "Samsung Electronics/ University of Maryland, College Park."
+            },
+            {
+                "name": "Hyun Woo Nam",
+                "note": "M.S. (2018)",
+                "thesis": "Network Fusion based Video Summarization using Visual-semantic Features.",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Kang Min Bae",
+                "note": "M.S. (2019)",
+                "thesis": "ImaGAN: unsupervised training of conditional joint CycleGAN for transferring style with core structures in content preserved.",
+                "affiliation": "ETRI."
+            },
+            {
+                "name": "Jae Won Lee",
+                "note": "M.S. (2019)",
+                "thesis": "Active learning using blending query strategy with multi-armed bandit on imbalanced data classification.",
+                "affiliation": "SAIT."
+            },
+            {
+                "name": "Min Uk Ma",
+                "note": "M.S. (2020)",
+                "thesis": "Moment Proposal Network for Multi-modal Video Question Answering.",
+                "affiliation": "Lunit."
+            },
+            {
+                "name": "Min Jeong Ju",
+                "note": "M.S. (2020)",
+                "thesis": "GAPNet: Generic-Attribute-Pose Network for Fine-Grained Visual Categorization using Multi-Attribute Attention Module.",
+                "affiliation": "SK T-Brain."
+            },
+            {
+                "name": "Hyun Jun Jang",
+                "note": "M.S. (2020)",
+                "thesis": "RankNet for Accurate Object Detection with Ranking Bounding Boxes.",
+                "affiliation": "Lunit."
+            },
+            {
+                "name": "Ho Bin Ryu",
+                "note": "M.S. (2021)",
+                "thesis": "Semantic Grouping Network for Video Captioning.",
+                "affiliation": "Naver Labs."
+            },
+            {
+                "name": "Nguyen Van Cao",
+                "note": "M.S. (2020)",
+                "thesis": "Scene Graph Generation with Attended Predicate Prediction.",
+                "affiliation": "VNPT."
+            },
+            {
+                "name": "Sunjae Yoon",
+                "note": "M.S. (2021)",
+                "thesis": "Video Language Alignment Network for Video Moment Retrieval",
+                "affiliation": "Ph.D Candidate."
+            },
+            {
+                "name": "Da Hyun Kim",
+                "note": "M.S. (2022)",
+                "thesis": "Deep Learning Based Approach for Video Corpus Moment Retrieval and Video Grounded Dialogue.",
+                "affiliation": "LG Electronics."
+            },
+            {
+                "name": "Kook Hoi Kim",
+                "note": "M.S. (2022)",
+                "thesis": "Deep Learning based approaches for 3D Object Detection and Instance Segmentation on Point Clouds.",
+                "affiliation": "Samsung Research."
+            },
+            {
+                "name": "JI Woo Hong",
+                "note": "M.S. (2022)",
+                "thesis": "Temporal Procrustes Alignment Framework for 3D Human Pose and Shape Estimation from Video.",
+                "affiliation": "Ph.D Candidate."
+            },
+            {
+                "name": "Eunmi Shin",
+                "note": "M.S. (2023)",
+                "thesis": "Efficient Convolutional Neural Networks for Semiconductor Wafer Bin Map Classification.",
+                "affiliation": "SK hynix"
+            },
+            {
+                "name": "Eun Seop Yoon",
+                "note": "M.S. (2023)",
+                "thesis": "Deep Learning Based Approach for Enhanced Non-Native Speech Recognition.",
+                "affiliation": "Ph.D Candidate."
+            },
+            {
+                "name": "Soo Hwan Eom",
+                "note": "M.S. (2024)",
+                "thesis": "Adaptive Maximum Entropy Regularization for Connectionist Temporal Classification",
+                "affiliation": "Ph.D Candidate."
+            },
+            {
+                "name": "Gwanhyeong Koo",
+                "note": "M.S. (2024)",
+                "thesis": "Frequency-Aware Latent Refinement for Enhanced Non-Rigid Editing.",
+                "affiliation": "Ph.D Candidate."
+            },
+            {
+                "name": "Kyung Been Doo",
+                "note": "M.S. (2024)",
+                "thesis": "Emo-Box: Enhhancing Emotional Fidelity and Semantic Alignment in Zero-shot TTS Models"
+            },
+            {
+                "name": "Junyeop Shim",
+                "note": "M.S. (2024)",
+                "thesis": "Selective Mamba: An Efficient Mamba-based Projector for Speech-LLM",
+                "affiliation": "Hanwha Ocean."
+            },
+            {
+                "name": "Haebin Na",
+                "note": "M.S. (2025)",
+                "thesis": "Speaker Identity Preservation in Dysarthric Speech Reconstruction via Flow Matching",
+                "affiliation": "Hanwha Systems."
+            },
+            {
+                "name": "Donghoon Lee",
+                "note": "M.S. (2025)",
+                "thesis": "LVLM2P: Sample Efficient Reinforcement Learning via Large Vision Language Model Distillation",
+                "affiliation": "KETI (Korea Electronics Technology Institute)."
+            },
+            {
+                "name": "YoungHwan Lee",
+                "note": "M.S. (2026)",
+                "thesis": "Reward Generation via Large Vision-Language Model in Offline Reinforcement Learning",
+                "affiliation": "Samsung Electronics."
+            },
+            {
+                "name": "Jaehyun Jang",
+                "note": "M.S. (2026)",
+                "thesis": "Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation",
+                "affiliation": "Ph.D Candidate."
+            }
+        ]
+    }
+]

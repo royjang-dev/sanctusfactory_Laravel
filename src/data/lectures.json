@@ -1,0 +1,188 @@
+[
+    {
+        "title": "Current Lectures",
+        "courses": [
+            {
+                "name": "Introduction to Machine Learning",
+                "code": "(EE331)",
+                "terms": [
+                    "2026 Fall"
+                ]
+            }
+        ]
+    },
+    {
+        "title": "Previous Lectures",
+        "courses": [
+            {
+                "name": "Introduction to Machine Learning",
+                "code": "(EE488/EE331)",
+                "terms": [
+                    "2026 Fall",
+                    "2025 Fall",
+                    "2024 Fall",
+                    "2023 Fall",
+                    "2020 Spring",
+                    "2019 Spring",
+                    "2018 Spring",
+                    "2017 Fall",
+                    "2016 Fall"
+                ]
+            },
+            {
+                "name": "Statistical Learning Theory (EE531) / Machine Learning",
+                "code": "(EE837)",
+                "terms": [
+                    "2026 Spring",
+                    "2025 Spring",
+                    "2024 Spring",
+                    "2021 Fall",
+                    "2020 Fall",
+                    "2019 Fall",
+                    "2018 Fall",
+                    "2017 Spring",
+                    "2016 Spring",
+                    "2014 Spring",
+                    "2013 Spring",
+                    "2012 Spring",
+                    "2011 Spring",
+                    "2010 Spring",
+                    "2009 Fall",
+                    "2008 Fall",
+                    "2007 Fall",
+                    "2006 Fall"
+                ]
+            },
+            {
+                "name": "Theory and Practice for Deep Learning",
+                "code": "(SEP592)",
+                "terms": [
+                    "2021 Fall",
+                    "2020 Fall",
+                    "2019 Fall"
+                ]
+            },
+            {
+                "name": "Nonparametric Bayesian and On-line Learning",
+                "code": "(EE837)",
+                "terms": [
+                    "2017 Fall"
+                ]
+            },
+            {
+                "name": "Advanced Machine Learning",
+                "code": "(EE837)",
+                "terms": [
+                    "2013 Fall",
+                    "2011 Fall",
+                    "2010 Fall",
+                    "2009 Spring",
+                    "2008 Spring"
+                ]
+            },
+            {
+                "name": "Digital Signal Processing",
+                "code": "(EE432)",
+                "terms": [
+                    "2011 Fall",
+                    "2010 Fall",
+                    "2009 Spring",
+                    "2008 Spring",
+                    "2007 Spring",
+                    "2006 Spring",
+                    "2005 Spring",
+                    "2004 Fall"
+                ]
+            },
+            {
+                "name": "Signals and Systems",
+                "code": "(EE202)",
+                "terms": [
+                    "2022 Spring",
+                    "2021 Spring",
+                    "2014 Fall",
+                    "2013 Fall",
+                    "2012 Fall",
+                    "2010 Spring",
+                    "2003 Fall",
+                    "2002 Fall",
+                    "2001 Fall",
+                    "2000 Fall",
+                    "1999 Fall"
+                ]
+            },
+            {
+                "name": "Machine Learning for Computer Security",
+                "code": "(IS534)",
+                "terms": [
+                    "2014 Spring",
+                    "2013 Spring",
+                    "2012 Spring"
+                ]
+            },
+            {
+                "name": "Digital Speech Processing",
+                "code": "(EE533/EE633)",
+                "terms": [
+                    "2024 Fall",
+                    "2009 Fall",
+                    "2008 Fall",
+                    "2007 Fall",
+                    "2004 Spring",
+                    "2003 Spring",
+                    "2002 Spring",
+                    "2001 Spring",
+                    "2000 Spring"
+                ]
+            },
+            {
+                "name": "Multimedia Processing",
+                "code": "(EE484)",
+                "terms": [
+                    "2009 Spring",
+                    "2008 Spring"
+                ]
+            },
+            {
+                "name": "Introduction to Instrument",
+                "code": "(CC522)",
+                "terms": [
+                    "2004 Fall",
+                    "2003 Fall"
+                ]
+            },
+            {
+                "name": "Multirate Signal Processing",
+                "code": "(EE733)",
+                "terms": [
+                    "2003 Summer",
+                    "2001 Spring"
+                ]
+            },
+            {
+                "name": "Advanced Topics in Speech Communication",
+                "code": "(EE827)",
+                "terms": [
+                    "2003 Summer",
+                    "2002 Fall",
+                    "2001 Fall"
+                ]
+            },
+            {
+                "name": "Advanced Topics in Communication",
+                "code": "(EE827)",
+                "terms": [
+                    "1999 Spring"
+                ]
+            },
+            {
+                "name": "Detection Theory for Speech Recognition",
+                "code": "(EE837)",
+                "terms": [
+                    "2002 Summer",
+                    "2001 Winter"
+                ]
+            }
+        ]
+    }
+]

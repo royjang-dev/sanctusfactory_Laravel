@@ -1,0 +1,15 @@
+---
+import Rich from '../../../components/Rich.astro';
+import areas from '../../../data/research.json';
+import Page from '../../../layouts/Page.astro';
+import { url } from '../../../lib/url.js';
+
+export const getStaticPaths = () =>
+	areas.flatMap((area) => area.topics.filter((t) => t.html).map((topic) => ({ params: { slug: topic.slug }, props: { area, topic } })));
+
+const { area, topic } = Astro.props;
+---
+<Page title={topic.title} nav="research.areas" sideMenu={false}>
+	<a href={url(`/research/#${area.id}`)} class="link-arrow"><span aria-hidden="true">←</span> {area.title}</a>
+	<Rich text={topic.html} class="mt-6 max-w-4xl" />
+</Page>

@@ -1,0 +1,122 @@
+[
+    {
+        "title": "시각-언어 모델의 선호 피드백을 이용한 정책 학습 방법, 그리고 이를 제공하는 장치 및 컴퓨터 프로그램 [출원]",
+        "authors": "유창동, 류민퉁, 출원번호 JP 2026-176975, (2026.07.23), IROS 2025, JP"
+    },
+    {
+        "title": "시각-언어 모델의 평가 피드백을 이용한 강화 학습 방법, 그리고 이를 제공하는 장치 및 컴퓨터 프로그램 [출원]",
+        "authors": "유창동, 류민퉁, 출원번호 JP 2026-098649, (2026.06.12), ICML 2025, JP"
+    },
+    {
+        "title": "예측 부호화 기반 결정 트랜스포머 장치 및 학습 방법 [출원]",
+        "authors": "유창동, 이영환, 이동훈, MINH TUNG LUU, 출원번호 2025-167258, (2025.10.03), IROS 2024, JP"
+    },
+    {
+        "title": "Method and device for video moment retrieval based on selective debiasing [등록]",
+        "authors": "유창동, 윤선재, 출원번호 18/386311 (2023.11.02), 등록번호 12321384, (2025.06.03), ECCV 2022, US"
+    },
+    {
+        "title": "METHOD FOR PROCESSING IMAGE, AND APPARATUS THEREFOR [출원]",
+        "authors": "유창동, 김경수, 김준영, 마민욱, 18/737604, (2024.10.03), US"
+    },
+    {
+        "title": "Method and apparatus for training a neural network using modality signals of different domains [출원]",
+        "authors": "유창동, 강성훈, 16/131,841, (2023.05.02), US"
+    },
+    {
+        "title": "Multimodal data learning method and device [등록]",
+        "authors": "유창동, 강성훈, 11651214, (2023.05.16), US"
+    },
+    {
+        "title": "METHOD FOR DETECTING A FACE INCLUDED IN AN IMAGE AND A DEVICE THEREFOR [출원]",
+        "authors": "유창동, 김준영, 마민욱, 김경수, 17/427,471 (2022.04.14), US"
+    },
+    {
+        "title": "METHOD AND SYSTEM FOR DETECTING AND CLASSIFYING OBJECT OF IMAGE [출원]",
+        "authors": "유창동, Thang Vu, 장현준, XUAN TRUNG PHAM, 18/023,056 (2023.10.05), US"
+    },
+    {
+        "title": "METHOD AND SYSTEM FOR DETECTING AND CLASSIFYING OBJECT OF IMAGE [출원]",
+        "authors": "유창동, Thang Vu, 장현준, XUAN TRUNG PHAM, 20951161.6 (2023.07.05), EU"
+    },
+    {
+        "title": "METHOD AND SYSTEM FOR DETECTING AND CLASSIFYING OBJECT OF IMAGE [출원]",
+        "authors": "유창동, Thang Vu, 장현준, XUAN TRUNG PHAM, 2023071700346240 (2020.04.25), CN"
+    },
+    {
+        "title": "METHOD AND SYSTEM FOR DETECTING AND CLASSIFYING OBJECT OF IMAGE [출원]",
+        "authors": "유창동, Thang Vu, 장현준, XUAN TRUNG PHAM, 012450 (2020.09.15), WO"
+    },
+    {
+        "title": "Electronic device and control method thereof [출원]",
+        "authors": "유창동, 김준영, 마민욱, 김경수, PCT/KR2021/001837, (2021.08.19), WO"
+    },
+    {
+        "title": "Electronic device and control method thereof [출원]",
+        "authors": "유창동, 김준영, 마민욱, 김경수, 16/764,677 (2020.05.15), US"
+    },
+    {
+        "title": "Domain Hybrid Learning for Multimodal data [출원]",
+        "authors": "유창동, 강성훈, 김준영, 16/764,677 (2020.05.15), US"
+    },
+    {
+        "title": "METHOD FOR DETECTING A FACE INCLUDED IN AN IMAGE AND A DEVICE THEREFOR [출원]",
+        "authors": "유창동, 김준영, 마민욱, 김경수, 16/001,401 (2020.01.30), US"
+    },
+    {
+        "title": "Domain Hybrid Learning for Multimodal data [출원]",
+        "authors": "유창동, 강성훈, 김준영, 013824 (2018.11.13), WO"
+    },
+    {
+        "title": "Multimodal Sequential learning based on sequence puzzle network [출원]",
+        "authors": "유창동, 강성훈, 16/131,841 (2018.09.14), US"
+    },
+    {
+        "title": "IMAGE SEGMENTATION METHOD USING HIGHER-ORDER CLUSTERING, SYSTEM FOR PROCESSING THE SAME AND RECORDING MEDIUM FOR STORING THE SAME [등록]",
+        "authors": "Sungwoong Kim, Sanghyuk Park, Changdong Yoo, 09,111,356 (2015.08.18), US"
+    },
+    {
+        "title": "Method and system for producing multimedia fingerprint based on quantum hashing [등록]",
+        "authors": "Min Ho Jin, Changdong Yoo, 08,533,848 (2013.09.10), US",
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Method_and_system.pdf"
+        }
+    },
+    {
+        "title": "METHOD FOR REVERSIBLE IMAGE WATERMARKING BASED ON INTEGER-TO-INTEGER WAVELET TRANSFORM [등록]",
+        "authors": "Sunil Lee, Changdong Yoo, 08,265,334 (2012.09.11), US",
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/METHOD_FOR_REVERSIBLE.pdf"
+        }
+    },
+    {
+        "title": "IMAGE PARTITIONING METHOD USING HIGH-ORDER CORRELATION CLUSTERING, SYSTEM PROCESSING THE METHOD AND RECORDING MEDIUM [출원]",
+        "authors": "Sungwoong Kim, Sanghyuk Park, Changdong Yoo, 13/594,487 (2012.08.28),US"
+    },
+    {
+        "title": "CONTINUOUS PHONETIC RECOGNITION METHOD USING SEMI-MARKOV MODEL, SYSTEM FOR PROCESSING THE SAME, AND RECORDING MEDIUM FOR STORING THE SAME [출원]",
+        "authors": "Sungwoong Kim, Chang D. Yo, 13/596,821 (2012.01.20), US"
+    },
+    {
+        "title": "Apparatus and method of voice recognition system for AV system [등록]",
+        "authors": "Min Ho Jin, Jong Keun Shin, Chang D Yoo, Sang Gyun Kim, Jong Uk Kim, 08/046,223 (2011.10.25), US",
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Apparatus_and_method.pdf"
+        }
+    },
+    {
+        "title": "Apparatus and method of voice recognition in an audio-video system [출원]",
+        "authors": "Jong Keun Shin, Chang D Yoo, Sang Gyun Kim, Jong Uk Kim, Min Ho Jin, 04015881.8 (2005.02.02), EP",
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Apparatus_and_method_of.pdf"
+        }
+    },
+    {
+        "title": "Apparatus and Method for converting pitch delay using linear prediction in speech transcoding [출원]",
+        "authors": "Lee Eung Don, Kim Hyun Woo, Kim Do Young, Yoo Chang Dong, Seo Seong Ho, Jang Dal Won, 10/749,779 (2003.12.30),US"
+    },
+    {
+        "title": "Apparatus for and method of determining transmission rate in speech transcoding [출원]",
+        "authors": "Eung Don Lee, Hyun Woo Kim, Do Young Kim, Chang Dong Yoo, Seong Ho Seo, Dal Won Jang, 10/729,058 (2003.12.04),US"
+    }
+]

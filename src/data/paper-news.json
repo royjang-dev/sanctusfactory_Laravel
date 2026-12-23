@@ -1,0 +1,704 @@
+[
+    {
+        "id": 76,
+        "date": "2026-09-27",
+        "title": "NeurIPS 2026 two conference paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/76.webp"
+        ],
+        "html": "Training-Free 3D Editing via Feature-Divergence Localization and Trajectory Correction\nTri Ton, Siwoo Lim, Joshua Tian Jin Tee, Chang D. Yoo\nLogit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs\nJi Woo Hong, Hee Suk Yoon, Gwanhyeong Koo, Eunseop Yoon, SooHwan Eom, Qi Dai, Chong Luo, Chang D. Yoo\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 75,
+        "date": "2026-09-09",
+        "title": "CoLR 2026 one paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/75.webp"
+        ],
+        "html": "Progress-Guided Preference Generation for Aligning Generative Control Policies\nTung M. Luu, Tri Ton, Minh Duc Nguyen, Xuan Thanh Nguyen, Nguyen Gia Binh, Quang Tan Nguyen, Vu N. Duong, Daniel Sonntag, Duy Minh Ho Nguyen, Vien Anh Ngo, Chang D. Yoo\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 74,
+        "date": "2026-06-20",
+        "title": "ECCV 2026 four paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/74.webp"
+        ],
+        "html": "SPECSIA: Stylization Dataset for Novel-View Enhancement in Drawing-based 3D Animation\nKyuwon Kim, Sunjae Yoon, Chang D. Yoo\nTanGO: Training-Free 3D Editing via Tangent-Space Guidance and Optimization\nSiwoo Lim, Sunjae Yoon, Gwanhyeong Koo, Hyeonseo Yun, Chang D. Yoo\nInSpace: Structure-Aware 3D Indoor Scene Generation from a Single 360° Image\nGwanhyeong Koo, Hyunsu Kim, Youngji Kim, Taejae Lee, Siwoo Lim, Sunjae Yoon, Suyong Yeon, Chang D. Yoo\nToken-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation\nJaehyun Jang, Eunseop Yoon, Hee Suk Yoon, SooHwan Eom, Mark A. Hasegawa-Johnson, Chang D. Yoo\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 73,
+        "date": "2026-06-17",
+        "title": "IROS 2026 one paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/73.webp"
+        ],
+        "html": "Compositional Average Velocity Modeling for Efficient Diffusion Offline Reinforcement Learning\nThanh Nguyen, Abu Hanif, Hwanhee Kim, Chang D. Yoo\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 72,
+        "date": "2026-06-04",
+        "title": "INTERSPEECH 2026 two paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/72.webp"
+        ],
+        "html": "Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning\nSooHwan Eom, Hee Suk Yoon, Eunseop Yoon, Mark Hasegawa-Johnson, Chang D. Yoo\nSomething from Nothing: Data Augmentation for Robust Severity Level Estimation of Dysarthric Speech\nJaesung Bae, Xiuwen Zheng, Minje Kim, Chang D. Yoo, Mark Hasegawa-Johnson\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 71,
+        "date": "2026-05-03",
+        "title": "ICML 2026 four paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/71.webp"
+        ],
+        "html": "• Tung Minh Luu, Hwanhee Kim, Younghwan Lee, Chang D. Yoo\nVideo-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning (Oral, 168/23918=0.7%)\n• Hee Suk Yoon, Eunseop Yoon, Jaehyun Jang, SooHwan Eom, Ji Woo Hong, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo\nDecomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding (Spotlight, 536/23918=2.2%)\n• Siwoo Lim, Sunjae Yoon, Gwanhyeong Koo, Chang D. Yoo\nDeformable Aggregation for Image-Based Gaussian Splatting\n• Thanh Xuan Nguyen, Tri Ton, Hongbin Choe, Tung Minh Luu, Chang D. Yoo\nFast and Highly Expressive Policy Learning for Offline Reinforcement Learning via Bootstrapped Flow Q-Learning\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 70,
+        "date": "2026-04-30",
+        "title": "ICASSP 2026 one papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/70.webp"
+        ],
+        "html": "Towards Robust Dysarthric Speech Recognition: LLM-Agent Post-ASR Correction Beyond WER\nXiuwen Zheng, Sixun Dong, Bornali Phukon, Mark Hasegawa-Johnson, Chang D. Yoo\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 69,
+        "date": "2026-02-25",
+        "title": "CVPR 2026 one paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/69.webp"
+        ],
+        "html": "PDCR: Perception-Decomposed Confidence Reward for Vision-Language Reasoning\nHee Suk Yoon, Eunseop Yoon, Ji Woo Hong, SooHwan Eom, Gwanhyeong Koo, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 68,
+        "date": "2026-01-27",
+        "title": "ICLR 2026 four papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/68.webp"
+        ],
+        "html": "TESSAR: Geometry-Aware Active Regression via Dynamic Voronoi Tessellation\nSeong Jin Cho, Gwangsu Kim, Junghyun Lee, Hee Suk Yoon, Joshua Tian Jin Tee, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2026.\nA Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers\nTrung X. Pham, Kang Zhang, Ji Woo Hong, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2026.\nOne-Step Flow Q-Learning: Addressing the Diffusion Policy Bottleneck in Offline Reinforcement Learning\nThanh Xuan Nguyen, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2026.\nDiffusion Negative Preference Optimzation Made Simple\nJoshua Tian Jin Tee, Hee Suk Yoon, Sunjae Yoon, Tri Ton, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2026.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 67,
+        "date": "2025-09-19",
+        "title": "NeurIPS 2025 one conference paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/67.webp"
+        ],
+        "html": "A Gradient Guidance Perspective on Stepwise Preference Optimization for Diffusion Models\nJoshua Tian Jin Tee, Hee Suk Yoon, Abu Hanif Muhammad Syarubany, Eunseop Yoon, Chang D. Yoo, Neural Information Processing Systems (NeurIPS), 2025.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 66,
+        "date": "2025-06-26",
+        "title": "ICCV 2025 two papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/66.webp"
+        ],
+        "html": "TARO: Timesetp-Adaptive Representation Alignment with Onset-Aware Conditioning for Synchronized Video-to-Audio Synthesis\nTri Ton, Ji Woo Hong, Chang D. Yoo, International Conference on Computer Vision (ICCV 2025).\nOcclusion-robust Stylization for Drawing-based 3D Animation\nSunjae Yoon, Gwanhyeong Koo, Younghwan Lee, Ji Woo Hong, Chang D. Yoo, International Conference on Computer Vision (ICCV 2025).\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 65,
+        "date": "2025-06-16",
+        "title": "IROS 2025 one papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/65.webp"
+        ],
+        "html": "Policy Learning from Large Vision-Language Model Feedback Without Reward Modeling\nTung Luu, Donghoon Lee, Younghwan Lee, Chang D. Yoo, The 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025).\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 64,
+        "date": "2025-05-20",
+        "title": "INTERSPEECH 2025 two paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/64.webp"
+        ],
+        "html": "SiamCTC: Learning Speech Representations through Monotonic Temporal Alignment\nSooHwan Eom, Mark Hasegawa-Johnson, Chang D. Yoo, INTERSPEECH 2025.\nThe Interspeech 2025 Speech Accessibility Project Challenge\nXiuwen Zheng, Bornali Phukon, Jonghwan Na, Ed Cutrell, Kyu Han, Mark Hasegawa-Johnson, Pan-Pan Jiang, Aadrhik Kuila, Colin Lea, Bob MacDonald, Gautam Mantena, Venkatesh Ravichandran, Leda Sari, Katrin Tomanek, Chang D. Yoo, Chris Zwilling, INTERSPEECH 2025.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 63,
+        "date": "2025-05-02",
+        "title": "ICML 2025 three paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/63.webp"
+        ],
+        "html": "Enhancing Rating-Based Reinforcement Learning to Effectively Leverage Feedback from Large Vision-Language Models\nTung Minh Luu, Younghwan Lee, Donghoon Lee, Sunho Kim, Min Jun Kim, Chang D. Yoo\nConfPO: Exploiting Policy Model Confidence for Critical Token Selection in Preference Optimization\nHee Suk Yoon, Eunseop Yoon, Mark Hasegawa-Johnson, Sungwoong Kim, Chang D. Yoo\nFlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields\nGwanhyeong Koo, Sunjae Yoon, Younghwan Lee, Ji Woo Hong, Chang D. Yoo (Spotlight, top 2.6%)\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 62,
+        "date": "2025-02-27",
+        "title": "CVPR 2025 one paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/62.webp"
+        ],
+        "html": "ITA-MDT: Image-Timestep-Adaptive Masked Diffusion Transformer Framework for Image-Based Virtual Try-On\nJi Woo Hong, Tri Ton, Trung X. Pham, Gwanhyeong Koo, Sunjae Yoon, Chang D. Yoo, Computer Vision and Pattern Recognition (CVPR) 2025.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 61,
+        "date": "2025-01-23",
+        "title": "ICLR 2025 two papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/61.webp"
+        ],
+        "html": "Can Video LLMs Refuse to Answer? Alignment for Answerability in Video Large Language Models\nEunseop Yoon*, Hee Suk Yoon*, Mark Hasegawa-Johnson, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2025.\nMDSGen: Fast and Efficient Masked Diffusion Temporal-Aware Transformers for Open-Domain Sound Generation\nTrung X. Pham*, Tri Ton*, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2025.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 60,
+        "date": "2024-12-21",
+        "title": "ICASSP 2025 two papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/60.webp"
+        ],
+        "html": "Reward Generation via Large Vision-Language Model in Offline Reinforcement Learning\nYounghwan Lee, Tung Luu, Donghoon Lee, Chang D. Yoo, The International Conference on Acoustics, Speech, &amp; Signal Processing (ICASSP) 2025.\nSample Efficient Reinforcement Learning via Large Vision Language Model Distillation\nDonghoon Lee, Tung Luu, Younghwan Lee, Chang D. Yoo, The International Conference on Acoustics, Speech, &amp; Signal Processing (ICASSP) 2025.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 59,
+        "date": "2024-12-12",
+        "title": "TPAMI 2025 (IF 20.8) one journal paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/59.webp"
+        ],
+        "html": "Continual Learning: Forget-free Winning Subnetworks for Video Representations\nHaeyong Kang, Jaehong Yoon, Sung Ju Hwang, Chang D. Yoo, IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2025. (IF 20.8)\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 58,
+        "date": "2024-10-07",
+        "title": "Nature Reviews Cardiology 2024 (IF: 41.7) one journal paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/58.webp"
+        ],
+        "html": "Wearable Blood Pressure Sensors for Cardiovascular Healthcare\nKeon Jae Lee, Seongwook Min, Jaehun An, Jae Hee Lee, Ji Hoon Kim, Daniel Joe, Soo Hwan Eom, Chang D. Yoo, Hyo-Suk Ahn, Jin Young Hwang, Sheng Xu, John Rogers, Nature Reviews Cardiology 2024. (IF: 41.7)\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 57,
+        "date": "2024-09-26",
+        "title": "NeurIPS 2024 one conference paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/57.webp"
+        ],
+        "html": "TPC: Test-time Procrustes Calibration for Diffusion-based Human Image Animation\nSunjae Yoon, Gwanhyeong Koo, Younghwan Lee, Chang D. Yoo, Neural Information Processing Systems (NeurIPS), 2024.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 56,
+        "date": "2024-09-23",
+        "title": "EMNLP 2024 one conference paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/56.webp"
+        ],
+        "html": "Query-based Cross-Modal Projector Bolstering Mamba Multimodal LLM\nSooHwan Eom, Jay Shim, Gwanhyeong Koo, Haebin Na, Mark A. Hasegawa-Johnson, Sungwoong Kim, Chang D. Yoo, The Conference on Empirical Methods in Natural Language Processing (EMNLP) 2024. (Long Paper, Findings)\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 55,
+        "date": "2024-07-30",
+        "title": "JSTSP 2024 one journal paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/55.webp"
+        ],
+        "html": "Active Learning Based on Disagreement in Hypothesis Perturbation\nSeong Jin Cho, Gwangsu Kim, Chang D. Yoo, IEEE Journal of Selected Topics in Signal Processing (JSTSP) 2024.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 54,
+        "date": "2024-07-02",
+        "title": "ECCV 2024 four papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/54.webp"
+        ],
+        "html": "1. BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation\nHee Suk Yoon*, Eunseop Yoon*, Joshua Tian Jin Tee*, Kang Zhang, Yu-Jung Heo, Du-Seong Chang, Chang D. Yoo, European Conference on Computer Vision (ECCV) 2024.\n2. Dilutional Noise Initialization for Diffusion Video Editing\nSunjae Yoon, Gwanhyeong Koo, Ji Woo Hong, Chang D. Yoo, European Conference on Computer Vision (ECCV) 2024.\n3. FlexiEdit: Frequency-Aware Latent Refinement for Enhanced Non-Rigid Editing\nGwanhyeong Koo, Sunjae Yoon, Ji Woo Hong, Chang D. Yoo, European Conference on Computer Vision (ECCV) 2024.\n4. Implicit Steganography Beyond the Constraints of Modality\nSojeong Song*, Seoyun Yang*, Chang D. Yoo, Junmo Kim, European Conference on Computer Vision (ECCV) 2024.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 53,
+        "date": "2024-07-02",
+        "title": "IROS 2024 two papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/53.webp"
+        ],
+        "html": "1. Predictive Coding for Decision Transformer\nTung Luu*, Donghoon Lee*, Chang Yoo, IROS 2024.\n2. Mitigating Adversarial Perturbations for Deep Reinforcement Learning via Vector Quantization\nTung Luu, Thanh Nguyen, Joshua Tian Jin Tee, Sungwoong Kim, Chang Yoo, IROS 2024.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 52,
+        "date": "2024-07-02",
+        "title": "TMLR 2024 one journal paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/52.webp"
+        ],
+        "html": "Physics Informed Distillation for Diffusion Models\nJoshua Tian Jin Tee, Kang Zhang, Chanwoo Kim, Dhananjaya Nagaraja Gowda, Hee Suk Yoon, Chang D. Yoo, Transactions on Machine Learning Research (TMLR) 2024.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 51,
+        "date": "2024-07-02",
+        "title": "INTERSPEECH 2024 one paper accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/51.webp"
+        ],
+        "html": "LI-TTA: Language Informed Test-Time Adaptation for Automatic Speech Recognition\nEunseop Yoon*, Hee Suk Yoon*, John Harvill, Mark Hasegawa-Johnson, Chang D. Yoo, INTERSPEECH 2024.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 50,
+        "date": "2024-06-12",
+        "title": "ACL 2024 one papers accepted!",
+        "featured": true,
+        "images": [
+            "/media/paper-news/50.webp"
+        ],
+        "html": "1. TLCR: Token-Level Continuous Reward for Fine-grained Reinforcement Learning from Human Feedback\nEunseop Yoon, Hee Suk Yoon, SooHwan Eom, Daniel Wontae Nam, Daejin Jo, Kyoung-Woon On, Mark A. Hasegawa-Johnson, Sungwoong Kim, Chang D. Yoo, Association for Computational Linguistics (ACL) 2024. (Long paper, Findings)\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 49,
+        "date": "2024-06-12",
+        "title": "ICML 2024 two papers accepted!",
+        "images": [
+            "/media/paper-news/49.webp"
+        ],
+        "html": "1. FRAG: Frequency Adpating Group for Diffusion Video Editing\nSunjae Yoon, Gwanhyeong Koo, Geonwoo Kim, Chang D. Yoo, International Conference on Machine Learning (ICML), 2024.\n2. Cross-view Masked Diffusion Transformers for Person Image Synthesis\nTrung X. Pham*, Zhang Kang*, Chang D. Yoo, International Conference on Machine Learning (ICML), 2024.\nThank you everyone for your hard work, congratulations!"
+    },
+    {
+        "id": 48,
+        "date": "2024-01-17",
+        "title": "ICLR 2024 three papers accepted!",
+        "images": [
+            "/media/paper-news/48.webp"
+        ],
+        "html": "1. C-TPT: Calibrated Test-Time Prompt Tuning for Vision-Language Models via Text Feature Dispersion\nHee Suk Yoon*, Eunseop Yoon*, Joshua Tian Jin Tee, Mark Hasegawa-Johnson, Yingzhen Li, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2024.\n2. Progressive Fourier Neural Representation for Sequential Video Compilation\nHaeyong Kang, Jaehong Yoon, DaHyun Kim, Sung Ju Hwang, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2024.\n3. Querying Easily Flip-flopped Samples for Deep Active Learning\nSeong Jin Cho, Gwangsu Kim, Junghyun Lee, Jinwoo Shin, Chang D. Yoo, International Conference on Learning Representations (ICLR) 2024."
+    },
+    {
+        "id": 47,
+        "date": "2023-12-14",
+        "title": "ICASSP 2024 four papers accepted!",
+        "images": [
+            "/media/paper-news/47.webp"
+        ],
+        "html": "1. Gwanhyeong Koo, Sunjae Yoon, Chang Dong Yoo, 'Wavelet-Guided Acceleration of Text Inversion in Diffusion-Based Image Editing', ICASSP 2024\n2. SooHwan Eom, Eunseop Yoon, Hee Suk Yoon, Chanwoo Kim, Mark Hasegawa-Johnson, Chang D. Yoo, 'ADAMER-CTC: CONNECTIONIST TEMPORAL CLASSIFICATION WITH ADAPTIVE MAXIMUM ENTROPY REGULARIZATION FOR AUTOMATIC SPEECH RECOGNITION', ICASSP 2024\n3. Heting Gao, Mark Hasegawa-Johnson, Chang D. Yoo, 'G2PU: Grapheme-to-Phoneme Transducer with Speech Units', ICASSP 2024\n4. Liming Wang, Mark Hasegawa-Johnson, Chang Yoo, 'UNSUPERVISED SPEECH RECOGNITION WITH N-SKIPGRAM AND POSITIONAL UNIGRAM MATCHING', ICASSP 2024"
+    },
+    {
+        "id": 46,
+        "date": "2023-12-09",
+        "title": "AAAI 2024 one paper accepted!",
+        "images": [
+            "/media/paper-news/46.webp"
+        ],
+        "html": "Hyun Ryu, Sunjae Yoon, Hee Suk Yoon, Eunseop Yoon, Chang D. Yoo, 'SimPSI: A Simple Strategy to Preserve Spectral Information in Time Series Data Augmentation', AAAI Conference on Artificial Intelligence (AAAI), 2024."
+    },
+    {
+        "id": 45,
+        "date": "2023-10-18",
+        "title": "TPAMI 2023 one journal paper accepted!",
+        "images": [
+            "/media/paper-news/45.webp"
+        ],
+        "html": "Thang Vu, Kookhoi Kim, Tung M. Luu, Thanh Nguyen, Junyeong Kim, Chang D. Yoo, \"Scalable SoftGroup for 3D Instance Segmentation on Point Clouds\", IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2023."
+    },
+    {
+        "id": 44,
+        "date": "2023-10-08",
+        "title": "EMNLP 2023 two papers accepted!",
+        "images": [
+            "/media/paper-news/44.webp"
+        ],
+        "html": "Sunjae Yoon, Dahyun Kim, Eunseop Yoon, Hee Suk Yoon, Junyeong Kim, and Change D. Yoo., \"HEAR: Hearing Enhanced Audio Response for Video-grounded Dialogue\" The Conference on Empirical Methods in Natural Language Processing (EMNLP) 2023. (Long Paper, Findings)\nGunsoo Han, Daejin Jo, Daniel Wontae Nam, Eunseop Yoon, Taehwan Kwon, Seungeun Rho, Kyoung-Woon On, Chang D. Yoo, Sungwoong Kim., \"Efficient Latent Variable Modeling for Knowledge-Grounded Dialogue Generation\" The Conference on Empirical Methods in Natural Language Processing (EMNLP) 2023. (Long Paper, Findings)"
+    },
+    {
+        "id": 43,
+        "date": "2023-07-14",
+        "title": "ICCV 2023 one paper accepted!",
+        "images": [
+            "/media/paper-news/43.webp"
+        ],
+        "html": "Sunjae Yoon, Gwanhyeong Koo, Dahyun Kim, Chang D. Yoo.,\"SCANet: Scene Complexity Aware Network for Weakly-supervised Video Moment Retrieval\", International Conference on Computer Vision (ICCV) 2023."
+    },
+    {
+        "id": 42,
+        "date": "2023-05-22",
+        "title": "ACL 2023 three papers accepted!",
+        "images": [
+            "/media/paper-news/42.webp"
+        ],
+        "html": "Eunseop Yoon*, Hee Suk Yoon*, John Harvill, Mark Hasegawa-Johnson and Chang D. Yoo, \"Information-Theoretic Adversarial Prompt Tuning for Enhanced Non-Native Speech Recognition\", Association for Computational Linguistics (ACL) 2023, (Short paper, Findings)\nLiming Wang, Junrui Ni, Heting Gao, Jialu Li, Kai Chieh Chang, Xulin Fan, Junkai Wu, Mark Hasegawa-Johnson and Chang D. Yoo, \"Speak, Decipher and Sign: Toward Unsupervised Speech-to-Sign Language Recognition\"\nLiming Wang, Mark Hasegawa-Johnson and Chang D. Yoo. \"A Theory of Unsupervised Speech Recognition,\""
+    },
+    {
+        "id": 41,
+        "date": "2023-05-22",
+        "title": "Interspeech 2023 one paper accepted!",
+        "images": [
+            "/media/paper-news/41.webp"
+        ],
+        "html": "Eunseop Yoon*, Hee Suk Yoon*, Dhananjaya Gowda, SooHwan Eom, Daehyeok Kim, John Harvill, Heting Gao, Mark Hasegawa-Johnson, Chanwoo Kim, Chang D. Yoo, \"Mitigating the Exposure Bias in Sentence-Level Grapheme-to-Phoneme (G2P) Transduction\", INTERSPEECH 2023"
+    },
+    {
+        "id": 40,
+        "date": "2023-05-22",
+        "title": "ICLR 2023 two papers accepted!",
+        "images": [
+            "/media/paper-news/40.webp"
+        ],
+        "html": "Hee Suk Yoon*, Joshua Tian Jin Tee*, Eunseop Yoon, Sunjae Yoon, Gwangsu Kim, Yingzhen Li, Chang D. Yoo, \"ESD: Expected Squared Difference as a Tuning-Free Trainable Calibration Measure\", International Conference on Learning Representations (ICLR) 2023\nHaeyong Kang, Jaehong Yoon, Sultan Rizky Hikmawan Madjid, Sung Ju Hwang, Chang D. Yoo, \"On the Soft-Subnetwork for Few-Shot Class Incremental Learning\", International Conference on Learning Representations (ICLR) 2023"
+    },
+    {
+        "id": 39,
+        "date": "2023-05-22",
+        "title": "ICASSP 2023 one paper accepted!",
+        "images": [
+            "/media/paper-news/39.webp"
+        ],
+        "html": "Sunjae Yoon, Ji Woo Hong, SooHwan Eom, Hee Suk Yoon, Eunseop Yoon, Daehyeok Kim, Junyeong Kim, Chanwoo Kim, Chang D. Yoo, 'Counterfactual Two-stage Debiasing for Video Corpus Moment Retrieval. ICASSP 2023."
+    },
+    {
+        "id": 37,
+        "date": "2022-10-07",
+        "title": "EMNLP 2022 two paper accepted!",
+        "images": [
+            "/media/paper-news/37.webp"
+        ],
+        "html": "Sunjae Yoon, Eunseop Yoon, Hee Suk Yoon, Junyeong Kim and Chang Yoo, \"Information-Theoretic Text Hallucination Reduction for Video-grounded Dialogue\", (long paper)\nHee Suk Yoon, Eunseop Yoon, John Harvill, Sunjae Yoon, Mark Hasegawa-Johnson and Chang D. Yoo, \"SMSMix: Sense Maintained Sentence Mixup for Word Sense Disambiguation\" (short paper, findings)"
+    },
+    {
+        "id": 36,
+        "date": "2022-07-25",
+        "title": "Sensors four journal paper accepted!",
+        "images": [
+            "/media/paper-news/36.webp"
+        ],
+        "html": "Junyeong Kim, Ji Woo Hong, Sunjae Yoon, Chang D. Yoo, \"CE-BART: Cause-and-Effect BART for Visual Comonsense Generation\"., Sensors 2022\nTung M. Luu, Thang Vu, Thanh Nguyen, Chang D. Yoo. \"Visual pretraining via Contrastive Predictive Model for Pixel-based\"., Sensors 2022\nSunjae Yoon, Dahyun Kim, Ji Woo Hong, Junyeong Kim, Chang D. Yoo. \"Dual-scale Doppler Attention for Human Identification\"., Sensors 2022\nSunghun Kang, Gwangsu Kim, Chang D. Yoo, \"Fair Face Attribute Classification via Causal Graph-based Attribute Translation., Sensors 2022"
+    },
+    {
+        "id": 35,
+        "date": "2022-07-19",
+        "title": "INTERSPEECH 2022 one paper accepted!",
+        "images": [
+            "/media/paper-news/35.webp"
+        ],
+        "html": "Harvil John Bowman, Chang D. Yoo, Mak Hasegawa Johnson, \"Frame-Level Stutter Detection\", INTERSPEECH 2022"
+    },
+    {
+        "id": 34,
+        "date": "2022-07-19",
+        "title": "Nano Energy 2022 one journal paper accepted!",
+        "images": [
+            "/media/paper-news/34.webp"
+        ],
+        "html": "Young HoonJung*, Trung Xuan Pham*, Dias Issa, Hee SeungWang, Jae HeeLee, Mingi Chung, Bo-Yeon Lee, Gwangsu Kim, Chang D.Yoo, Keon Jae Lee, \"Deep Learning-based Noise Robust Flexible Piezoelectric Acoustic Sensors for Speech Processing\", Nano Energy, 2022 (Impact factor: 19)"
+    },
+    {
+        "id": 33,
+        "date": "2022-07-04",
+        "title": "ECCV 2022 two paper accepted!",
+        "images": [
+            "/media/paper-news/33.webp"
+        ],
+        "html": "Sunjae Yoon, Ji Woo Hong, Eunseop Yoon, DaHyun Kim, Junyeong Kim, Hee Suk Yoon, Chang D. Yoo, \"Selective Query-guided Debiasing for Video Corpus Moment Retrieval\", European Conference on Computer Vision 2022.\nChaoning Zhang, Kang Zhang, Chenshuang Zhang, Axi Niu, Jiu Feng, Chang D. Yoo, In So Kweon, \"Decoupled Adversarial Contrastive Learning for Self-supervised Adversarial Robustness\", European Conference on Computer Vision 2022."
+    },
+    {
+        "id": 32,
+        "date": "2022-06-15",
+        "title": "IEEE Access 2022 five paper accepted!",
+        "images": [
+            "/media/paper-news/32.webp"
+        ],
+        "html": "Trung Xuan Pham, Jin Woong Choi, Rusty John Lloyd Mina, Thanh Nguyen, Sultan Rizky Madjid, and Chang D. Yoo, \"LAD: A Hybrid Deep Learning System for Benign Paroxysmal Positional Vertigo Disorders Diagnostic\", IEEE Access 2022\nSunjae Yoon, Dahyun Kim, Junyeong Kim and Chang D. Yoo., \"Cascaded MPN: Cascaded Moment Proposal Network for Video Corpus Moment Retrieval\", IEEE Access 2022\nTung Luu, Thanh Nguyen, Thang Vu and Chang D. Yoo., \"Utilizing Skipped Frames in Action Repeats for Improving Sample Efficiency in Reinforcement Learning\", IEEE Access 2022\nGwangsu Kim, Chang D. Yoo, Seong J. Yang., \"Survival Analysis of COVID-19 Patients With Symptoms Information by Machine Learning Algorithms\", IEEE Access 2022\nGwangsu Kim and Chang D. Yoo., \"Blending Query Strategy of Active Learning for Imbalanced Data.\", IEEE Access 2022"
+    },
+    {
+        "id": 31,
+        "date": "2022-05-16",
+        "title": "ICML 2022 1 paper accepted!",
+        "images": [
+            "/media/paper-news/31.webp"
+        ],
+        "html": "Haeyong Kang, Rusty John Lloyd Mina, Sultan Rizky Hikmawan Madjid, Jaehong Yoon, Mark Hasegawa-Johnson, Sung Ju Hwang, and Chang D. Yoo, Forget-free Continual Learning with Winning Subnetworks, International Conference on Machine Learning (ICML), 2022"
+    },
+    {
+        "id": 30,
+        "date": "2022-03-09",
+        "title": "CVPR 2022 2 Papers accepted!",
+        "images": [
+            "/media/paper-news/30.webp"
+        ],
+        "html": "Thang Vu, Kookhoi Kim, Tung Luu, Thanh Nguyen, Chang D. Yoo, \"SotftGroup for 3D instance Segmentation on Point Clouds\"\nChaoning Zhang, Kang Zhang, Trung Pham, Axi Niu, Zhian Qiao, Chang D .Yoo, In So Kweon, \"Toward Understading and Simplifying MoCo: Dual Temperature Helps Contrastive Learning without Many Negative Samples\""
+    },
+    {
+        "id": 29,
+        "date": "2022-03-09",
+        "title": "ACL 2022 1 Paper Accepted!",
+        "images": [
+            "/media/paper-news/29.webp"
+        ],
+        "html": "Liming Wang, Mark Hasegawa, Chang D. Yoo, \"Self-supervised Semantic-driven phoneme Discovery for Zero-resource Speech Recognition\""
+    },
+    {
+        "id": 28,
+        "date": "2022-03-09",
+        "title": "ICLR 2022 1 Paper Accepted!",
+        "images": [
+            "/media/paper-news/28.webp"
+        ],
+        "html": "Chaoning Zhang, Kang Zhang, Chenshuang Zhang, Trung X. Pham, Chang D. Yoo, In So Kweon. “How Does SimSiam Avoid Collapse Without Negative Samples? Towards a Unified Understanding of Progress in SSL” in The International Conference on Learning Representations (ICLR) 2022"
+    },
+    {
+        "id": 27,
+        "date": "2022-03-09",
+        "title": "ICASSP 2022 1 Paper Accepted!",
+        "images": [
+            "/media/paper-news/27.webp"
+        ],
+        "html": "Dahyun Kim, Sunjae Yoon, Ji Woo Hong, Chang D Yoo, \"Semantic Association Network for Video Corpus Moment Retrieval\", The International Conference on Acoustics, Speech, &amp; Signal Processing (ICASSP), 2022."
+    },
+    {
+        "id": 26,
+        "date": "2021-12-21",
+        "title": "AAAI 2022 1 Paper Accepted!",
+        "images": [
+            "/media/paper-news/26.webp"
+        ],
+        "html": "Junghyun Lee, Gwangsu Kim, Matt Olfat, Mark Hasegawa-Johnson, Chang D. Yoo. \"Fast and Efficient MMD-based Fair PCA via Optimization over Stiefel Manifold.\" in AAAI Conference on Artificial Intelligence (AAAI) 2022."
+    },
+    {
+        "id": 25,
+        "date": "2021-12-07",
+        "title": "Speech Communication 2021 1 Journal Paper Accepted!",
+        "images": [
+            "/media/paper-news/25.webp"
+        ],
+        "html": "H. Gao, X. Wang, Chang D. Yoo et al., Seamless equal accuracy ratio for inclusive CTC speech recognition. Speech Communication (2021)."
+    },
+    {
+        "id": 24,
+        "date": "2021-09-17",
+        "title": "TASLP 2021 1 Paper Accepted!!!",
+        "images": [
+            "/media/paper-news/24.webp"
+        ],
+        "html": "Leda Sari, Mark Hasegawa-Johnson, and Chang D. Yoo, \"Counterfactually Fair Automatic Speech Recognition\", IEEE/ACM Transactions on Audio, Speech and Language Processing, 2021."
+    },
+    {
+        "id": 23,
+        "date": "2021-07-03",
+        "title": "IROS 2021 1 Papers Accepted!",
+        "images": [
+            "/media/paper-news/23.webp"
+        ],
+        "html": "Thanh Nguyen*, Tung Luu*, Thang Vu, Chang Yoo, \"Sample-efficient Reinforcement Learning Representation Learning with Curiosity Contrastive Forward Dynamics Model\", The 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)."
+    },
+    {
+        "id": 22,
+        "date": "2021-05-24",
+        "title": "ICIP 2021 3 Papers Accepted!",
+        "images": [
+            "/media/paper-news/22.webp"
+        ],
+        "html": "Sunjae Yoon*, Dahyun kim*, Ji Woo Hong, Junyeong Kim, Kookhoi Kim, Chang D. Yoo, \"WEAKLY-SUPERVISED MOMENT RETRIEVAL NETWORK FOR VIDEO CORPUS MOMENT RETRIEVAL\" The 28th IEEE International Conference on Image Processing (ICIP 2021).\nHaeyong Kang, Thang Vu, Chang D. Yoo, \"Learning Imbalanced Datasets with Maximum Margin Loss\", The 28th IEEE International Conference on Image Processing (ICIP 2021).\nThang Vu, Kookhoi Kim, Haeyong Kang, Xuan Thanh Nguyen, Tung M. Luu, Chang D. Yoo, \"SPHERERPN: LEARNING SPHERES FOR HIGH-QUALITY REGION PROPOSALS ON 3D POINT CLOUDS OBJECT DETECTION\", The 28th IEEE International Conference on Image Processing (ICIP 2021)."
+    },
+    {
+        "id": 21,
+        "date": "2021-04-20",
+        "title": "NAACL2021 1 Paper Accepted!",
+        "images": [
+            "/media/paper-news/21.webp"
+        ],
+        "html": "Kiran Ramnath, Leda Sari, Mark Hasegawa-Johnson and Chang Yoo \"Worldly Wise (WoW) - Cross-Lingual Knowledge Fusion for Fact-based Visual Spoken-Question Answering\", Annual Conference of the North American Chapter of the Association for Computational Linguistics, 2021."
+    },
+    {
+        "id": 20,
+        "date": "2021-03-26",
+        "title": "ICASSP 2021 2 Papers Accepted",
+        "images": [
+            "/media/paper-news/20.webp"
+        ],
+        "html": "John Harvill, Dias Issa, Mark Hasegawa-Johnson, Chang D. Yoo, \"Synthesis of New Words for Improved Dysarthric Speech Recognition on an Expanded Vocabulary\", The International Conference on Acoustics, Speech, &amp; Signal Processing (ICASSP), 2021\nThanh Nguyen, Tung Luu, Trung Pham, Sanzhar Rakhimkul, Chang D. Yoo, \"Robust MAML: Prioritization Task Buffer with Adaptive Learning Process For Model-Agnostic Meta-Learning\" , The International Conference on Acoustics, Speech, &amp; Signal Processing (ICASSP ), 2021"
+    },
+    {
+        "id": 19,
+        "date": "2020-12-03",
+        "title": "AAAI 2021 3 Papers Accepted!",
+        "images": [
+            "/media/paper-news/19.webp"
+        ],
+        "html": "Junyeong Kim, Sunjae Yoon, DaHyun Kim, Chang D. Yoo, “Structured Co-reference Graph Attention for Video-grounded Dialogue”, in AAAI Conference on Artificial Intelligence (AAAI), 2021.\nHobin Ryu, Sunghun Kang, Haeyoung Kang, Chang D. Yoo ,\"Semantic Grouping Network for Video Captioning\", in AAAI Conference on Artificial Intelligence (AAAI), 2021.\nThang Vu, Haeyong Kang, Chang D. Yoo, “SCNet: Training Inference Sample Consistency for Instance Segmentation”, in AAAI Conference on Artificial Intelligence (AAAI), 2021."
+    },
+    {
+        "id": 18,
+        "date": "2020-07-07",
+        "title": "ECCV 2020",
+        "images": [
+            "/media/paper-news/18.webp"
+        ],
+        "html": "Minuk Ma*, Sunjae Yoon*, Junyeong Kim, Youngjoon Lee, Sunghun Kang, Chang D. Yoo, 'VLANet: Video-Language Alignment Network for Weakly-Supervised Video Moment Retrieval', European Conference on Computer Vision"
+    },
+    {
+        "id": 17,
+        "date": "2020-02-28",
+        "title": "CVPR 2020 2 Papers Accepted!",
+        "images": [
+            "/media/paper-news/17.webp"
+        ],
+        "html": "Junyeong Kim, Minuk Ma, Trung X, Kyungsu Kim and Chang D. Yoo, \"Modality Shifting Attention Network for Multi-modal Video Question Answering\", Computer Vision and Pattern Recognition, 2020\nDonghoon Lee, Hyunsin Park, Trung Pham and Chang D. Yoo, \"Learning Augmentation Network via Influence Functions\", Computer Vision and Pattern Recognition, 2020"
+    },
+    {
+        "id": 16,
+        "date": "2020-02-23",
+        "title": "IEEE Signal Processing Letters 2020",
+        "images": [
+            "/media/paper-news/16.webp"
+        ],
+        "html": "Hyunsin Park and Chang D. Yoo, \"CNN-based Learnable Gammatone Filterbank and Equal-loudness Normalization for Enviornmental Sound Classification\", IEEE Signal Processing Letters, accepted. (Impact factor: 3.268)"
+    },
+    {
+        "id": 15,
+        "date": "2019-09-10",
+        "title": "NeurIPS 2019 (Spotlight)",
+        "images": [
+            "/media/paper-news/15.webp"
+        ],
+        "html": "Thang Vu, Hyunjun Jang, Trung X. Pham, Chang D. Yoo, \"Cascade RPN: Delving into High-Quality Region Proposal Network with Adaptive Convolution\", Thirty-third Conference on Neural Information Processing Systems, 2019"
+    },
+    {
+        "id": 14,
+        "date": "2019-05-20",
+        "title": "ICIP 2019 Admin",
+        "images": [
+            "/media/paper-news/14.webp"
+        ],
+        "html": "Haeyong Kang, Gwangsu Kim and Chang D. Yoo, \"FEW-SHOT ASSOCIATIVE DOMAIN ADAPTATION FOR SURFACE NORMAL ESTIMATION\", The 26th IEEE International Conference on Image Processing, 2019"
+    },
+    {
+        "id": 13,
+        "date": "2019-03-25",
+        "title": "ECCV Workshop and Challenge 2018",
+        "images": [
+            "/media/paper-news/13.webp"
+        ],
+        "html": "Thang Vu, Cao Van Nguyen, Trung X. Pham, Tung M. Luu, Chang D. Yoo. \"Fast and Efficient Image Quality Enhancement via Desubpixel Convolutional Neural Networks.\" Perceptual Image Restoration and Manipulation Workshop and Challenge, European Conference on Computer Vision, 2018"
+    },
+    {
+        "id": 12,
+        "date": "2019-03-25",
+        "title": "ECCV Workshop and Challenge 2018",
+        "images": [
+            "/media/paper-news/12.webp"
+        ],
+        "html": "Vu, Thang, Tung M. Luu, and Chang D. Yoo. \"Perception-enhanced image super-resolution via relativistic generative adversarial networks.\" Perceptual Image Restoration and Manipulation Workshop and Challenge, European Conference on Computer Vision, 2018"
+    },
+    {
+        "id": 11,
+        "date": "2019-03-02",
+        "title": "IJCNN 2019 Admin",
+        "images": [
+            "/media/paper-news/11.webp"
+        ],
+        "html": "Junyeong Kim, Minuk Ma, Kyungsu Kim, Sunjin Kim, and Chang D. Yoo, \" Gaining Extra Supervision via Multi-task learning for Multi-Modal Video Question Answering\", International Joint Conference on Neural Networks, 2019"
+    },
+    {
+        "id": 10,
+        "date": "2019-03-02",
+        "title": "CVPR 2019 (Oral)",
+        "images": [
+            "/media/paper-news/10.webp"
+        ],
+        "html": "Jongmin Kim, Taesup Kim, Sungwoong Kim, and Chang D. Yoo \"Edge-Labeling Graph Neural Network for Few-shot Learning\", Computer Vision and Pattern Recognition, 2019"
+    },
+    {
+        "id": 9,
+        "date": "2019-03-02",
+        "title": "CVPR 2019",
+        "images": [
+            "/media/paper-news/9.webp"
+        ],
+        "html": "Junyeong Kim, Minuk Ma, Kyungsu Kim, Sunjin Kim, and Chang D. Yoo, \"Progressive Attention Memory Network for Movie Story Question Answering\", Computer Vision and Pattern Recognition, 2019"
+    },
+    {
+        "id": 8,
+        "date": "2018-10-27",
+        "title": "ACCV 2018",
+        "images": [
+            "/media/paper-news/8.webp"
+        ],
+        "html": "Kangmin Bae, Minuk Ma, Hyunjun Jang, Minjeong Ju, Hyoungwoo Park, and Chang D. Yoo, \"ImaGAN: Unsupervised Training of Conditional Joint CycleGAN for Transferring Style with Core Structures in Content Preserved\", Asian Conference on Computer Vision, 2018"
+    },
+    {
+        "id": 7,
+        "date": "2018-07-21",
+        "title": "ECCV 2018",
+        "images": [
+            "/media/paper-news/7.webp"
+        ],
+        "html": "Sunghun Kang, Junyeong Kim, Hyunsoo Choi, Sungjin Kim and Chang D. Yoo, \"Pivot Correlational Neural Network for Multimodal Video Categorization\", European Conference on Computer Vision, 2018"
+    },
+    {
+        "id": 6,
+        "date": "2018-07-11",
+        "title": "TCSVT 2017",
+        "images": [
+            "/media/paper-news/6.webp"
+        ],
+        "html": "Sanghyuk Park, Hyunsin Park, and Chang D. Yoo, \"Complex Video Scene Analysis using Kernelized Collaborative Behavior Pattern Learning based on Hierarchical Representative Object\", IEEE Transactions on Circuits and Systems for Video Technology, vol.27, no.6, pp.1275-1289, June 2017."
+    },
+    {
+        "id": 5,
+        "date": "2018-05-08",
+        "title": "ICIP 2018",
+        "images": [
+            "/media/paper-news/5.webp"
+        ],
+        "html": "OH CHUL KWON, Junyeong Kim, Chang D. Yoo, ACTION RECOGNITION: FIRST-AND SECOND-ORDER 3D FEATURE IN BI-DIRECTIONAL ATTENTION NETWORK, International Conference on Image Processing, 2018"
+    },
+    {
+        "id": 4,
+        "date": "2018-05-08",
+        "title": "ICIP 2017",
+        "images": [
+            "/media/paper-news/4.webp"
+        ],
+        "html": "Hyunwoo Nam, Chang D. Yoo, \"Content Adaptive Video Summarization using Spatio-Temporal Feature\", HouJeung Han, Sunghun Kang, Chang D. Yoo, \"MULTI-VIEW VISUAL SPEECH RECOGNITION BASED ON MULTI TASK LEARNING\", Junyeong Kim, Chang D Yoo, \"DEEP PARTIAL PERSON RE-IDENTIFICATION VIA ATTENTION MODEL\", International Conference on Image Processing, 2017"
+    },
+    {
+        "id": 3,
+        "date": "2018-05-08",
+        "title": "ICASSP 2017",
+        "images": [
+            "/media/paper-news/3.webp"
+        ],
+        "html": "Hyunsin Park, Chang D. Yoo, \"Melody extraction and detection through LSTM-RNN with harmonic sum loss\""
+    },
+    {
+        "id": 2,
+        "date": "2018-05-08",
+        "title": "ICIP 2016",
+        "images": [
+            "/media/paper-news/2.webp"
+        ],
+        "html": "Mingoo Song, Chang D. Yoo, \"Multimodal Representation: Kneser-Ney Smoothing/Skip-gram based Neural Language Model\", in Proceedings of International Conference on Image Processing,"
+    },
+    {
+        "id": 1,
+        "date": "2018-05-08",
+        "title": "JSTSP 2016",
+        "images": [
+            "/media/paper-news/1.webp"
+        ],
+        "html": "Haeyong Kang, Chang D. Yoo, and Yongcheon Na, \"Maximum Margin Learning of t-SPNs for Cell Classification with Filtered Input\", IEEE Journal of Selected Topics in Signal Processing, vol.10, no.1, pp.130-139, February 2016."
+    }
+]

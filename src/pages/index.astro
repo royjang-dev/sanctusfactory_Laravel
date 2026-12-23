@@ -1,0 +1,197 @@
+---
+import Rich from '../components/Rich.astro';
+import Thumb from '../components/Thumb.astro';
+import alumni from '../data/alumni.json';
+import home from '../data/home.json';
+import topics from '../data/home-topics.json';
+import members from '../data/members.json';
+import news from '../data/news.json';
+import paperNews from '../data/paper-news.json';
+import popups from '../data/popups.json';
+import Base from '../layouts/Base.astro';
+import { cover } from '../lib/boards.js';
+import { allPublications } from '../lib/publications.js';
+import { excerpt } from '../lib/text.js';
+import { linkTo, url } from '../lib/url.js';
+
+const count = (groups) => groups.reduce((n, g) => n + g.people.length, 0);
+const stats = { Publications: allPublications.length, Members: count(members), Alumni: count(alumni) };
+const colors = { green: ['bg-aim-green', 'bg-[#eaf6e6]'], blue: ['bg-aim-blue', 'bg-[#e8f1fa]'], red: ['bg-aim-red', 'bg-[#fbeeee]'] };
+
+// Posts marked "featured": the newest two from News and six from Papers.
+const featured = (posts, limit, paper) =>
+	posts.filter((p) => p.featured).sort((a, b) => b.id - a.id).slice(0, limit)
+		.map((post) => ({ post, paper, href: `${paper ? '/publications/papers/' : '/news/'}${post.id}/` }));
+const latest = [...featured(news, 2, false), ...featured(paperNews, 6, true)];
+const delay = (i, step = 90) => `transition-delay: ${i * step}ms`;
+---
+<Base nav="home">
+	{/* Lab intro on the left, large banner photo on the right with "lock-on" corners (the U-AIM "aim"). */}
+	<section data-slider data-aim class="relative overflow-hidden bg-gradient-to-b from-brand-50 via-white to-white" aria-roledescription="carousel">
+		<div class="mx-auto grid w-full max-w-[1500px] items-center gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,6fr)] lg:gap-12 lg:py-10">
+			<div>
+				<p class="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-1.5 text-xs font-semibold text-ink shadow-sm ring-1 ring-brand-100">
+					<span class="flex gap-1" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-aim-red"></span><span class="h-2 w-2 rounded-full bg-aim-green"></span><span class="h-2 w-2 rounded-full bg-aim-blue"></span></span>
+					KAIST · School of Electrical Engineering
+				</p>
+				<h1 class="mt-5 text-3xl font-bold leading-[1.12] tracking-tight sm:text-4xl xl:text-[2.6rem]">{home.title}</h1>
+				{home.tagline && <p class="mt-4 max-w-xl text-[16px] leading-relaxed text-[#4c5a48]">{home.tagline}</p>}
+				{home.notice && <p class="mt-3 inline-flex items-center gap-2 text-[14px] font-semibold text-brand-600"><span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-500 opacity-60 motion-reduce:hidden"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-brand-500"></span></span>{home.notice}</p>}
+				<div class="mt-6 flex flex-wrap gap-3">
+					<a href={url('/research/')} class="btn-primary">Explore our research</a>
+					<a href={url('/publications/international/')} class="more-btn">Publications</a>
+				</div>
+				<dl class="mt-7 flex flex-wrap gap-x-10 gap-y-3 border-t border-brand-100 pt-5">
+					{Object.entries(stats).map(([label, n]) => <div><dt class="text-[13px] text-slate-500">{label}</dt><dd class="text-2xl font-bold text-ink">{n.toLocaleString('en-US')}+</dd></div>)}
+				</dl>
+			</div>
+
+			<div class="relative w-full">
+				<div class="relative">
+					<div class="aim-lock is-aiming pointer-events-none absolute inset-0 z-10" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+					<div class="relative aspect-[2.15/1] overflow-hidden rounded-2xl bg-white shadow-[0_30px_60px_-30px_rgba(0,30,0,0.4)] ring-1 ring-black/5">
+						{home.banners.map((banner, i) => (
+						<div data-slide class:list={['absolute inset-0 transition-opacity duration-1000', i ? 'opacity-0' : 'opacity-100']}>
+							<Thumb src={banner.image} alt={banner.alt} full eager={i === 0} />
+						</div>
+						))}
+					</div>
+				</div>
+				{home.banners.length > 1 && (
+				<div class="mt-4 flex items-center justify-center gap-4">
+					<button type="button" data-prev class="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-ink transition hover:border-brand-500 hover:text-brand-600" aria-label="Previous photo">
+						<svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2.4" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+					</button>
+					<div data-dots class="flex gap-2"></div>
+					<button type="button" data-next class="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white text-ink transition hover:border-brand-500 hover:text-brand-600" aria-label="Next photo">
+						<svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2.4" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+					</button>
+				</div>
+				)}
+			</div>
+		</div>
+	</section>
+
+	{/* About + Research Topics */}
+	<section class="py-12 lg:py-16">
+		<div class="container-x">
+			<div class="reveal grid gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)] lg:gap-16">
+				<div>
+					<p class="eyebrow">About U-AIM</p>
+					<h2 class="section-title mt-4 whitespace-pre-line">{home.intro.title}</h2>
+				</div>
+				<div>
+					<p class="whitespace-pre-line text-[16px] leading-[1.85]">{home.intro.text}</p>
+					{home.intro.link && <a {...linkTo(home.intro.link)} class="link-arrow mt-6 text-[15px]">{home.intro.link.includes('youtube') ? 'Watch the lab introduction' : 'Learn more'} <span aria-hidden="true">→</span></a>}
+				</div>
+			</div>
+
+			<div class="mt-10 flex items-end justify-between gap-6">
+				<h3 class="text-2xl font-bold sm:text-[1.75rem]">Research Topics</h3>
+				<a href={url('/research/')} class="link-arrow shrink-0">All research areas <span aria-hidden="true">→</span></a>
+			</div>
+			<ul class="mt-6 grid gap-5 md:grid-cols-3">
+				{topics.map((t, i) => (
+				<li class="reveal" style={delay(i)}>
+					<a href={url('/research/')} class="group flex h-full flex-col overflow-hidden rounded-xl bg-white ring-1 ring-slate-200/80 transition duration-300 hover:-translate-y-1 hover:shadow-[0_24px_50px_-24px_rgba(0,30,0,0.35)] hover:ring-brand-200">
+						<div class:list={['relative aspect-[16/10] overflow-hidden', colors[t.color][1]]}><Thumb src={t.image} alt={t.title} fit="cover" /></div>
+						<div class="p-5">
+							<h4 class="flex items-start gap-2 text-[15.5px] font-bold leading-snug group-hover:text-brand-600"><span class:list={['mt-1.5 h-2 w-2 shrink-0 rounded-full', colors[t.color][0]]} aria-hidden="true"></span>{t.title}</h4>
+							<p class="mt-2 text-[13.5px] leading-relaxed">{t.text}</p>
+						</div>
+					</a>
+				</li>
+				))}
+			</ul>
+		</div>
+	</section>
+
+	<section class="bg-mist py-12 lg:py-16">
+		<div class="container-x">
+			<div class="reveal text-center"><h2 class="section-title">What we're working on</h2></div>
+			<ul class="mt-8 grid gap-6 md:grid-cols-3">
+				{home.workingOn.map((f, i) => (
+				<li class="reveal" style={delay(i)}>
+					<a {...linkTo(f.link)} class="card group flex h-full flex-col overflow-hidden">
+						<div class="aspect-[16/10] overflow-hidden bg-mist"><img src={url(f.image)} alt="" class="h-full w-full object-cover transition duration-700 group-hover:scale-105" loading="lazy"></div>
+						<div class="flex flex-1 flex-col p-7">
+							<h3 class="text-xl font-bold">{f.title}</h3>
+							<p class="mt-3 leading-relaxed text-slate-500">{f.text}</p>
+							<span class="link-arrow mt-auto pt-6">View More <span aria-hidden="true">→</span></span>
+						</div>
+					</a>
+				</li>
+				))}
+			</ul>
+		</div>
+	</section>
+
+	<section class="border-t border-slate-200/70 bg-white py-12 lg:py-16">
+		<div class="container-x">
+			<div class="reveal text-center"><h2 class="section-title">News</h2></div>
+			<ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+				{latest.map(({ post, paper, href }, i) => (
+				<li class="reveal" style={delay(i % 4, 70)}>
+					<a href={url(href)} class="card group flex h-full flex-col overflow-hidden">
+						<div class="relative aspect-[4/3] overflow-hidden"><Thumb src={cover(post)} alt={post.title} /></div>
+						<div class="flex flex-1 flex-col p-5">
+							<div class="flex items-center gap-2 text-xs">
+								<span class:list={['chip', paper ? 'bg-brand-50 text-brand-600' : 'bg-red-50 text-accent']}>{paper ? 'Paper' : 'News'}</span>
+								{post.date && <time class="text-slate-400" datetime={post.date}>{post.date.replaceAll('-', '.')}</time>}
+							</div>
+							<h3 class="mt-3 line-clamp-2 font-bold leading-snug group-hover:text-brand-600">{post.title}</h3>
+							<p class="mt-2 line-clamp-3 text-[13.5px] leading-relaxed text-slate-500">{excerpt(post.html)}</p>
+							<span class="link-arrow mt-auto pt-5 text-[13px]">Link <span aria-hidden="true">→</span></span>
+						</div>
+					</a>
+				</li>
+				))}
+			</ul>
+			<div class="mt-8 text-center"><a href={url('/news/')} class="more-btn">VIEW ALL NEWS <span aria-hidden="true">→</span></a></div>
+		</div>
+	</section>
+
+	<section class="bg-white py-12 lg:py-16">
+		<div class="container-x">
+			<div class="reveal text-center"><h2 class="section-title">Research Centers under U-AIM</h2></div>
+			<ul class="mt-8 grid grid-cols-2 gap-5 lg:grid-cols-4 lg:gap-6">
+				{home.centers.map((c, i) => (
+				<li class="reveal" style={delay(i, 70)}>
+					<a {...linkTo(c.link)} class="card group block p-5 text-center sm:p-6">
+						<div class="flex aspect-[3/2] items-center justify-center overflow-hidden rounded-xl bg-white"><img src={url(c.image)} alt="" class="max-h-full w-full object-contain transition duration-500 group-hover:scale-[1.03]" loading="lazy"></div>
+						<h3 class="mt-5 font-bold group-hover:text-brand-600">{c.title}</h3>
+					</a>
+				</li>
+				))}
+			</ul>
+		</div>
+	</section>
+
+	<section class="py-12 lg:py-14">
+		<div class="container-x reveal">
+			<div class="grid gap-10 rounded-xl bg-brand-50 p-7 ring-1 ring-brand-100 sm:p-9 lg:grid-cols-[1fr_auto] lg:items-center">
+				<div>
+					<p class="eyebrow">Publications</p>
+					<h2 class="mt-4 text-2xl font-bold sm:text-3xl">{home.publicationSummary.title}</h2>
+					<ul class="mt-6 space-y-3">
+						{home.publicationSummary.lines.map((l) => (
+						<li class="flex flex-col gap-1 border-t border-brand-100 pt-3 text-sm sm:flex-row sm:gap-4">
+							<span class="shrink-0 font-semibold text-ink sm:w-64">{l.label}</span>
+							<span>{l.text}</span>
+						</li>
+						))}
+					</ul>
+				</div>
+				<a href={url('/publications/international/')} class="btn-primary self-start px-7 py-3 lg:self-center">View all publications <span aria-hidden="true">→</span></a>
+			</div>
+		</div>
+	</section>
+
+	{popups.map((p) => (
+	<aside hidden data-popup={`${p.from}-${p.until}`} data-from={p.from} data-until={p.until} aria-label={p.title} class="fixed bottom-5 right-5 z-50 max-h-[80vh] w-[min(420px,calc(100vw-2.5rem))] overflow-auto rounded-xl border border-slate-200 bg-white p-6 shadow-2xl">
+		<h2 class="pr-8 text-lg font-bold">{p.title}</h2>
+		<Rich text={p.html} class="mt-2 text-sm" />
+		<button type="button" data-popup-close class="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full text-xl hover:bg-mist" aria-label="Close">&times;</button>
+	</aside>
+	))}
+</Base>

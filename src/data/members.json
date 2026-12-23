@@ -1,0 +1,170 @@
+[
+    {
+        "group": "Postdoctoral Researcher",
+        "people": [
+            {
+                "name": "Pham Xuan Trung",
+                "photo": "/media/people/pham-xuan-trung.webp",
+                "homepage": "https://trungpx.github.io/",
+                "researchInterest": "Machine Learning"
+            }
+        ]
+    },
+    {
+        "group": "Ph.D Course",
+        "people": [
+            {
+                "name": "Luu Minh Tung",
+                "photo": "/media/people/luu-minh-tung.webp",
+                "homepage": "https://tungluu94.github.io/",
+                "researchInterest": "Reinforcement Learning"
+            },
+            {
+                "name": "Ji Woo Hong",
+                "note": "Lab Leader",
+                "photo": "/media/people/ji-woo-hong.webp",
+                "homepage": "https://jiwoohong93.github.io/",
+                "researchInterest": "World Action Model, 3D/4D Generation, Reconstruction"
+            },
+            {
+                "name": "Hee Suk Yoon",
+                "photo": "/media/people/hee-suk-yoon.webp",
+                "homepage": "https://hee-suk-yoon.github.io/",
+                "researchInterest": "Natural Language Processing"
+            },
+            {
+                "name": "Eun Seop Yoon",
+                "photo": "/media/people/eun-seop-yoon.webp",
+                "homepage": "https://esyoon7.github.io/",
+                "researchInterest": "Natural Language Processing"
+            },
+            {
+                "name": "Tee Joshua Tian Jin",
+                "photo": "/media/people/tee-joshua-tian-jin.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Ton That Huu Tri",
+                "photo": "/media/people/ton-that-huu-tri.webp",
+                "homepage": "https://triton99.github.io/",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Soo Hwan Eom",
+                "photo": "/media/people/soo-hwan-eom.webp",
+                "homepage": "https://eomsoohwan.github.io/",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "GwanHyeong Koo",
+                "photo": "/media/people/gwanhyeong-koo.webp",
+                "homepage": "https://kookie12.github.io/",
+                "researchInterest": "World Action Model, 3D/4D Generation, Reconstruction"
+            },
+            {
+                "name": "Siwoo Lim",
+                "photo": "/media/people/siwoo-lim.webp",
+                "homepage": "https://siw00-lim.github.io/",
+                "researchInterest": "World Action Model, 3D/4D Generation, Reconstruction"
+            },
+            {
+                "name": "Syarubany, Abu Hanif Muhammad",
+                "photo": "/media/people/syarubany-abu-hanif-muhammad.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Jaehyun Jang",
+                "photo": "/media/people/jaehyun-jang.webp",
+                "homepage": "https://jhjangjh.github.io/",
+                "researchInterest": "Multimodal Large Language Models"
+            }
+        ]
+    },
+    {
+        "group": "MS Course",
+        "people": [
+            {
+                "name": "Xuran Zheng",
+                "photo": "/media/people/xuran-zheng.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Hongbin Choe",
+                "photo": "/media/people/hongbin-choe.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Hwanhee Kim",
+                "photo": "/media/people/hwanhee-kim.webp",
+                "homepage": "https://khhandrea.github.io/",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Kyuwon Kim",
+                "photo": "/media/people/kyuwon-kim.webp",
+                "homepage": "https://rbdnjs7830.github.io",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Seungyeon Ryu",
+                "photo": "/media/people/seungyeon-ryu.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Dahua Feng",
+                "photo": "/media/people/dahua-feng.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Hyeon Seo Yun",
+                "photo": "/media/people/hyeon-seo-yun.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Seungmin Cha",
+                "photo": "/media/people/seungmin-cha.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Eunho Chung",
+                "photo": "/media/people/eunho-chung.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Mohammad Mahdi Razmjoo",
+                "photo": "/media/people/mohammad-mahdi-razmjoo.webp",
+                "researchInterest": "Machine Learning"
+            },
+            {
+                "name": "Amirreza Valaei",
+                "photo": "/media/people/amirreza-valaei.webp",
+                "researchInterest": "Machine Learning"
+            }
+        ]
+    },
+    {
+        "group": "Undergraduate Interns",
+        "people": [
+            {
+                "name": "Dukho Wee",
+                "note": "Dec 2024 - Present"
+            },
+            {
+                "name": "Kyuwon Kim",
+                "note": "Jan 2025 - Mar 2025"
+            },
+            {
+                "name": "Siu Bae",
+                "note": "Sep 2024 - Dec 2024"
+            },
+            {
+                "name": "Geonwoo Kim",
+                "note": "Jan 2024 - May 2024"
+            },
+            {
+                "name": "Hyun Ryu",
+                "note": "Dec 2022 - Feb 2024"
+            }
+        ]
+    }
+]

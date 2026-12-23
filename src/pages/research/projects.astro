@@ -1,0 +1,29 @@
+---
+import projects from '../../data/projects.json';
+import Page from '../../layouts/Page.astro';
+
+const groups = [
+	{ title: 'Current Projects', items: projects.filter((p) => p.status === 'current') },
+	{ title: 'Completed Projects', items: projects.filter((p) => p.status !== 'current') },
+];
+---
+<Page title="Projects" nav="research.projects">
+	<div class="space-y-12">
+		{groups.filter((g) => g.items.length).map((g) => (
+		<section>
+			<h3 class="flex items-baseline justify-between gap-4 text-xl font-bold">{g.title} <span class="text-sm font-normal text-slate-400">{g.items.length}</span></h3>
+			<ul class="mt-4 space-y-4">
+				{g.items.map((p) => (
+				<li class="card p-6">
+					<div class="flex flex-wrap items-start justify-between gap-3">
+						<h4 class="min-w-0 flex-1 basis-80 text-lg font-semibold leading-snug">{p.title}</h4>
+						{(p.from || p.to) && <span class="chip shrink-0 bg-mist py-1 text-slate-600">{p.from} – {p.to}</span>}
+					</div>
+					{p.description && <p class="mt-2 text-sm leading-relaxed text-slate-600">{p.description}</p>}
+				</li>
+				))}
+			</ul>
+		</section>
+		))}
+	</div>
+</Page>

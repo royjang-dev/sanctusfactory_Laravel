@@ -1,0 +1,26 @@
+---
+/** Old board addresses: /bbs/board.php?bo_table=media&wr_id=143 -> /news/143/ */
+import { boards } from '../../lib/boards.js';
+import { url } from '../../lib/url.js';
+
+const tables = {
+	media: boards.news, papers: boards.papers, activity: boards.activity,
+	demovideo: { base: '/research/demo-videos/' }, project: { base: '/research/projects/' }, project_2: { base: '/research/projects/' },
+};
+const known = Object.fromEntries(Object.entries(tables).map(([table, b]) => [table, { base: url(b.base), ids: b.posts?.map((p) => p.id) ?? [] }]));
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>U-AIM · KAIST</title>
+	<meta name="robots" content="noindex">
+	<script is:inline define:vars={{ known, home: url('/') }}>
+		const query = new URLSearchParams(location.search);
+		const board = known[query.get('bo_table')];
+		const id = Number(query.get('wr_id'));
+		location.replace(board ? board.base + (board.ids.includes(id) ? id + '/' : '') : home);
+	</script>
+</head>
+<body><a href={url('/news/')}>This page has moved.</a></body>
+</html>

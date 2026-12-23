@@ -1,0 +1,12 @@
+---
+import PostList from '../../../components/PostList.astro';
+import Page from '../../../layouts/Page.astro';
+import { boards } from '../../../lib/boards.js';
+
+const board = boards.activity;
+const size = 16;
+const page = { data: board.posts.slice(0, size), currentPage: 1, lastPage: Math.ceil(board.posts.length / size) };
+---
+<Page title={board.title} nav={board.nav}>
+	<PostList page={page} base={board.base} />
+</Page>

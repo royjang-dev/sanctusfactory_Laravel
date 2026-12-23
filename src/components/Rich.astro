@@ -1,0 +1,7 @@
+---
+/** HTML text from a JSON file. Plain text without tags keeps its line breaks. */
+import { html } from '../lib/url.js';
+
+const { text, class: className } = Astro.props;
+---
+{text && <div class:list={['rich', !/<\w/.test(text) && 'whitespace-pre-line', className]} set:html={html(text)} />}

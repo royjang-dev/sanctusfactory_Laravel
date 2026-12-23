@@ -1,0 +1,45 @@
+---
+/** A single post with its pictures, video, text, links and the neighbouring posts. */
+import Page from '../layouts/Page.astro';
+import { cover } from '../lib/boards.js';
+import { excerpt, longDate, plain } from '../lib/text.js';
+import { url } from '../lib/url.js';
+import Rich from './Rich.astro';
+
+const { board, post, newer, older } = Astro.props;
+const image = cover(post);
+---
+<Page title={post.title} heading={board.title} nav={board.nav} sideMenu={false} hideTitle description={excerpt(post.html, 160) || undefined} image={image?.startsWith('/') ? image : undefined}>
+	<article class="mx-auto max-w-3xl">
+		<a href={url(board.base)} class="link-arrow"><span aria-hidden="true">←</span> {board.title}</a>
+		<header class="mt-6 border-b border-slate-200 pb-6">
+			<h2 class="text-3xl font-bold leading-tight tracking-tight">{post.title}</h2>
+			{post.date && <p class="mt-4 text-sm text-slate-500"><time datetime={post.date}>{longDate(post.date)}</time></p>}
+		</header>
+
+		{post.images && (
+		<div class="mt-8 space-y-4">
+			{post.images.map((src) => <a href={url(src)} target="_blank" class="block"><img src={url(src)} alt={post.title} class="w-full rounded-xl" loading="lazy"></a>)}
+		</div>
+		)}
+
+		{post.youtube && (
+		<div class="mt-8 aspect-video overflow-hidden rounded-xl bg-black shadow-lg">
+			<iframe src={`https://www.youtube-nocookie.com/embed/${post.youtube}?rel=0`} title={post.title} class="h-full w-full" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+		</div>
+		)}
+		{plain(post.html) !== post.youtube && <Rich text={post.html} class="mt-8" />}
+
+		{(post.links || post.files) && (
+		<aside class="mt-10 space-y-2 rounded-xl bg-mist p-5 text-sm">
+			{post.links?.map((link) => <p><span class="font-semibold text-slate-900">Link · </span><a href={link} target="_blank" rel="noopener" class="break-all text-brand-600 hover:underline">{link}</a></p>)}
+			{post.files?.map((file) => <p><span class="font-semibold text-slate-900">File · </span><a href={url(file.url)} class="text-brand-600 hover:underline">{file.name}</a></p>)}
+		</aside>
+		)}
+
+		<nav class="mt-12 grid gap-4 border-t border-slate-200 pt-6 sm:grid-cols-2" aria-label="More posts">
+			<div>{newer && <><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Newer</p><a href={url(`${board.base}${newer.id}/`)} class="mt-1 line-clamp-2 font-medium hover:text-brand-600">{newer.title}</a></>}</div>
+			<div class="sm:text-right">{older && <><p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Older</p><a href={url(`${board.base}${older.id}/`)} class="mt-1 line-clamp-2 font-medium hover:text-brand-600">{older.title}</a></>}</div>
+		</nav>
+	</article>
+</Page>

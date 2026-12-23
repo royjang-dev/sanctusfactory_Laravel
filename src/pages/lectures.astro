@@ -1,0 +1,21 @@
+---
+import lectures from '../data/lectures.json';
+import Page from '../layouts/Page.astro';
+---
+<Page title="Lectures" nav="lectures" sideMenu={false} hideTitle>
+	<div class="max-w-5xl space-y-10">
+		{lectures.map((group) => (
+		<section>
+			<h2 class="page-title">{group.title}</h2>
+			<dl class="mt-2 divide-y divide-slate-100">
+				{group.courses.map((c) => (
+				<div class="grid gap-1 py-4 md:grid-cols-[minmax(0,22rem)_minmax(0,1fr)] md:gap-8">
+					<dt class="font-semibold text-slate-900">{c.name} <span class="text-sm font-normal text-slate-500">{c.code}</span></dt>
+					<dd class="text-sm leading-relaxed text-slate-600">{c.terms.join(', ')}</dd>
+				</div>
+				))}
+			</dl>
+		</section>
+		))}
+	</div>
+</Page>

@@ -1,0 +1,8 @@
+---
+/** Addresses of the old site (family.php, research_01.php, /u-aim/...) that lead to the new pages. */
+import Redirect from '../components/Redirect.astro';
+import redirects from '../data/legacy-redirects.json';
+
+export const getStaticPaths = () => Object.entries(redirects).map(([from, to]) => ({ params: { legacy: from.slice(1) }, props: { to } }));
+---
+<Redirect to={Astro.props.to} />

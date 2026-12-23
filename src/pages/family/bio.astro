@@ -1,0 +1,37 @@
+---
+import Rich from '../../components/Rich.astro';
+import professor from '../../data/professor.json';
+import Page from '../../layouts/Page.astro';
+import { url } from '../../lib/url.js';
+
+const { bio, sketches, gallery } = professor;
+---
+<Page title="Biosketch" nav="family.professor" sideMenu={false}>
+	<div class="grid gap-10 md:grid-cols-[260px_minmax(0,1fr)]">
+		<img src={url(bio.photo)} alt={`Professor ${professor.name}`} class="aspect-square w-full rounded-2xl object-cover shadow-lg">
+		<Rich text={bio.html} />
+	</div>
+
+	<h2 class="section-title mt-10">Biosketch</h2>
+	<div class="mt-8 space-y-6">
+		{sketches.map((s) => (
+		<article class="card grid gap-6 p-6 md:grid-cols-[180px_minmax(0,1fr)]">
+			<figure>
+				<img src={url(s.image)} alt="" class="w-full rounded-lg object-cover" loading="lazy">
+				{s.title && <figcaption class="mt-2 text-sm font-semibold text-slate-900">{s.title}</figcaption>}
+			</figure>
+			<Rich text={s.html} />
+		</article>
+		))}
+	</div>
+
+	<h2 class="section-title mt-10">Gallery</h2>
+	<ul class="mt-8 grid grid-cols-2 gap-4 md:grid-cols-4">
+		{gallery.map((g) => (
+		<li>
+			<img src={url(g.image)} alt="" class="aspect-[4/3] w-full rounded-xl object-cover" loading="lazy">
+			{g.title && <p class="mt-2 text-sm text-slate-600">{g.title}</p>}
+		</li>
+		))}
+	</ul>
+</Page>

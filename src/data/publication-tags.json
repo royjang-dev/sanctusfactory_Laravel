@@ -1,0 +1,63 @@
+{
+    "filters": [
+        {
+            "label": "Physical AI",
+            "color": "#B9314F",
+            "tags": [
+                "Physical AI"
+            ]
+        },
+        {
+            "label": "Multimodal AI & LLM",
+            "color": "#B388FF",
+            "tags": [
+                "Multimodal AI & LLM",
+                "Multimodal AI",
+                "LLM"
+            ]
+        },
+        {
+            "label": "Diffusion & 3D Vision",
+            "color": "#FFBF46",
+            "tags": [
+                "Diffusion & 3D Vision",
+                "Diffusion",
+                "3D Vision",
+                "3D Segmentation"
+            ]
+        },
+        {
+            "label": "Audio & Sound",
+            "color": "#6F8695",
+            "tags": [
+                "Audio & Sound",
+                "Audio",
+                "Sound Generation"
+            ]
+        }
+    ],
+    "colors": {
+        "Multimodal AI": "#B388FF",
+        "NLP": "#FF99BB",
+        "Contrastive Learning": "#795548",
+        "Continual Learning": "#795548",
+        "3D Segmentation": "#FFBF46",
+        "Audio": "#6F8695",
+        "Self-Supervised Learning": "#795548",
+        "Machine Learning": "#795548",
+        "Segmentation": "#FFBF46",
+        "Computer Vision": "#FFBF46",
+        "Bayesian Analysis": "#795548",
+        "Reinforcement Learning": "#B9314F",
+        "Calibration": "#795548",
+        "LLM": "#FF99BB",
+        "Physical AI": "#B9314F",
+        "Diffusion": "#FFBF46",
+        "INR": "#795548",
+        "Active Learning": "#795548",
+        "Sound Generation": "#6F8695",
+        "CL": "#795548",
+        "3D Vision": "#FFBF46",
+        "3D Human Pose Estimation": "#FFBF46"
+    }
+}

@@ -1,0 +1,389 @@
+[
+    {
+        "title": "Research on Adaptive Machine Learning Technology Development for Intelligent Autonomous Digital Companion(Ministry of Science and ICT)",
+        "description": "Detection of Android Malware using Deep Learning Techniques",
+        "status": "completed",
+        "from": "2016/12/01",
+        "to": "2020/08/31"
+    },
+    {
+        "title": "Development for an Android Malware Detection Algorithm based on Deep Learning (Samsung Electronics)",
+        "description": "Detection of Android Malware using Deep Learning Techniques",
+        "status": "completed",
+        "from": "2015/07/10"
+    },
+    {
+        "title": "Deep Learning Research for Multiview Car Reidentification (Hanwha Techwin)",
+        "description": "Multi-camera Car Reidentification",
+        "status": "completed",
+        "from": "2015/07/01"
+    },
+    {
+        "title": "Deep Learning Research for Crowd Behavior Analysis System (Hanwha Techwin)",
+        "description": "Group State Analysis in Crowd Scenes",
+        "status": "completed",
+        "from": "2015/07/01"
+    },
+    {
+        "title": "Basic Research of Human-level Lifelong Machine Learning SW (Ministry of Science, ICT and Future Planning; Machine Learning Center)",
+        "description": "Development of Human-level Lifelong Machine Learning Algorithm",
+        "status": "completed",
+        "from": "2014/04/01"
+    },
+    {
+        "title": "Multi-modal Emotion Recognition based on Speech and Facial Expression (Ministry of Trade, Industry and Energy)",
+        "description": "Development of multi-modal emotion recognizer based on speech and facial expression",
+        "status": "completed",
+        "from": "2012/12/01"
+    },
+    {
+        "title": "Automatic speech translation (ETRI)",
+        "description": "Development of continuous speech recognition engine based on semi-Markov model",
+        "status": "completed",
+        "from": "2013/05/01"
+    },
+    {
+        "title": "Driver-Assistant Active Safety System: Intelligent driver assistance system based on irregular behavior detection and augmented reality (NCRC)",
+        "description": "Development of low-power/high-performance vision algorithms of the active safety driver assistance systems",
+        "status": "completed",
+        "from": "2015.03.01",
+        "to": "2016.02.29"
+    },
+    {
+        "title": "Development of Analytical Techniques of Face Attribute (Samsung)",
+        "description": "Development of Analytical Techniques of Face Attribute",
+        "status": "completed",
+        "from": "2014.05.10",
+        "to": "2014.12.31"
+    },
+    {
+        "title": "Object Classification for Automatic Image Annotation (LG)",
+        "description": "Development of object classification algorithm for Automatic Image Annotation",
+        "status": "completed",
+        "from": "2014.03.24",
+        "to": "2014.11.28"
+    },
+    {
+        "title": "Acoustic user interface (Hyundai Motor)",
+        "description": "Development of sound classification algorithm for acoustic human-car interface",
+        "status": "completed",
+        "from": "2013.05.01",
+        "to": "2014.08.31"
+    },
+    {
+        "title": "Cognitive Multimedia Fingerprinting for Next Generation Fast Semantic Retrieval on the Large Scale Data (NRF)",
+        "description": "Development of fast retrieval system based on cognitive fingerprinting for large scale multimedia database",
+        "status": "completed",
+        "from": "2013.05.01",
+        "to": "2014.04.30"
+    },
+    {
+        "title": "Speech-based human-robot interaction system (Robot Center)",
+        "description": "Development of speech based human-robot interaction system in noisy and reverberant environment",
+        "status": "completed",
+        "from": "2013.05.01",
+        "to": "2014.04.30"
+    },
+    {
+        "title": "Intelligent behavior pattern analysis for surveillance system (KT)",
+        "description": "Development of complex video scene analysis algorithm for Intelligent surveillance system",
+        "status": "completed",
+        "from": "2013.08.01",
+        "to": "2013.12.31"
+    },
+    {
+        "title": "Object Recognition for automatic tagging (KT)",
+        "description": "Development of scene segmentation, object detection and recognition system for media intelligence",
+        "status": "completed",
+        "from": "2013.05.10",
+        "to": "2013.12.31"
+    },
+    {
+        "title": "High-level image representation for visual recognition (LG)",
+        "description": "Development of multi-class object recognition system in natural scene for high-level image representation",
+        "status": "completed",
+        "from": "2013.03.25",
+        "to": "2013.11.25"
+    },
+    {
+        "title": "Research for Robot Intelligence Technology (Ministry of Knowledge Economy)",
+        "description": "Development of a speech based interface for human robot interaction.",
+        "status": "completed",
+        "from": "2009.05.01",
+        "to": "2013.04.30"
+    },
+    {
+        "title": "21C Frontier Intelligent Robotics (Ministry of Knowledge Economy)",
+        "description": "Development of the emotion expression interface of the robot by humming for human robot interaction.",
+        "status": "completed",
+        "from": "2009.06.01",
+        "to": "2013.03.31"
+    },
+    {
+        "title": "P3 DigiCar: Smart Sensing Technique for Active Safety (NCRC, NRF)",
+        "description": "Development of smart cognition technique for active safety.",
+        "status": "completed",
+        "from": "2010.09.01",
+        "to": "2013.02.28"
+    },
+    {
+        "title": "De-noising algorithm for KOMPSAT-3 (Korea Aerospace Research Institute)",
+        "description": "Development of denoising algorithm in KOMPSAT-3 image using frequency domain mask filter",
+        "status": "completed",
+        "from": "2011.04.01",
+        "to": "2012.06.30"
+    },
+    {
+        "title": "Copyright Protection for Multimedia Data (Ministry of Culture, Sports and Tourism)",
+        "description": "Development of fast retrieval system based on cognitive fingerprinting for large scale multimedia database.",
+        "status": "completed",
+        "from": "2009.03.01",
+        "to": "2012.02.29"
+    },
+    {
+        "title": "Multimedia Retrieval, Analysis and Transmission System in Wireless Internet (NRF)",
+        "description": "Development of the multimedia retrieval system in wireless internet environment and the video analysis & retrieval system using speech recognition and speaker verification.",
+        "status": "completed",
+        "from": "2007.09.01",
+        "to": "2010.08.31"
+    },
+    {
+        "title": "Image contents annotation, search/retrieval system (KT)",
+        "description": "Development of the image contents annotation, search and retrieval system.",
+        "status": "completed",
+        "from": "2009.12.28",
+        "to": "2010.06.25"
+    },
+    {
+        "title": "Media analysis, summary, and management system (Pandora)",
+        "description": "Developement of the melody transcription system",
+        "status": "completed",
+        "from": "2009.06.01",
+        "to": "2010.01.31"
+    },
+    {
+        "title": "Underdetermined Blind Source Separation (ETRI)",
+        "description": "Developement of blind source separation algorithm",
+        "status": "completed",
+        "from": "2009.05.01",
+        "to": "2010.01.31"
+    },
+    {
+        "title": "Basic Research Program (Korea Research Foundation)",
+        "description": "Development of feature extraction and indexing for content-based video identification",
+        "status": "completed",
+        "from": "2008.07.15",
+        "to": "2009.07.14"
+    },
+    {
+        "title": "Content Based Audio Retrievel/Classification System (Pandora)",
+        "description": "Developement of the query by humming system for audio identification",
+        "status": "completed",
+        "from": "2008.07.15",
+        "to": "2009.02.28"
+    },
+    {
+        "title": "Speaker Recognition System (ETRI)",
+        "description": "Development of Speaker Recognition in u-robot",
+        "status": "completed",
+        "from": "2008.09.01",
+        "to": "2009.02.28"
+    },
+    {
+        "title": "21C Frontier Intelligent Robotics (The Ministry of Commerce, Industry and Energy)",
+        "description": "Development of the speech & music based human emotion recognition system for intelligent robotics.",
+        "status": "completed",
+        "from": "2007.04.01",
+        "to": "2009.03.31"
+    },
+    {
+        "title": "Real-time multiview video coding (ETRI)",
+        "description": "Development of the real-time multiview video coding system.",
+        "status": "completed",
+        "from": "2007.06.22",
+        "to": "2007.11.30"
+    },
+    {
+        "title": "Development of content-based music recommendation system (Pandora TV)",
+        "description": "Development of the music recommendation system using the content-based similarity, genre, mood, and tempo.",
+        "status": "completed",
+        "from": "2007.06.15",
+        "to": "2008.11.30"
+    },
+    {
+        "title": "Development of fingerprinting system supporting high speed search for large volume video/audio contents (Hanmaro)",
+        "description": "Development of the system supporting real-time search for video/audio contents based on large volume fingerprint database.",
+        "status": "completed",
+        "from": "2006.04.01",
+        "to": "2006.11.15"
+    },
+    {
+        "title": "DSP implementation of MPEG-4 ER-BSAC (TI)",
+        "description": "Development of real-time BSAC decoder on TI OMAP 2430.",
+        "status": "completed",
+        "from": "2005.12.01",
+        "to": "2006.11.30"
+    },
+    {
+        "title": "Research of future video coding(ETRI)",
+        "description": "Acquriement of future video coding technique",
+        "status": "completed",
+        "from": "2006.06.01",
+        "to": "2006.11.30"
+    },
+    {
+        "title": "Recognition based on multimodal and integral processing method and 3-D audio Research (KOSEF)",
+        "description": "Based on various techniques such as acoustic signal processing, auditory and visual information processing and multimodal information processing, the integrated system for recognition and 3D stereo sound is to be exploited that utilize the real-world services of man-machine interface.",
+        "status": "completed",
+        "from": "2003.09.01",
+        "to": "2006.08.31"
+    },
+    {
+        "title": "Development of IT-based robot system for intelligent services (ITRC)",
+        "description": "The goal of this project is to develop IT-based robot system that provides human being with various types of services any time and anywhere.",
+        "status": "completed",
+        "from": "2003.08.01",
+        "to": "2006.07.31"
+    },
+    {
+        "title": "Audio and video fingerprinting systems for copyright protection (ETRI)",
+        "description": "Development of audio and video fingerprinting systems for the protection of intellectual property, management of large database and indexation of content .",
+        "status": "completed",
+        "from": "2005.05.20",
+        "to": "2005.12.10"
+    },
+    {
+        "title": "Multiple description coding (MDC) for audio/video codec (ETRI)",
+        "description": "Development of multiple description coding (MDC) schemes for audio/video codec.",
+        "status": "completed",
+        "from": "2005.11.01",
+        "to": "2005.12.10"
+    },
+    {
+        "title": "Development of acoustic echo cancellation algorithm (ETRI)",
+        "description": "The goal of this project is to develop acoustic echo canceller that has good performance with low compexity for speech communication using a soft-phone of personal computer in a real environment.",
+        "status": "completed",
+        "from": "2004.06.23",
+        "to": "2004.12.31"
+    },
+    {
+        "title": "Surveillance Real-Time MPEG4 Encoder for DVR",
+        "description": "Development of fast audio codec for multichannel DVR system.",
+        "status": "completed",
+        "from": "2004.06.01",
+        "to": "2004.12.31"
+    },
+    {
+        "title": "Audio fingerprinting system for copyright protection (ETRI)",
+        "description": "Development of the multimedia retrieval system in wireless internet environment and the video analysis & retrieval system using speech recognition and speaker verification.",
+        "status": "completed",
+        "from": "2004.02.01",
+        "to": "2004.12.03"
+    },
+    {
+        "title": "Effecient Signal Processing Methods for Multimedia Communications (KOSEF)",
+        "description": "Research the essential technology to improve the efficiency of the speech codec and speech rocognition system for multimedia communications",
+        "status": "completed",
+        "from": "2000.09.01",
+        "to": "2003.08.31"
+    },
+    {
+        "title": "Tandemless transcoding algorithm for SMV and VoIP system (ETRI)",
+        "description": "Develop the tandemless transcoding algorithm for SMV and VoIP system using the speech coding technology",
+        "status": "completed",
+        "from": "2002.04.12",
+        "to": "2003.01.20"
+    },
+    {
+        "title": "Development of remote speech recognition system (ETRI)",
+        "description": "Build speech DB and develop the remote speech recognition system",
+        "status": "completed",
+        "from": "2002.01.21",
+        "to": "2002.10.20"
+    },
+    {
+        "title": "Voiced Speech Extraction and Recognition System (SAIT)",
+        "description": "Research the technology to extract and recognize the voiced speech",
+        "status": "completed",
+        "from": "2001.03.01",
+        "to": "2002.02.28"
+    },
+    {
+        "title": "Speech Recognition System for Television Set (LG)",
+        "description": "Development of speech recognition system to control TV set by voice command remotely",
+        "status": "completed",
+        "from": "2000.11.01",
+        "to": "2002.01.31"
+    },
+    {
+        "title": "Tandemless transcoding between AMR and EVRC (SAIT)",
+        "description": "Research the algorithm for the tandemless transcoding between AMR and EVRC using the speech coding technology",
+        "status": "completed",
+        "from": "2001.02.12",
+        "to": "2001.11.30"
+    },
+    {
+        "title": "Echo Cancellation for Mobile Communication (LG)",
+        "description": "Research the acoustic echo cancellation technology to improve the speech quality in mobile communication",
+        "status": "completed",
+        "from": "2000.08.01",
+        "to": "2001.07.31"
+    },
+    {
+        "title": "Speech Recognition for Hurosot Robot (Hurosot)",
+        "description": "Development of speech recognition system that is robust in the noisy environment of robot soccer field",
+        "status": "completed",
+        "from": "2000.06.01",
+        "to": "2001.06.31"
+    },
+    {
+        "title": "Video Watermarking for HDVDP (LG)",
+        "description": "Development of Video Watermarking algorithm to prevent the illegal copy in next generation HDVDP",
+        "status": "completed",
+        "from": "2000.04.01",
+        "to": "2001.03.31"
+    },
+    {
+        "title": "DSP Implementation of Speech Coding (Dacom)",
+        "description": "Implementation of speech codec on TeakLite DSP core",
+        "status": "completed",
+        "from": "1999.12.01",
+        "to": "2000.11.30"
+    },
+    {
+        "title": "Fairness",
+        "description": "Bias between artificial intelligence models and training data.",
+        "status": "current",
+        "from": "2019"
+    },
+    {
+        "title": "LIG",
+        "description": "Research on improving the detection rate of radar targets based on artificial intelligence",
+        "status": "current",
+        "from": "2019"
+    },
+    {
+        "title": "ETRI",
+        "description": "Study on neural network models for Scene Understanding",
+        "status": "current",
+        "from": "2017"
+    },
+    {
+        "title": "Video Turing Test (VTT)",
+        "description": "Study on Video Understanding",
+        "status": "current",
+        "from": "2020"
+    },
+    {
+        "title": "Companion Project",
+        "description": "Develop Advanced Algorithm for advancing Artificial Intelligence",
+        "status": "current",
+        "from": "2016"
+    },
+    {
+        "title": "Chungnam National University Project",
+        "description": "Development of Methods for Medical BPPV Disorder Diagnostics",
+        "status": "current",
+        "from": "2011.10"
+    }
+]

@@ -1,0 +1,2433 @@
+[
+    {
+        "title": "Training-Free 3D Editing via Feature-Divergence Localization and Trajectory Correction",
+        "authors": "Tri Ton, Siwoo Lim, Joshua Tian Jin Tee, Chang D. Yoo",
+        "venue": "NeurIPS 2026 (Neural Information Processing Systems)",
+        "badge": "NeurIPS 2026",
+        "year": 2026,
+        "tags": [
+            "3D Vision"
+        ]
+    },
+    {
+        "title": "Logit-Conditioned Diffusion Decoding for Frozen Discrete-Token VLMs",
+        "authors": "Ji Woo Hong, Gwanhyeong Koo, Hee Suk Yoon, Eunseop Yoon, SooHwan Eom, Qi Dai, Chong Luo, Chang D. Yoo",
+        "venue": "NeurIPS 2026 (Neural Information Processing Systems)",
+        "badge": "NeurIPS 2026",
+        "year": 2026,
+        "tags": [
+            "Diffusion"
+        ]
+    },
+    {
+        "title": "Progress-Guided Preference Generation for Aligning Generative Control Policies",
+        "authors": "Tung M. Luu, Tri Ton, Minh Duc Nguyen, Xuan Thanh Nguyen, Nguyen Gia Binh, Quang Tan Nguyen, Vu N. Duong, Daniel Sonntag, Duy Minh Ho Nguyen, Vien Anh Ngo, Chang D. Yoo",
+        "venue": "CoRL 2026 (The Conference on Robot Learning)",
+        "badge": "CoRL 2026",
+        "year": 2026,
+        "tags": [
+            "Physical AI"
+        ]
+    },
+    {
+        "title": "Expressively Controllable Talking Face Generation via Identity-Aware AU Conditioning and Neutral-Reference Debiasing",
+        "authors": "Tri Ton, Chang D. Yoo",
+        "venue": "ICML-W 2026 (International Conference on Machine Learning F2S Workshop)",
+        "badge": "ICML-W 2026",
+        "year": 2026,
+        "tags": [
+            "Diffusion",
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://icml2026-f2s-workshop.github.io/F2S_papers/poster/19_Expressively_Controllable_T.pdf",
+            "Project": "https://icml2026-f2s-workshop.github.io/#papers"
+        }
+    },
+    {
+        "title": "SPECSIA: Stylization Dataset for Novel-View Enhancement in Drawing-based 3D Animation",
+        "authors": "Kyuwon Kim, Sunjae Yoon, Chang D. Yoo",
+        "venue": "ECCV 2026 (European Conference on Computer Vision)",
+        "badge": "ECCV 2026",
+        "year": 2026,
+        "tags": [
+            "3D Vision"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2607.00525",
+            "Code": "https://github.com/rbdnjs7830/SPECSIA_release",
+            "Project": "https://rbdnjs7830.github.io/SPECSIA/",
+            "Dataset": "https://huggingface.co/datasets/Kyu0528/SPECSIA-15K"
+        }
+    },
+    {
+        "title": "TanGO: Training-Free 3D Editing via Tangent-Space Guidance and Optimization",
+        "authors": "Siwoo Lim, Sunjae Yoon, Gwanhyeong Koo, Hyeonseo Yun, Chang D. Yoo",
+        "venue": "ECCV 2026 (European Conference on Computer Vision)",
+        "badge": "ECCV 2026",
+        "year": 2026,
+        "tags": [
+            "3D Vision"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2607.14927",
+            "Code": "https://github.com/siw00-lim/TanGO",
+            "Project": "https://siw00-lim.github.io/TanGO-Project-Page/"
+        }
+    },
+    {
+        "title": "InSpace: Structure-Aware 3D Indoor Scene Generation from a Single 360° Image",
+        "authors": "Gwanhyeong Koo, Hyunsu Kim, Youngji Kim, Taejae Lee, Siwoo Lim, Sunjae Yoon, Suyong Yeon, Chang D. Yoo",
+        "venue": "ECCV 2026 (European Conference on Computer Vision), Spotlight (Oral) (164/10473=1.57%)",
+        "badge": "ECCV 2026",
+        "year": 2026,
+        "tags": [
+            "3D Vision"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2607.03990",
+            "Code": "https://github.com/naver/inspace",
+            "Project": "https://kookie12.github.io/InSpace-Project-Page/",
+            "Dataset": "https://huggingface.co/GwanHyeong/InSpace"
+        }
+    },
+    {
+        "title": "Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation",
+        "authors": "Jaehyun Jang, Eunseop Yoon, Hee Suk Yoon, SooHwan Eom, Mark A. Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ECCV 2026 (European Conference on Computer Vision)",
+        "badge": "ECCV 2026",
+        "year": 2026,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2607.02593",
+            "Code": "https://github.com/jhjangjh/TRAG"
+        }
+    },
+    {
+        "title": "Compositional Average Velocity Modeling for Efficient Diffusion Offline Reinforcement Learning",
+        "authors": "Thanh Nguyen, Abu Hanif, Hwanhee Kim, Chang D. Yoo",
+        "venue": "IROS 2026 (The 2026 IEEE/RSJ International Conference on Intelligent Robots and Systems)",
+        "badge": "IROS 2026",
+        "year": 2026,
+        "tags": [
+            "Physical AI"
+        ]
+    },
+    {
+        "title": "Something from Nothing: Data Augmentation for Robust Severity Level Estimation of Dysarthric Speech",
+        "authors": "Jaesung Bae, Xiuwen Zheng, Minje Kim, Chang D. Yoo, Mark Hasegawa-Johnson",
+        "venue": "INTERSPEECH 2026",
+        "year": 2026,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2603.15988",
+            "Code": "https://github.com/JaesungBae/DA-DSQA",
+            "Dataset": "https://huggingface.co/jaesungbae/da-dsqa"
+        }
+    },
+    {
+        "title": "Transcript-Free Flow-Matching Text-to-Speech via Speech Feature Conditioning",
+        "authors": "SooHwan Eom, Hee Suk Yoon, Eunseop Yoon, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "INTERSPEECH 2026, Oral",
+        "badge": "INTERSPEECH 2026",
+        "year": 2026,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2606.20266"
+        }
+    },
+    {
+        "title": "Fast and Highly Expressive Policy Learning for Offline Reinforcement Learning via Bootstrapped Flow Q-Learning",
+        "authors": "Thanh Nguyen, Tri Ton, Hongbin Choe, Tung Minh Luu, Chang D. Yoo",
+        "venue": "ICML 2026 (International Conference on Machine Learning)",
+        "badge": "ICML 2026",
+        "year": 2026,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2606.10613",
+            "Code": "https://github.com/thanhkaist/BFQ",
+            "OpenReview": "https://openreview.net/forum?id=2rGr38p5az&referrer=%5Bthe%20profile%20of%20Chang%20D.%20Yoo%5D%28%2Fprofile%3Fid%3D~Chang_D._Yoo1%29"
+        }
+    },
+    {
+        "title": "GADA: Geometry-Aware Deformable Aggregation for Image-Based Gaussian Splatting",
+        "authors": "Siwoo Lim, Sunjae Yoon, Gwanhyeong Koo, Chang D. Yoo",
+        "venue": "ICML 2026 (International Conference on Machine Learning)",
+        "badge": "ICML 2026",
+        "year": 2026,
+        "tags": [
+            "3D Vision"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2607.00595",
+            "Code": "https://github.com/siw00-lim/GADA",
+            "Project": "https://siw00-lim.github.io/GADA-Project-Page/",
+            "OpenReview": "https://openreview.net/forum?id=pyQ9gFqlec&noteId=FjhI5icxDa"
+        }
+    },
+    {
+        "title": "Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning",
+        "authors": "Tung Minh Luu, Hwanhee Kim, Younghwan Lee, Chang D. Yoo",
+        "venue": "ICML 2026 (International Conference on Machine Learning), Oral (168/23918=0.7%)",
+        "badge": "ICML 2026",
+        "year": 2026,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2606.16856",
+            "Code": "https://github.com/tunglm2203/votp",
+            "Project": "https://votp2026.github.io/",
+            "OpenReview": "https://openreview.net/forum?id=wWvrC9oajI"
+        }
+    },
+    {
+        "title": "Decomposed On-Policy Distillation for Vision-Language Reasoning: Steering Gradients for Visual Grounding",
+        "authors": "Hee Suk Yoon, Eunseop Yoon, Jaehyun Jang, SooHwan Eom, Ji Woo Hong, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo",
+        "venue": "ICML 2026 (International Conference on Machine Learning), Spotlight (536/23918=2.2%)",
+        "badge": "ICML 2026",
+        "year": 2026,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2606.00564",
+            "Code": "https://github.com/hee-suk-yoon/Decomposed_OPD"
+        }
+    },
+    {
+        "title": "Towards Robust Dysarthric Speech Recognition: LLM-Agent Post-ASR Correction Beyond WER",
+        "authors": "Xiuwen Zheng, Sixun Dong, Bornali Phukon, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ICASSP 2026. (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2026.",
+        "year": 2026,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2601.21347",
+            "Code": "https://github.com/xiuwenz2/SAP-Hypo5",
+            "Dataset": "https://huggingface.co/datasets/xiuwenz2/SAP-Hypo5"
+        }
+    },
+    {
+        "title": "PDCR: Perception-Decomposed Confidence Reward for Vision-Language Reasoning",
+        "authors": "Hee Suk Yoon, Eunseop Yoon, Ji Woo Hong, SooHwan Eom, Gwanhyeong Koo, Mark A. Hasegawa-Johnson, Qi Dai, Chong Luo, Chang D. Yoo",
+        "venue": "CVPR 2026 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2026",
+        "year": 2026,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2605.13467",
+            "Code": "https://github.com/hee-suk-yoon/PDCR"
+        }
+    },
+    {
+        "title": "Diffusion Negative Preference Optimization Made Simple",
+        "authors": "Joshua Tian Jin Tee, Hee Suk Yoon, Sunjae Yoon, Tri Ton, Chang D. Yoo",
+        "venue": "ICLR 2026 (International Conference on Learning Representations)",
+        "badge": "ICLR 2026",
+        "year": 2026,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://openreview.net/pdf?id=CU5EHe1KUt",
+            "Code": "https://github.com/JoshuaTTJ/GradSPO",
+            "OpenReview": "https://openreview.net/forum?id=CU5EHe1KUt"
+        }
+    },
+    {
+        "title": "One-Step Flow Q-Learning: Addressing the Diffusion Policy Bottleneck in Offline Reinforcement Learning",
+        "authors": "Thanh Nguyen, Chang D. Yoo",
+        "venue": "ICLR 2026 (International Conference on Learning Representations)",
+        "badge": "ICLR 2026",
+        "year": 2026,
+        "tags": [
+            "Physical AI",
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2508.13904",
+            "Project": "https://thanhkaist.github.io/ofqlpage/",
+            "OpenReview": "https://openreview.net/forum?id=60VgwdzxDM"
+        }
+    },
+    {
+        "title": "A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers",
+        "authors": "Trung X. Pham, Kang Zhang, Ji Woo Hong, Chang D. Yoo",
+        "venue": "ICLR 2026 (International Conference on Learning Representations)",
+        "badge": "ICLR 2026",
+        "year": 2026,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/pdf/2602.21596",
+            "OpenReview": "https://openreview.net/forum?id=FetaeuGsEs"
+        }
+    },
+    {
+        "title": "TESSAR: Geometry-Aware Active Regression via Dynamic Voronoi Tessellation",
+        "authors": "Seong Jin Cho, Gwangsu Kim, Junghyun Lee, Hee Suk Yoon, Joshua Tian Jin Tee, Chang D. Yoo",
+        "venue": "ICLR 2026 (International Conference on Learning Representations)",
+        "badge": "ICLR 2026",
+        "year": 2026,
+        "tags": [
+            "Active Learning"
+        ],
+        "links": {
+            "PDF": "https://openreview.net/pdf?id=mhfbu9von5",
+            "OpenReview": "https://openreview.net/forum?id=mhfbu9von5"
+        }
+    },
+    {
+        "title": "A Gradient Guidance Perspective on Stepwise Preference Optimization for Diffusion Models",
+        "authors": "Joshua Tian Jin Tee, Hee Suk Yoon, Abu Hanif Muhammad Syarubany, Eunseop Yoon, Chang D. Yoo",
+        "venue": "NeurIPS 2025 (Neural Information Processing Systems)",
+        "badge": "NeurIPS 2025",
+        "year": 2025,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://openreview.net/pdf?id=d6lIOnvOX2",
+            "Code": "https://github.com/JoshuaTTJ/GradSPO",
+            "OpenReview": "https://openreview.net/forum?id=d6lIOnvOX2"
+        }
+    },
+    {
+        "title": "Occlusion-robust Stylization for Drawing-based 3D Animation",
+        "authors": "Sunjae Yoon, Gwanhyeong Koo, Younghwan Lee, Ji Woo Hong, Chang D. Yoo",
+        "venue": "ICCV 2025 (International Conference on Computer Vision)",
+        "badge": "ICCV 2025",
+        "year": 2025,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2508.00398",
+            "Code": "https://github.com/dbstjswo505/OSF",
+            "Project": "https://dbstjswo505.github.io/Drawing-based-3D-Animation-page/"
+        }
+    },
+    {
+        "title": "TARO: Timestep-Adaptive Representation Alignment with Onset-Aware Conditioning for Synchronized Video-to-Audio Synthesis",
+        "authors": "Tri Ton, Ji Woo Hong, Chang D. Yoo",
+        "venue": "ICCV 2025 (International Conference on Computer Vision)",
+        "badge": "ICCV 2025",
+        "year": 2025,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2504.05684",
+            "Code": "https://github.com/triton99/TARO"
+        }
+    },
+    {
+        "title": "Policy Learning from Large Vision-Language Model Feedback Without Reward Modeling",
+        "authors": "Tung Luu, Donghoon Lee, Younghwan Lee, Chang D. Yoo",
+        "venue": "IROS 2025 (The 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems)",
+        "badge": "IROS 2025",
+        "year": 2025,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2507.23391",
+            "Code": "https://github.com/tunglm2203/plare"
+        }
+    },
+    {
+        "title": "The Interspeech 2025 Speech Accessibility Project Challenge",
+        "authors": "Xiuwen Zheng, Bornali Phukon, Jonghwan Na, Ed Cutrell, Kyu Han, Mark Hasegawa-Johnson, Pan-Pan Jiang, Aadrhik Kuila, Colin Lea, Bob MacDonald, Gautam Mantena, Venkatesh Ravichandran, Leda Sari, Katrin Tomanek, Chang D. Yoo, Chris Zwilling",
+        "venue": "INTERSPEECH 2025.",
+        "year": 2025,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://www.arxiv.org/abs/2507.22047",
+            "Project": "https://eval.ai/web/challenges/challenge-page/2362/overview"
+        }
+    },
+    {
+        "title": "SiamCTC: Learning Speech Representations through Monotonic Temporal Alignment",
+        "authors": "SooHwan Eom, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "INTERSPEECH 2025.",
+        "year": 2025,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Enhancing Rating-Based Reinforcement Learning to Effectively Leverage Feedback from Large Vision-Language Models",
+        "authors": "Tung Minh Luu, Younghwan Lee, Donghoon Lee, Sunho Kim, Min Jun Kim, Chang D. Yoo,",
+        "venue": "ICML 2025 (International Conference on Machine Learning)",
+        "badge": "ICML 2025",
+        "year": 2025,
+        "tags": [
+            "Physical AI",
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2506.12822",
+            "Code": "https://github.com/tunglm2203/erlvlm"
+        }
+    },
+    {
+        "title": "ConfPO: Exploiting Policy Model Confidence for Critical Token Selection in Preference Optimization",
+        "authors": "Hee Suk Yoon, Eunseop Yoon, Mark Hasegawa-Johnson, Sungwoong Kim, Chang D. Yoo",
+        "venue": "ICML 2025 (International Conference on Machine Learning)",
+        "badge": "ICML 2025",
+        "year": 2025,
+        "tags": [
+            "LLM"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2506.08712",
+            "Code": "https://github.com/hee-suk-yoon/ConfPO"
+        }
+    },
+    {
+        "title": "FlowDrag: 3D-aware Drag-based Image Editing with Mesh-guided Deformation Vector Flow Fields",
+        "authors": "Gwanhyeong Koo, Sunjae Yoon, Younghwan Lee, Ji Woo Hong, Chang D. Yoo",
+        "venue": "ICML 2025 (International Conference on Machine Learning), Spotlight (313/12107=2.6%)",
+        "badge": "ICML 2025",
+        "year": 2025,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2507.08285",
+            "Code": "https://github.com/kookie12/FlowDrag",
+            "Project": "https://kookie12.github.io/FlowDrag-Projecct-Page/",
+            "Slides": "https://icml.cc/media/PosterPDFs/ICML%202025/43848.png?t=1752477709.4670188"
+        }
+    },
+    {
+        "title": "ITA-MDT: Image-Timestep-Adaptive Masked Diffusion Transformer Framework for Image-Based Virtual Try-On",
+        "authors": "Ji Woo Hong, Tri Ton, Trung X. Pham, Gwanhyeong Koo, Sunjae Yoon, Chang D. Yoo",
+        "venue": "CVPR 2025 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2025",
+        "year": 2025,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2503.20418",
+            "Code": "https://github.com/jiwoohong93/ita-mdt_code",
+            "Project": "https://jiwoohong93.github.io/ita-mdt/"
+        }
+    },
+    {
+        "title": "MDSGen: Fast and Efficient Masked Diffusion Temporal-Aware Transformers for Open-Domain Sound Generation",
+        "authors": "Trung X. Pham*, Tri Ton*, Chang D. Yoo",
+        "venue": "ICLR 2025 (International Conference on Learning Representations)",
+        "badge": "ICLR 2025",
+        "year": 2025,
+        "tags": [
+            "Diffusion",
+            "Sound Generation"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2410.02130",
+            "Code": "https://github.com/triton99/MDSGen",
+            "Project": "https://triton99.github.io/mdsgen-site/"
+        }
+    },
+    {
+        "title": "Can Video LLMs Refuse to Answer? Alignment for Answerability in Video Large Language Models",
+        "authors": "Eunseop Yoon*, Hee Suk Yoon*, Mark Hasegawa-Johnson, Chang D. Yoo,",
+        "venue": "ICLR 2025 (International Conference on Learning Representations)",
+        "badge": "ICLR 2025",
+        "year": 2025,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2507.04976",
+            "Code": "https://github.com/EsYoon7/UVQA"
+        }
+    },
+    {
+        "title": "Sample Efficient Reinforcement Learning via Large Vision Language Model Distillation",
+        "authors": "Donghoon Lee*, Tung Luu*, Younghwan Lee, Chang D. Yoo",
+        "venue": "ICASSP 2025. (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2025.",
+        "year": 2025,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2505.11221",
+            "Code": "https://github.com/i22024/LVLM2P"
+        }
+    },
+    {
+        "title": "Reward Generation via Large Vision-Language Model in Offline Reinforcement Learning",
+        "authors": "Younghwan Lee*, Tung Luu*, Donghoon Lee, Chang D. Yoo",
+        "venue": "ICASSP 2025(The International Conference on Acoustics, Speech, & Signal Processing), Oral",
+        "badge": "Oral",
+        "year": 2025,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2504.08772"
+        }
+    },
+    {
+        "title": "TPC: Test-time Procrustes Calibration for Diffusion-based Human Image Animation",
+        "authors": "Sunjae Yoon, Gwanhyeong Koo, Younghwan Lee, Chang D. Yoo",
+        "venue": "NeurIPS 2024 (Neural Information Processing Systems)",
+        "badge": "NeurIPS 2024",
+        "year": 2024,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2410.24037",
+            "Code": "https://github.com/dbstjswo505/TPC",
+            "Project": "https://dbstjswo505.github.io/TPC-page/",
+            "Slides": "https://neurips.cc/media/PosterPDFs/NeurIPS%202024/94092.png?t=1730095399.7196531"
+        }
+    },
+    {
+        "title": "Query-based Cross-Modal Projector Bolstering Mamba Multimodal LLM",
+        "authors": "SooHwan Eom, Jay Shim, Gwanhyeong Koo, Haebin Na, Mark A. Hasegawa-Johnson, Sungwoong Kim, Chang D. Yoo",
+        "venue": "EMNLP 2024 (The Conference on Empirical Methods in Natural Language Processing, Long Paper, Findings)",
+        "badge": "EMNLP 2024",
+        "year": 2024,
+        "tags": [
+            "LLM"
+        ],
+        "links": {
+            "PDF": "https://aclanthology.org/2024.findings-emnlp.827.pdf"
+        }
+    },
+    {
+        "title": "BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation",
+        "authors": "Hee Suk Yoon*, Eunseop Yoon*, Joshua Tian Jin Tee*, Kang Zhang, Yu-Jung Heo, Du-Seong Chang, Chang D. Yoo,",
+        "venue": "ECCV 2024 (European Conference on Computer Vision)",
+        "badge": "ECCV 2024",
+        "year": 2024,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2408.05926",
+            "Code": "https://github.com/hee-suk-yoon/bi-mdrg"
+        }
+    },
+    {
+        "title": "Dilutional Noise Initialization for Diffusion Video Editing",
+        "authors": "Sunjae Yoon, Gwanhyeong Koo, Ji Woo Hong, Chang D. Yoo",
+        "venue": "ECCV 2024 (European Conference on Computer Vision)",
+        "badge": "ECCV 2024",
+        "year": 2024,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2409.13037v1",
+            "Code": "https://github.com/dbstjswo505/DNI",
+            "Slides": "https://eccv.ecva.net/media/PosterPDFs/ECCV%202024/2497.png?t=1727076312.21443"
+        }
+    },
+    {
+        "title": "FlexiEdit: Frequency-Aware Latent Refinement for Enhanced Non-Rigid Editing",
+        "authors": "Gwanhyeong Koo, Sunjae Yoon, Ji Woo Hong, Chang D. Yoo",
+        "venue": "ECCV 2024 (European Conference on Computer Vision)",
+        "badge": "ECCV 2024",
+        "year": 2024,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2407.17850",
+            "Code": "https://github.com/kookie12/FlexiEdit",
+            "Project": "https://kookie12.github.io/FlexiEdit-Project-Page/",
+            "Slides": "https://eccv2024.ecva.net/media/PosterPDFs/ECCV%202024/666.png?t=1726421397.177207"
+        }
+    },
+    {
+        "title": "Implicit Steganography Beyond the Constraints of Modality",
+        "authors": "Sojeong Song*, Seoyun Yang*, Chang D. Yoo, Junmo Kim",
+        "venue": "ECCV 2024 (European Conference on Computer Vision)",
+        "badge": "ECCV 2024",
+        "year": 2024,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2312.05496",
+            "Slides": "https://eccv.ecva.net/media/PosterPDFs/ECCV%202024/1805.png?t=1727390715.3180153"
+        }
+    },
+    {
+        "title": "Predictive Coding for Decision Transformer",
+        "authors": "Tung Luu*, Donghoon Lee*, Chang Yoo",
+        "venue": "IROS 2024.",
+        "year": 2024,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2410.03408",
+            "Code": "https://github.com/tunglm2203/pcdt"
+        }
+    },
+    {
+        "title": "Mitigating Adversarial Perturbations for Deep Reinforcement Learning via Vector Quantization",
+        "authors": "Tung Luu, Thanh Nguyen, Joshua Tian Jin Tee, Sungwoong Kim, Chang Yoo",
+        "venue": "IROS 2024.",
+        "year": 2024,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2410.03376",
+            "Code": "https://github.com/tunglm2203/vq_robust_rl"
+        }
+    },
+    {
+        "title": "LI-TTA: Language Informed Test-Time Adaptation for Automatic Speech Recognition",
+        "authors": "Eunseop Yoon*, Hee Suk Yoon*, John Harvill, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "INTERSPEECH 2024. [Oral presentation]",
+        "year": 2024,
+        "tags": [
+            "Audio",
+            "LLM"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2408.05769",
+            "Code": "https://github.com/EsYoon7/LiTTA"
+        }
+    },
+    {
+        "title": "TLCR: Token-Level Continuous Reward for Fine-grained Reinforcement Learning from Human Feedback",
+        "authors": "Eunseop Yoon*, Hee Suk Yoon*, SooHwan Eom*, Daniel Wontae Nam, Daejin Jo, Kyoung-Woon On, Mark A. Hasegawa-Johnson, Sungwoong Kim, Chang D. Yoo",
+        "venue": "ACL 2024 (Association for Computational Linguistics, Long paper, Findings)",
+        "badge": "ACL 2024",
+        "year": 2024,
+        "tags": [
+            "LLM"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2407.16574",
+            "Code": "https://github.com/EsYoon7/RLHF-TLCR"
+        }
+    },
+    {
+        "title": "Cross-view Masked Diffusion Transformers for Person Image Synthesis",
+        "authors": "Trung X. Pham*, Zhang Kang*, Chang D. Yoo",
+        "venue": "ICML 2024 (International Conference on Machine Learning)",
+        "badge": "ICML 2024",
+        "year": 2024,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2402.01516",
+            "Code": "https://github.com/trungpx/xmdpt"
+        }
+    },
+    {
+        "title": "FRAG: Frequency Adpating Group for Diffusion Video Editing",
+        "authors": "Sunjae Yoon, Gwanhyeong Koo, Geonwoo Kim, Chang D. Yoo",
+        "venue": "ICML 2024 (International Conference on Machine Learning)",
+        "badge": "ICML 2024",
+        "year": 2024,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2406.06044",
+            "Code": "https://github.com/dbstjswo505/FRAG",
+            "Project": "https://dbstjswo505.github.io/FRAG-page/"
+        }
+    },
+    {
+        "title": "Zero-shot Dual-Path Integration Framework for Open-Vocabulary 3D Instance Segmentation",
+        "authors": "Tri Ton*, Ji Woo Hong*, SooHwan Eom, Jun Yeop Shim, Junyeong Kim, Chang D. Yoo",
+        "venue": "CVPR-W 2024 (Computer Vision and Pattern Recognition Workshop)",
+        "badge": "CVPR-W 2024",
+        "year": 2024,
+        "tags": [
+            "3D Segmentation"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2408.08591"
+        }
+    },
+    {
+        "title": "Towards Robust Policy: Enhancing Offline Reinforcement Learning with Adversarial Attacks and Defenses",
+        "authors": "Thanh Nguyen*, Tung M. Luu*, Tri Ton, and Chang D. Yoo",
+        "venue": "ICPRAI 2024 (International Conference on Pattern Recognition and Artificial Intelligence)",
+        "badge": "ICPRAI 2024",
+        "year": 2024,
+        "tags": [
+            "Physical AI"
+        ]
+    },
+    {
+        "title": "Character Identifying Video Language Alignment Network for Weakly-Supervised Video-Subtitle Moment Retrieval",
+        "authors": "Donghoon Lee, Jun Yeop Shim, Sunjae Yoon, Chang D. Yoo",
+        "venue": "ICPRAI 2024 (International Conference on Pattern Recognition and Artificial Intelligence)",
+        "badge": "ICPRAI 2024",
+        "year": 2024,
+        "tags": [
+            "LLM"
+        ]
+    },
+    {
+        "title": "Querying Easily Flip-flopped Samples for Deep Active Learning",
+        "authors": "Seong Jin Cho, Gwangsu Kim, Junghyun Lee, Jinwoo Shin, Chang D. Yoo",
+        "venue": "ICLR 2024 (International Conference on Learning Representations)",
+        "badge": "ICLR 2024",
+        "year": 2024,
+        "tags": [
+            "Active Learning"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2401.09787",
+            "Slides": "https://iclr.cc/virtual/2024/poster/18579"
+        }
+    },
+    {
+        "title": "Progressive Fourier Neural Representation for Sequential Video Compilation",
+        "authors": "Haeyong Kang, Jaehong Yoon, DaHyun Kim, Sung Ju Hwang, Chang D. Yoo",
+        "venue": "ICLR 2024(International Conference on Learning Representations)",
+        "badge": "ICLR 2024",
+        "year": 2024,
+        "tags": [
+            "INR"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2401.09787",
+            "Slides": "https://arxiv.org/pdf/2306.11305"
+        }
+    },
+    {
+        "title": "C-TPT: Calibrated Test-Time Prompt Tuning for Vision-Language Models via Text Feature Dispersion",
+        "authors": "Hee Suk Yoon*, Eunseop Yoon*, Joshua Tian Jin Tee, Mark Hasegawa-Johnson, Yingzhen Li, Chang D. Yoo,",
+        "venue": "ICLR 2024 (International Conference on Learning Representations)",
+        "badge": "ICLR 2024",
+        "year": 2024,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2403.14119",
+            "Code": "https://github.com/hee-suk-yoon/C-TPT"
+        }
+    },
+    {
+        "title": "Unsupervised Speech Recognition with N-Skipgram and Positional Unigram Matching",
+        "authors": "Liming Wang, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ICASSP 2024 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2024",
+        "year": 2024,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2310.02382"
+        }
+    },
+    {
+        "title": "G2PU: Grapheme-to-Phoneme Transducer with Speech Units",
+        "authors": "Heting Gao, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ICASSP 2024 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2024",
+        "year": 2024,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://ieeexplore.ieee.org/document/10448105"
+        }
+    },
+    {
+        "title": "ADAMER-CTC: Connectionist Temporal Classification with Adaptive Maximum Entropy Regularization for Automatic Speech Recognition",
+        "authors": "SooHwan Eom, Eunseop Yoon, Hee Suk Yoon, Chanwoo Kim, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ICASSP 2024 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2024",
+        "year": 2024,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2403.11578"
+        }
+    },
+    {
+        "title": "Wavelet-Guided Acceleration of Text Inversion in Diffusion-Based Image Editing",
+        "authors": "Gwanhyeong Koo, Sunjae Yoon, Chang D. Yoo",
+        "venue": "ICASSP 2024 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2024",
+        "year": 2024,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2401.09794"
+        }
+    },
+    {
+        "title": "SimPSI: A Simple Strategy to Preserve Spectral Information in Time Series Data Augmentation",
+        "authors": "Hyun Ryu, Sunjae Yoon, Hee Suk Yoon, Eunseop Yoon, Chang D. Yoo",
+        "venue": "AAAI 2024 (AAAI Conference on Artificial Intelligence)",
+        "badge": "AAAI 2024",
+        "year": 2024,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2312.05790",
+            "Code": "https://github.com/Hyun-Ryu/simpsi"
+        }
+    },
+    {
+        "title": "Efficient Latent Variable Modeling for Knowledge-Grounded Dialogue Generation",
+        "authors": "Gunsoo Han, Daejin Jo, Daniel Wontae Nam, Eunseop Yoon, Taehwan Kwon, Seungeun Rho, Kyoung-Woon On, Chang D. Yoo, Sungwoong Kim",
+        "venue": "EMNLP 2023 (The Conference on Empirical Methods in Natural Language Processing, Long Paper, Findings)",
+        "badge": "EMNLP 2023",
+        "year": 2023,
+        "tags": [
+            "LLM"
+        ]
+    },
+    {
+        "title": "HEAR: Hearing Enhanced Audio Response for Video-grounded Dialogue",
+        "authors": "Sunjae Yoon, Dahyun Kim, Eunseop Yoon, Hee Suk Yoon, Junyeong Kim, Chang D. Yoo",
+        "venue": "EMNLP 2023 (The Conference on Empirical Methods in Natural Language Processing, Long Paper, Findings)",
+        "badge": "EMNLP 2023",
+        "year": 2023,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "Fast and Memory-Efficient Uncertainty-Aware Framework for Offline Reinforcement Learning with Rank One MIMO Q network",
+        "authors": "Thanh Nguyen, Tung Luu, Chang D. Yoo",
+        "venue": "IROS Workshop 2023, Spotlight",
+        "badge": "IROS Workshop 2023",
+        "year": 2023,
+        "tags": [
+            "Physical AI"
+        ]
+    },
+    {
+        "title": "SCANet: Scene Complexity Aware Network for Weakly-supervised Video Moment Retrieval",
+        "authors": "Sunjae Yoon, Gwanhyeong Koo, Dahyun Kim, Chang D. Yoo",
+        "venue": "ICCV 2023 (International Conference on Computer Vision)",
+        "badge": "ICCV 2023",
+        "year": 2023,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "One-Shot Exemplification Modeling via Latent Sense Representations",
+        "authors": "John Harvill, Hee Suk Yoon, Eunseop Yoon, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "RepL4NLP 2023 (ACL 2023 Workshop on Representation Learning for NLP)",
+        "badge": "RepL4NLP 2023",
+        "year": 2023,
+        "tags": [
+            "LLM"
+        ]
+    },
+    {
+        "title": "Mitigating the Exposure Bias in Sentence-Level Grapheme-to-Phoneme (G2P) Transduction",
+        "authors": "Eunseop Yoon*, Hee Suk Yoon*, Dhananjaya Gowda, SooHwan Eom, Daehyeok Kim, John Harvill, Heting Gao, Mark Hasegawa-Johnson, Chanwoo Kim, Chang D. Yoo",
+        "venue": "INTERSPEECH 2023",
+        "year": 2023,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "A Theory of Unsupervised Speech Recognition",
+        "authors": "Liming Wang, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ACL 2023 (Association for Computational Linguistics, Long Paper)",
+        "badge": "ACL 2023",
+        "year": 2023,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Speak, Decipher and Sign: Toward Unsupervised Speech-to-Sign Language Recognition",
+        "authors": "Liming Wang, Junrui Ni, Heting Gao, Jialu Li, Kai Chieh Chang, Xulin Fan, Junkai Wu, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ACL 2023 (Association for Computational Linguistics, Long Paper, Findings)",
+        "badge": "ACL 2023",
+        "year": 2023,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Information-Theoretic Adversarial Prompt Tuning for Enhanced Non-Native Speech Recognition",
+        "authors": "Eunseop Yoon*, Hee Suk Yoon*, John Harvill, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ACL 2023 (Association for Computational Linguistics, Short Paper, Findings)",
+        "badge": "ACL 2023",
+        "year": 2023,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Counterfactual Two-stage Debiasing for Video Corpus Moment Retrieval",
+        "authors": "Sunjae Yoon, Ji Woo Hong, SooHwan Eom, Hee Suk Yoon, Eunseop Yoon, Daehyeok Kim, Junyeong Kim, Chanwoo Kim, Chang D. Yoo",
+        "venue": "ICASSP 2023 (The International Conference on Acoustics, Speech, & Signal Processing), Oral",
+        "badge": "Oral",
+        "year": 2023,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "On the Soft-Subnetwork for Few-Shot Class Incremental Learning",
+        "authors": "Haeyong Kang, Jaehong Yoon, Sultan Rizky Hikmawan Madjid, Sung Ju Hwang, Chang D. Yoo",
+        "venue": "ICLR 2023 (International Conference on Learning Representations)",
+        "badge": "ICLR 2023",
+        "year": 2023,
+        "tags": [
+            "Continual Learning"
+        ]
+    },
+    {
+        "title": "ESD: Expected Squared Difference as a Tuning-Free Trainable Calibration Measure",
+        "authors": "Hee Suk Yoon*, Joshua Tian Jin Tee*, Eunseop Yoon, Sunjae Yoon, Gwangsu Kim, Yingzhen Li, Chang D. Yoo",
+        "venue": "ICLR 2023 (International Conference on Learning Representations)",
+        "badge": "ICLR 2023",
+        "year": 2023,
+        "tags": [
+            "Calibration"
+        ],
+        "links": {
+            "PDF": "/media/papers/conferences-154.pdf"
+        }
+    },
+    {
+        "title": "Information-Theoretic Text Hallucination Reduction for Video-grounded Dialogue",
+        "authors": "Sunjae Yoon, Eunseop Yoon, Hee Suk Yoon, Junyeong Kim, Chang D. Yoo",
+        "venue": "EMNLP 2022 (The Conference on Empirical Methods in Natural Language Processing, Long Paper)",
+        "badge": "EMNLP 2022",
+        "year": 2022,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "SMSMix: Sense Maintained Sentence Mixup for Word Sense Disambiguation",
+        "authors": "Hee Suk Yoon, Eunseop Yoon, John Harvill, Sunjae Yoon, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "EMNLP 2022 (The Conference on Empirical Methods in Natural Language Processing, Short Paper, Findings)",
+        "badge": "EMNLP 2022",
+        "year": 2022,
+        "tags": [
+            "NLP"
+        ]
+    },
+    {
+        "title": "Selective Query-guided Debiasing for Video Corpus Moment Retrieval",
+        "authors": "Sunjae Yoon, Ji Woo Hong, Eunseop Yoon, DaHyun Kim, Junyeong Kim, Hee Suk Yoon, Chang D. Yoo",
+        "venue": "ECCV 2022 (European Conference on Computer Vision)",
+        "badge": "ECCV 2022",
+        "year": 2022,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "Decoupled Adversarial Contrastive Learning for Self-supervised Adversarial Robustness",
+        "authors": "Chaoning Zhang, Kang Zhang, Chenshuang Zhang, Axi Niu, Jiu Feng, Chang D. Yoo, In So Kweon",
+        "venue": "ECCV 2022 (European Conference on Computer Vision), Oral (top 2.7%)",
+        "badge": "ECCV 2022",
+        "year": 2022,
+        "tags": [
+            "Contrastive Learning"
+        ]
+    },
+    {
+        "title": "Forget-free Continual Learning with Winning Subnetworks",
+        "authors": "Haeyong Kang, Rusty John Lloyd Mina, Sultan Rizky Hikmawan Madjid, Jaehong Yoon, Mark Hasegawa-Johnson, Sung Ju Hwang, Chang D. Yoo",
+        "venue": "ICML 2022 (International Conference on Machine Learning), Spotlight",
+        "badge": "ICML 2022",
+        "year": 2022,
+        "tags": [
+            "Continual Learning"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2303.14962",
+            "Code": "https://github.com/ihaeyong/WSN",
+            "Slides": "https://icml.cc/media/icml-2022/Slides/17874_IbOCPzd.pdf"
+        }
+    },
+    {
+        "title": "SoftGroup for 3D Instance Segmentation on Point Clouds",
+        "authors": "Thang Vu, Kookhoi Kim, Tung Luu, Thanh Nguyen, Chang D. Yoo",
+        "venue": "CVPR 2022 (Computer Vision and Pattern Recognition), Oral (top 4%)",
+        "badge": "CVPR 2022",
+        "year": 2022,
+        "tags": [
+            "3D Segmentation"
+        ]
+    },
+    {
+        "title": "Towards Understanding and Simplifying MoCo: Dual Temperature Helps Contrastive Learning without Many Negative Samples",
+        "authors": "Chaoning Zhang*, Kang Zhang*, Trung Pham*, Axi Niu, Zhinan Qiao, Chang D. Yoo",
+        "venue": "CVPR 2022 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2022",
+        "year": 2022,
+        "tags": [
+            "Contrastive Learning"
+        ]
+    },
+    {
+        "title": "Self-supervised Semantic-driven phoneme Discovery for Zero-resource Speech Recognition",
+        "authors": "Liming Wang, Mark Hasegawa, Chang D. Yoo",
+        "venue": "ACL 2022 (Association for Computational Linguistics, Long Paper)",
+        "badge": "ACL 2022",
+        "year": 2022,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "How Does SimSiam Avoid Collapse Without Negative Samples? Towards a Unified Understanding of Progress in SSL",
+        "authors": "Chaoning Zhang, Kang Zhang, Chenshuang Zhang, Trung X. Pham, Chang D. Yoo",
+        "venue": "ICLR 2022 (International Conference on Learning Representations)",
+        "badge": "ICLR 2022",
+        "year": 2022,
+        "tags": [
+            "Self-Supervised Learning"
+        ]
+    },
+    {
+        "title": "Fast and Efficient MMD-based Fair PCA via Optimization over Stiefel Manifold",
+        "authors": "Junghyun Lee, Gwangsu Kim, Matt Olfat, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "AAAI 2022 (AAAI Conference on Artificial Intelligence)",
+        "badge": "AAAI 2022",
+        "year": 2022,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Worldly Wise (WoW)-Cross-Lingual Knowledge Fusion for Fact-based Visual Spoken-Question Answering",
+        "authors": "Kiran Ramnath, Leda Sari, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "NAACL 2021 (Annual Conference of the North American Chapter of the Association for Computational Linguistics)",
+        "badge": "NAACL 2021",
+        "year": 2021,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "Structured Co-reference Graph Attention for Video-grounded Dialogue",
+        "authors": "Junyeong Kim, Sunjae Yoon, DaHyun Kim, Chang D. Yoo",
+        "venue": "AAAI 2021 (AAAI Conference on Artificial Intelligence)",
+        "badge": "AAAI 2021",
+        "year": 2021,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "Semantic Grouping Network for Video Captioning",
+        "authors": "Hobin Ryu, Sunghun Kang, Haeyoung Kang, Chang D. Yoo",
+        "venue": "AAAI 2021 (AAAI Conference on Artificial Intelligence)",
+        "badge": "AAAI 2021",
+        "year": 2021,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "SCNet: Training Inference Sample Consistency for Instance Segmentation",
+        "authors": "Thang Vu, Haeyong Kang, Chang D. Yoo",
+        "venue": "AAAI 2021 (AAAI Conference on Artificial Intelligence)",
+        "badge": "AAAI 2021",
+        "year": 2021,
+        "tags": [
+            "Segmentation"
+        ]
+    },
+    {
+        "title": "Frame-Level Stutter Detection",
+        "authors": "Harvil John Bowman, Chang D. Yoo, Mark Hasegawa-Johnson",
+        "venue": "INTERSPEECH 2022",
+        "year": 2022,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Semantic Association Network for Video Corpus Moment Retrieval",
+        "authors": "Dahyun Kim, Sunjae Yoon, Ji Woo Hong, Chang D. Yoo",
+        "venue": "ICASSP 2022 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2022",
+        "year": 2022,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/Semantic_Association.pdf"
+        }
+    },
+    {
+        "title": "Sample-efficient Reinforcement Learning Representation Learning with Curiosity Contrastive Forward Dynamics Model",
+        "authors": "Thanh Nguyen*, Tung Luu*, Thang Vu, Chang D. Yoo",
+        "venue": "IROS 2021 (The 2021 IEEE/RSJ International Conference on Intelligent Robots and Systems)",
+        "badge": "IROS 2021",
+        "year": 2021,
+        "tags": [
+            "Reinforcement Learning"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/2103.08255.pdf",
+            "Code": "https://github.com/thanhkaist/CCFDM1"
+        }
+    },
+    {
+        "title": "Weakly-Supervised Moment Retrieval Network for Video Corpus Moment Retrieval",
+        "authors": "Sunjae Yoon*, Dahyun Kim*, Ji Woo Hong, Junyeong Kim, Kookhoi Kim, Chang D. Yoo",
+        "venue": "ICIP 2021 (International Conference on Image Processing)",
+        "badge": "ICIP 2021",
+        "year": 2021,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/WMRN.pdf",
+            "Code": "https://github.com/dbstjswo505/WMRN"
+        }
+    },
+    {
+        "title": "Learning Imbalance Datasets with Maximum Margin Loss",
+        "authors": "Haeyoung Kang, Thang Vu, Chang D. Yoo",
+        "venue": "ICIP 2021 (International Conference on Image Processing)",
+        "badge": "ICIP 2021",
+        "year": 2021,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/Learning.pdf"
+        }
+    },
+    {
+        "title": "Sphererpn: Learning Spheres For High-Quality Region Proposals On 3d Point Clouds Object Detection",
+        "authors": "Thang Vu, Kookhoi Kim, Haeyoung Kang, Xuan Thanh Nguyen, Tung M. Luu, Chang D. Yoo",
+        "venue": "ICIP 2021 (International Conference on Image Processing)",
+        "badge": "ICIP 2021",
+        "year": 2021,
+        "tags": [
+            "3D Segmentation"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/Sphererpn.pdf",
+            "Code": "https://github.com/thangvubk/SphereRPN"
+        }
+    },
+    {
+        "title": "Robust MAML: Prioritization Task Buffer with Adaptive Learning Process For Model-Agnostic Meta-Learning",
+        "authors": "Thanh Nguyen, Tung Luu, Trung Pham, Sanzhar Rakhimkul, Chang D. Yoo",
+        "venue": "ICASSP 2021 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2021",
+        "year": 2021,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/robust-maml.pdf"
+        }
+    },
+    {
+        "title": "Synthesis of New Words for Improved Dysarthric Speech Recognition on an Expanded Vocabulary",
+        "authors": "John Harvill, Dias Issa, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "ICASSP 2021 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2021",
+        "year": 2021,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/4609.pdf"
+        }
+    },
+    {
+        "title": "VLANet: Video-Language Alignment Network for Weakly-Supervised Video Moment Retrieval",
+        "authors": "Minuk Ma*, Sunjae Yoon*, Junyeong Kim, Youngjoon Lee, Sunghun Kang, Chang D. Yoo",
+        "venue": "ECCV 2020 (European Conference on Computer Vision)",
+        "badge": "ECCV 2020",
+        "year": 2020,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/6051.pdf"
+        }
+    },
+    {
+        "title": "Learning Augmentation Network via Influence Functions",
+        "authors": "Donghoon Lee, Hyunsin Park, Trung Pham, Chang D. Yoo",
+        "venue": "CVPR 2020 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2020",
+        "year": 2020,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/CVPR2020_dhlee_camera_ready.pdf"
+        }
+    },
+    {
+        "title": "Modality Shifting Attention Network for Multi-modal Video Question Answering",
+        "authors": "Junyeong Kim, Minuk Ma, Trung X. Pham, Kyungsu Kim, Chang D. Yoo",
+        "venue": "CVPR 2020 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2020",
+        "year": 2020,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/00428.pdf"
+        }
+    },
+    {
+        "title": "GAPNet: Generic-Attribute-Pose Network for Fine-Grained Visual Categorization Using Multi-Attribute Attention Module",
+        "authors": "Minjeong Ju, Hobin Ryu, Sangkeun Moon, Chang D. Yoo",
+        "venue": "ICIP 2020 (International Conference on Image Processing)",
+        "badge": "ICIP 2020",
+        "year": 2020,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/8/87/ICIP20_GAPNET.pdf"
+        }
+    },
+    {
+        "title": "Cascade RPN: Delving into High-Quality Region Proposal Network with Adaptive Convolution",
+        "authors": "Thang Vu, Hyunjun Jang, Trung X. Pham, Chang D. Yoo",
+        "venue": "NeurIPS 2019 (Neural Information Processing Systems), Spotlight (164/6,743 = 2.4%)",
+        "badge": "NeurIPS 2019",
+        "year": 2019,
+        "tags": [
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Few-Shot Associative Domain Adaptation for Surface Normal Estimation",
+        "authors": "Haeyong Kang, Gwangsu Kim, Chang D. Yoo",
+        "venue": "ICIP 2019 (International Conference on Image Processing)",
+        "badge": "ICIP 2019",
+        "year": 2019,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/5/51/ICIP2019_haeyong.pdf"
+        }
+    },
+    {
+        "title": "Gaining Extra Supervision via Multi-task learning for Multi-Modal Video Question Answering",
+        "authors": "Junyeong Kim, Minuk Ma, Kyungsu Kim, Sunjin Kim, Chang D. Yoo",
+        "venue": "IJCNN 2019 (International Joint Conference on Neural Networks)",
+        "badge": "IJCNN 2019",
+        "year": 2019,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/9/9a/Ijcnn.pdf"
+        }
+    },
+    {
+        "title": "Edge-Labeling Graph Neural Network for Few-shot Learning",
+        "authors": "Jongmin Kim, Taesup Kim, Sungwoong Kim, Chang D. Yoo",
+        "venue": "CVPR 2019 (Computer Vision and Pattern Recognition), Oral (288/5,160 = 5.6%)",
+        "badge": "CVPR 2019",
+        "year": 2019,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "https://openaccess.thecvf.com/content_CVPR_2019/papers/Kim_Edge-Labeling_Graph_Neural_Network_for_Few-Shot_Learning_CVPR_2019_paper.pdf"
+        }
+    },
+    {
+        "title": "Progressive Attention Memory Network for Movie Story Question Answering",
+        "authors": "Junyeong Kim, Minuk Ma, Kyungsu Kim, Sunjin Kim, Chang D. Yoo",
+        "venue": "CVPR 2019 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2019",
+        "year": 2019,
+        "tags": [
+            "Multimodal AI"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/4/42/PAMN.pdf"
+        }
+    },
+    {
+        "title": "ImaGAN: Unsupervised Training of Conditional Joint CycleGAN for Transferring Style with Core Structures in Content Preserved",
+        "authors": "Kangmin Bae, Minuk Ma, Hyunjun Jang, Minjeong Ju, Hyoungwoo Park, Chang D. Yoo",
+        "venue": "ACCV 2018 (Asian Conference on Computer Vision)",
+        "badge": "ACCV 2018",
+        "year": 2018,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/e/eb/ImaGAN.pdf"
+        }
+    },
+    {
+        "title": "Perception-enhanced image super-resolution via relativistic generative adversarial networks",
+        "authors": "Thang Vu, Tung M. Luu, Chang D. Yoo",
+        "venue": "ECCV Workshop 2018 (Perceptual Image Restoration and Manipulation Workshop and Challenge, European Conference on Computer Vision)",
+        "badge": "ECCV Workshop 2018",
+        "year": 2018,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/2/21/Vu_Perception-Enhanced_Image_Super-Resolution_via_Relativistic_Generative_Adversarial_Networks_ECCVW_2018_paper.pdf"
+        }
+    },
+    {
+        "title": "Pivot Correlational Neural Network for Multimodal Video Categorization",
+        "authors": "Sunghun Kang, Junyeong Kim, Hyunsoo Choi, Sungjin Kim, Chang D. Yoo",
+        "venue": "ECCV 2018 (European Conference on Computer Vision)",
+        "badge": "ECCV 2018",
+        "year": 2018,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/c/c5/Sunghun_Kang_Pivot_Correlational_Neural_ECCV_2018_paper.pdf"
+        }
+    },
+    {
+        "title": "Action Recognition: First-And Second-Order 3D Feature in Bi-Directional Attention Network",
+        "authors": "Oh Chulkwon, Junyeong Kim, Chang D. Yoo",
+        "venue": "ICIP 2018 (International Conference on Image Processing)",
+        "badge": "ICIP 2018",
+        "year": 2018,
+        "tags": [
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Neural Network-based Autonomous Navigation for a Homecare Mobile Robot",
+        "authors": "Byung Soo, ByungSoo Ko, HoJin Choi, Chansol Hong, Jong-Hwan Kim, Oh Chul Kwon, Chang D. Yoo",
+        "venue": "BigComp 2017 (IEEE International Conference on Big Data and Smart Computing)",
+        "badge": "BigComp 2017",
+        "year": 2017,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Content Adaptive Video Summarization using Spatio-Temporal Feature",
+        "authors": "Hyunwoo Nam, Chang D. Yoo",
+        "venue": "ICIP 2017 (International Conference on Image Processing)",
+        "badge": "ICIP 2017",
+        "year": 2017,
+        "tags": [
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Deep Partial Person Re-identification via Attention Model",
+        "authors": "Junyeong Kim, Chang D. Yoo",
+        "venue": "ICIP 2017 (International Conference on Image Processing)",
+        "badge": "ICIP 2017",
+        "year": 2017,
+        "tags": [
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Melody extraction and detection through LSTM-RNN with harmonic sum loss",
+        "authors": "Hyunsin Park, Chang D. Yoo",
+        "venue": "ICASSP 2017 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2017",
+        "year": 2017,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Driver drowsiness detection system based on feature representation learning using various deep workshops",
+        "authors": "Sanghyuk Park, Fei Pan, Sunghun Kang, Chang D. Yoo",
+        "venue": "ACCV Workshop 2016 (The ACCV on Driver Drowsiness Detection from Video)",
+        "badge": "ACCV Workshop 2016",
+        "year": 2016,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Driver drowsiness detection.pdf"
+        }
+    },
+    {
+        "title": "Multimodal Representation: Kneser-Ney Smoothing/Skip-gram based Neural Language Model",
+        "authors": "Mingoo Song, Chang D. Yoo",
+        "venue": "ICIP 2016 (International Conference on Image Processing)",
+        "badge": "ICIP 2016",
+        "year": 2016,
+        "tags": [
+            "NLP"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/MULTIMODAL REPRESENTAION KNESER-NEY.pdf"
+        }
+    },
+    {
+        "title": "Dense image registration and deformable surface reconstruction in presence of occlusions and minimal texture",
+        "authors": "DatTien Ngo*, Sanghuyk Park*, Anne Jorstad, Alberto Crivellaro, Chang D. Yoo, Pascal Fua",
+        "venue": "ICCV 2015 (International Conference on Computer Vision)",
+        "badge": "ICCV 2015",
+        "year": 2015,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Dense_image_registration.pdf"
+        }
+    },
+    {
+        "title": "Segment-wise Online Learning based on Greedy Algorithm For Real-time Multi-target Tracking",
+        "authors": "Changhoon Lee, Chang D. Yoo",
+        "venue": "ICIP 2015 (International Conference on Image Processin)",
+        "badge": "ICIP 2015",
+        "year": 2015,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Segment-wise_Online_Learning.pdf"
+        }
+    },
+    {
+        "title": "Face attribute classification using attribute-aware correlation map and gated convolutional neural networks",
+        "authors": "Sunghun Kang, Donghoon Lee, Chang D. Yoo",
+        "venue": "ICIP 2015 (International Conference on Image Processin)",
+        "badge": "ICIP 2015",
+        "year": 2015,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Face_attribute_classification.pdf"
+        }
+    },
+    {
+        "title": "Face Alignment Using Cascade Gaussian Process Regression Trees",
+        "authors": "Donghoon Lee, Hyunsin Park, Chang D. Yoo",
+        "venue": "CVPR 2015 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2015",
+        "year": 2015,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Face_Alignment_Using.pdf"
+        }
+    },
+    {
+        "title": "Face Detection using Local Hybrid Patterns",
+        "authors": "Chulhee Yun, Donghoon Lee, Chang D. Yoo",
+        "venue": "ICASSP 2015 (The International Conference on Acoustics, Speech, & Signal Processing)",
+        "badge": "ICASSP 2015",
+        "year": 2015,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Face_Detection_using.pdf"
+        }
+    },
+    {
+        "title": "Joint Estimation of Pose and Face Landmark",
+        "authors": "Donghoon Lee, Junyoung Chung, Chang D. Yoo",
+        "venue": "ACCV 2014 (Asian Conference on Computer Vision)",
+        "badge": "ACCV 2014",
+        "year": 2014,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Joint_Estimation_of.pdf"
+        }
+    },
+    {
+        "title": "Greedy algorithm for Real-time Multi-object Tracking",
+        "authors": "Tae-Ho Kim, Changhoon Lee, Chang D. Yoo",
+        "venue": "ICIP 2014 (International Conference on Image Processing)",
+        "badge": "ICIP 2014",
+        "year": 2014,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Greedy_algorithm_for.pdf"
+        }
+    },
+    {
+        "title": "A hierarchical structured dictionary algorithm for classification",
+        "authors": "Jaesik Yoon, Jin Ho Choi, Chang D. Yoo",
+        "venue": "ICIP 2014 (International Conference on Image Processing)",
+        "badge": "ICIP 2014",
+        "year": 2014,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_hierarchical_structured.pdf"
+        }
+    },
+    {
+        "title": "Salient object detection using bipartite dictionary",
+        "authors": "Yuna Seo, Donghoon Lee, Chang D. Yoo",
+        "venue": "ICIP 2014 (International Conference on Image Processing)",
+        "badge": "ICIP 2014",
+        "year": 2014,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Salient_object_detection.pdf"
+        }
+    },
+    {
+        "title": "Joint Learning of Foreground Region Labeling and Depth Ordering",
+        "authors": "Young-Joo Seo, Jongmin Kim, Hoyong Jang, Tae-Ho Kim, Chang D. Yoo",
+        "venue": "ICASSP 2014 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2014",
+        "year": 2014,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Joint_Learning_of.pdf"
+        }
+    },
+    {
+        "title": "Image denoising via energy oriented sparse representation",
+        "authors": "Kang J., Jang H., Yoo Ch. D.",
+        "venue": "PRIA 2013 (11th International Conference on Pattern Recognition and Image Analysis, Russia)",
+        "badge": "PRIA 2013",
+        "year": 2013,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Image_Denoising_VIA.pdf"
+        }
+    },
+    {
+        "title": "Complex scene analysis using hierarchical sparse concept representation",
+        "authors": "Park S., Yoon J., Yoo Ch. D., Kwon J.",
+        "venue": "PRIA 2013 (11th International Conference on Pattern Recognition and Image Analysis, Russia)",
+        "badge": "PRIA 2013",
+        "year": 2013,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Complex_Scene_Analysis.pdf"
+        }
+    },
+    {
+        "title": "Joint Kernel Learning for Supervised Image Segmentation",
+        "authors": "Jongmin Kim, Sanghyuk Park, Youngju Seo, Sungrack Yun, Chang D. Yoo",
+        "venue": "ACCV 2012 (Asian Conference on Computer Vision, Daejeon, Korea, November 2012)",
+        "badge": "ACCV 2012",
+        "year": 2012,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Joint_Kernel_Learning.pdf"
+        }
+    },
+    {
+        "title": "Sparsity sharing embedding for face verification",
+        "authors": "Donghoon Lee, Hyunsin Park, Junyoung Chung, Youngook Song, Chang D. Yoo",
+        "venue": "ACCV 2012 (Asian Conference on Computer Vision, Daejeon, Korea, November 2012)",
+        "badge": "ACCV 2012",
+        "year": 2012,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Sparsity_sharing_embedding.pdf"
+        }
+    },
+    {
+        "title": "Phoneme Classification using Constrained Variational Gaussian Process Dynamical System",
+        "authors": "Hyunsin Park, Sungrack Yun, Jongmin Kim, Sanghyuk Park, Chang D. Yoo",
+        "venue": "NeurIPS 2012 (Neural Information Processing Systems)",
+        "badge": "NeurIPS 2012",
+        "year": 2012,
+        "tags": [
+            "Bayesian Analysis"
+        ],
+        "links": {
+            "PDF": "http://books.nips.cc/papers/files/nips25/Phoneme_Classification_using.pdf"
+        }
+    },
+    {
+        "title": "Higher-Order Correlation Clustering for Image Segmentation",
+        "authors": "Sungwoong Kim, Sebastian Nowozin, Pushmeet Kohli, Chang D. Yoo",
+        "venue": "NeurIPS 2011 (Neural Information Processing Systems)",
+        "badge": "NeurIPS 2011",
+        "year": 2011,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Higher-Order_Correlation.pdf"
+        }
+    },
+    {
+        "title": "Melody Extraction based on Harmonic Coded Structure",
+        "authors": "Sihyun Joo, Sanghun Park, Seokhwan Jo, Chang D. Yoo",
+        "venue": "ISMIR 2011 (International Society for Music Information Retrieval Conference, Miami, USA, October 2011)",
+        "badge": "ISMIR 2011",
+        "year": 2011,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Melody_Extraction_based.pdf"
+        }
+    },
+    {
+        "title": "Underdetermined Convolutive BSS based on a Novel Mixing Matrix Estimation and MMSE based Source Estimation",
+        "authors": "Janghoon Cho, Jinho Choi, Chang D. Yoo",
+        "venue": "MLSP 2011 (IEEE International Workshop on Machine Learning for Signal Processing, Beijing, China, September 2011)",
+        "badge": "MLSP 2011",
+        "year": 2011,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Underdetermined_Convolutive_BSS_based.pdf"
+        }
+    },
+    {
+        "title": "A High Resolution Multiple Source Localization based on Generalized Cumulant Structure (GCS) Matrix",
+        "authors": "Jinho Choi, Chang D. Yoo",
+        "venue": "Interspeech 2011 (Interspeech, Florence, Italy, August 2011)",
+        "badge": "Interspeech 2011",
+        "year": 2011,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_High_Resolution.pdf"
+        }
+    },
+    {
+        "title": "Music Plagiarism Detection System",
+        "authors": "Juwan Lee, Sanghun Park, Seokhwan Jo, Chang D. Yoo",
+        "venue": "ITC-CSCC 2011 (The 26th International Technical Conference on Circuits/Systems, Computers and Communications, Gyeongju, Korea, June 2011)",
+        "badge": "ITC-CSCC 2011",
+        "year": 2011,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Efficient Drowsiness Detection Algorithm for Active Safety Driving System",
+        "authors": "Sanghyuk Park, Sungrack Yun, Donghoon Lee, Chang D. Yoo",
+        "venue": "ITC-CSCC 2011 (The 26th International Technical Conference on Circuits/Systems, Computers and Communications, Gyeongju, Korea, June 2011)",
+        "badge": "ITC-CSCC 2011",
+        "year": 2011,
+        "tags": [
+            "Computer Vision"
+        ]
+    },
+    {
+        "title": "Variable Grouping for Energy Minimization",
+        "authors": "Taesup Kim, Pushmeet Kohli, Sebastian Nowozin, Chang D. Yoo",
+        "venue": "CVPR 2011 (Computer Vision and Pattern Recognition)",
+        "badge": "CVPR 2011",
+        "year": 2011,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Variable_Grouping_for.pdf"
+        }
+    },
+    {
+        "title": "Learning a Discriminative Visual Codebook using Homonym Scheme",
+        "authors": "SeungRyul Baek, Chang D. Yoo, Sungrack Yun",
+        "venue": "ICASSP 2011 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2011",
+        "year": 2011,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Learning_a_Discriminative.pdf"
+        }
+    },
+    {
+        "title": "ν-Structured Support Vector Machines",
+        "authors": "Sungwoong Kim, Jongmin Kim, Sungrack Yun, Chang D. Yoo",
+        "venue": "MLSP 2010 (IEEE International Workshop on Machine Learning for Signal Processing, Kittila, Finland, August-September 2010)",
+        "badge": "MLSP 2010",
+        "year": 2010,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/ν-Structured_Support_Vector.pdf"
+        }
+    },
+    {
+        "title": "Melody pitch estimation based on range estimation and candidate extraction using harmonic structure model",
+        "authors": "Seokhwan Jo, Sihyun Joo, Chang D. Yoo",
+        "venue": "Interspeech 2010 (Interspeech, Makuhari, Japan, September 2010)",
+        "badge": "Interspeech 2010",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Melody_pitch_estimation.pdf"
+        }
+    },
+    {
+        "title": "A Maximum a Posteriori Sound Source Localization in Reverberant and Noisy Conditions",
+        "authors": "Jinho Choi, Chang D. Yoo",
+        "venue": "Interspeech 2010 (Interspeech, Makuhari, Japan, September 2010)",
+        "badge": "Interspeech 2010",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_Maximum_a_Posteriori.pdf"
+        }
+    },
+    {
+        "title": "An Image Fingerprinting System Based on Color Histogram of Affine Covariant Region",
+        "authors": "Jinho Choi, Dalwon Jang, Chang D. Yoo",
+        "venue": "ICEIC 2010 (International Conference on Electronics, Information and Communication, Cebu, Philippines, June-July 2010)",
+        "badge": "ICEIC 2010",
+        "year": 2010,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/An_Image_Fingerprinting.pdf"
+        }
+    },
+    {
+        "title": "Melody extraction from polyphonic audio based on particle filter",
+        "authors": "Seokhwan Jo, Chang D. Yoo",
+        "venue": "ISMIR 2010 (International Society for Music Information Retrieval Conference, Utrecht, Netherlands, August 2010)",
+        "badge": "ISMIR 2010",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Melody_extraction_from.pdf"
+        }
+    },
+    {
+        "title": "Large margin training of semi-Markov model for phonetic recognition",
+        "authors": "Sungwoong Kim, Sungrack Yun, Chang D. Yoo",
+        "venue": "ICASSP 2010 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2010",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Large_margin_training.pdf"
+        }
+    },
+    {
+        "title": "Parametric emotional singing voice synthesis",
+        "authors": "Younsung Park, Sungrack Yun, Chang D. Yoo",
+        "venue": "ICASSP 2010 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2010",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Parametric_emotional_singing.pdf"
+        }
+    },
+    {
+        "title": "Music information retrieval using novel features and a weighted voting method",
+        "authors": "Dalwon Jang, Chang D. Yoo",
+        "venue": "ISIE 2009 (IEEE International Symposium on Industrial Electronics, Seoul, Korea, July 2009)",
+        "badge": "ISIE 2009",
+        "year": 2009,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Margin-Enhanced Maximum Mutual Information Estimation for Hidden Markov Models",
+        "authors": "Sungwoong Kim, Sungrack Yun, Chang D. Yoo",
+        "venue": "ISIE 2009 (IEEE International Symposium on Industrial Electronics, Seoul, Korea, July 2009)",
+        "badge": "ISIE 2009",
+        "year": 2009,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Humming-Based Human Verification and Identification",
+        "authors": "Minho Jin, Jaewook Kim, Chang D. Yoo",
+        "venue": "ICASSP 2009 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2009",
+        "year": 2009,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Humming-Based_Human.pdf"
+        }
+    },
+    {
+        "title": "Psychoacoustically Constrained and Distortion Minimized Speech Enhancement Algorithm",
+        "authors": "Seokhwan Jo, Chang D. Yoo",
+        "venue": "ICASSP 2009 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2009",
+        "year": 2009,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Psychoacoustically_Constrained_and_Distortion.pdf"
+        }
+    },
+    {
+        "title": "Speech Emotion Recognition Via A Max-margin Framework Incorporating A Loss Function Based on The Watson and Tellegen's Emotion Model",
+        "authors": "Sungrack Yun, Chang D. Yoo",
+        "venue": "ICASSP 2009 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2009",
+        "year": 2009,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Speech_Emotion_Recognition.pdf"
+        }
+    },
+    {
+        "title": "Fingerprint Matching Based on Distance Metric Learning",
+        "authors": "Dalwon Jang, Chang D. Yoo",
+        "venue": "ICASSP 2009 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2009",
+        "year": 2009,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Fingerprint Matching Based"
+        }
+    },
+    {
+        "title": "Robust Video Fingerprinting Based on 2D-OPCA of Affine Covariant Regions",
+        "authors": "Sunil Lee, Chang D. Yoo",
+        "venue": "ICIP 2008 (International Conference on Image Processing)",
+        "badge": "ICIP 2008",
+        "year": 2008,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Robust_Video_Fingerprinting_Based.pdf"
+        }
+    },
+    {
+        "title": "MUSIC GENRE CLASSIFICATION USING NOVEL FEATURES AND A WEIGHTED VOTING METHOD",
+        "authors": "Dalwon Jang, Minho Jin, Chang D. Yoo",
+        "venue": "ICME 2008 (IEEE International Conference on Multimedia and Expo, Hannover, Germany, June 2008)",
+        "badge": "ICME 2008",
+        "year": 2008,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/MUSIC_GENRE_CLASSIFICATION.pdf"
+        }
+    },
+    {
+        "title": "DEVELOPMENT OF A SIMPLE FREE VIEWPOINT VIDEO SYSTEM",
+        "authors": "Seokhwan Jo, Dohyun Lee, Yoonseob Kim, Chang D. Yoo",
+        "venue": "ICME 2008 (IEEE International Conference on Multimedia and Expo, Hannover, Germany, June 2008)",
+        "badge": "ICME 2008",
+        "year": 2008,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/DEVELOPMENT_OF_A_SIMPLE.pdf"
+        }
+    },
+    {
+        "title": "Robust Video Fingerprinting based on Affine Covariant Regions",
+        "authors": "Sunil Lee, Chang D. Yoo",
+        "venue": "ICASSP 2008 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2008",
+        "year": 2008,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Robust_Video_Fingerprinting_based_on.pdf"
+        }
+    },
+    {
+        "title": "Automatic Floating-point to Fixed-point Conversion for Speech Recognition in Fixed-point DSP",
+        "authors": "Sungrack Yun, Chang D. Yoo",
+        "venue": "ITC-CSCC 2007 (The 22nd International Technical Conference on Circuits/Systems, Computers and Communications, Busan, Korea) vol. 2, pp. 837-838, July 2007.",
+        "badge": "ITC-CSCC 2007",
+        "year": 2007,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "The p-Norm of Likelihood Difference Estimation Algorithm for Hidden Markov Models",
+        "authors": "Sungrack Yun, Chang D. Yoo",
+        "venue": "ITC-CSCC 2007 (The 22nd International Technical Conference on Circuits/Systems, Computers and Communications, Busan, Korea) vol. 3, pp. 1215-1216, July 2007.",
+        "badge": "ITC-CSCC 2007",
+        "year": 2007,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Temporal Dynamics for Spectral Sub-band Centroid Audio Fingerprints",
+        "authors": "Minho Jin, Chang D. Yoo",
+        "venue": "ICME 2007 (IEEE International Conference on Multimedia and Expo, Beijing, China) pp. 180-183, July 2007.",
+        "badge": "ICME 2007",
+        "year": 2007,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Temporal_Dynamics_for.pdf"
+        }
+    },
+    {
+        "title": "Boosted Binary Audio Fingerprint Based on Spectral Subband Moments",
+        "authors": "Sungwoong Kim, Chang D. Yoo",
+        "venue": "ICASSP 2007 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2007",
+        "year": 2007,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Boosted_Binary_Audio.pdf"
+        }
+    },
+    {
+        "title": "A Novel Adaptive Crosstalk Cancellation Using Psychoacoustic Model for 3D Audio",
+        "authors": "JunSeong Kim, SangGyun Kim, Chang D. Yoo",
+        "venue": "ICASSP 2007 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2007",
+        "year": 2007,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_novel_adaptive.pdf"
+        }
+    },
+    {
+        "title": "Speech Enhancement Based on the Decomposition of Speech into Deterministic and Stochastic Components and Psychoacoustic Model",
+        "authors": "Seokhwan Jo, Chang D. Yoo",
+        "venue": "ICASSP 2007 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2007",
+        "year": 2007,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Speech_Enhancement_Based_on.pdf"
+        }
+    },
+    {
+        "title": "Underdetermined Blind Source Separation Based on Generalized Gaussian Distribution",
+        "authors": "SangGyun Kim, Chang D. Yoo",
+        "venue": "MLSP 2006 (IEEE International Workshop on Machine Learning for Signal Processing, Maynooth, Ireland) pp. 103-108, September 2006.",
+        "badge": "MLSP 2006",
+        "year": 2006,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Underdetermined_blind_source.pdf"
+        }
+    },
+    {
+        "title": "Automatic Commercial Monitoring for TV Broadcasting Using Audio Fingerprinting",
+        "authors": "Dalwon Jang, Seungjae Lee, Jun Seok Lee, Minho Jin, Jin S. Seo, Sunil Lee, Chang D. Yoo",
+        "venue": "AES 2006 (29th Audio Engineering Society Conference, Seoul, Korea) pp. 38-43, September 2006.",
+        "badge": "AES 2006",
+        "year": 2006,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Automatic_Commercial_Monitoring.pdf"
+        }
+    },
+    {
+        "title": "Video Fingerprinting Based on Centroids of Gradient Orientations",
+        "authors": "Sunil Lee, Chang D. Yoo",
+        "venue": "ICASSP 2006 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2006",
+        "year": 2006,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Video_Fingerprinting_Based.pdf"
+        }
+    },
+    {
+        "title": "A Novel Embedding Method For an Anti-Collusion Fingerprinting by Embedding Both a Code and an Orthogonal Fingerprint",
+        "authors": "Dalwon Jang, Chang D. Yoo",
+        "venue": "ICASSP 2006 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2006",
+        "year": 2006,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_Novel_Embedding.pdf"
+        }
+    },
+    {
+        "title": "Syllable Lattice Based Re-Scoring For Speaker Verification",
+        "authors": "Minho Jin, Frank K. Soong, Chang D. Yoo",
+        "venue": "ICASSP 2006 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2006",
+        "year": 2006,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Audio_Fingerprinting_Based_on.pdf"
+        }
+    },
+    {
+        "title": "Audio Fingerprinting Based on Normalized Spectral Subband Centroids",
+        "authors": "Jin S. Seo, Minho Jin, Sunil Lee, Dalwon Jang, Seungjae Lee, Chang D. Yoo",
+        "venue": "ICASSP 2005 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2005",
+        "year": 2005,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Audio_Fingerprinting_Based_on.pdf"
+        }
+    },
+    {
+        "title": "An SVD-Based Watermarking Method for Image Content Authentication with Improved Security",
+        "authors": "Seungjae Lee, Dalwon Jang, Chang D. Yoo",
+        "venue": "ICASSP 2005 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2005",
+        "year": 2005,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/An_SVD-Based_Watermarking.pdf"
+        }
+    },
+    {
+        "title": "Blind Separation of Speech and Sub-Gaussian Signals in Underdetermined Case",
+        "authors": "SangGyun Kim, Chang D. Yoo",
+        "venue": "ICSLP 2004 (International Conference on Spoken Language Processing, Jeju, Korea) pp. 2861-2864, October 2004.",
+        "badge": "ICSLP 2004",
+        "year": 2004,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Hybrid Utterance Verification based on N-best Models and Model derived from Kullback-Leibler Divergence",
+        "authors": "Minho Jin, Gyucheol Jang, Sungrack Yun, Chang D. Yoo",
+        "venue": "ICSLP 2004 (International Conference on Spoken Language Processing, Jeju, Korea) pp. 1529-1532, October 2004.",
+        "badge": "ICSLP 2004",
+        "year": 2004,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Underdetermined Independent Component Analysis by Data Generation",
+        "authors": "SangGyun Kim, Chang D. Yoo",
+        "venue": "ICA 2004 (Independent Component Analysis and Blind Signal Separation, Granada, Spain) pp. 445-452, September 2004.",
+        "badge": "ICA 2004",
+        "year": 2004,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Underdetermined_Independent_Component.pdf"
+        }
+    },
+    {
+        "title": "Image watermarking based on scale-space representation",
+        "authors": "Jin S. Seo, Chang D. Yoo",
+        "venue": "IS&T/SPIE EI 2004 (IS&T/SPIE Electronic Imaging, San Jose, California, USA) vol. 5306, pp. 560-570, January 2004.",
+        "badge": "IS&T/SPIE EI 2004",
+        "year": 2004,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Image_watermarking_based_on.pdf"
+        }
+    },
+    {
+        "title": "Speaker Adaptation Based on Confidence-Weighted Training",
+        "authors": "Gyucheol Jang, Minho Jin, Chang D. Yoo",
+        "venue": "Eurospeech 2003 (Eurospeech, Geneva, Switzerland) pp. 1617-1620, September 2003.",
+        "badge": "Eurospeech 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Speaker_Adaptation_Based.pdf"
+        }
+    },
+    {
+        "title": "A Novel Transcoding Algorithm for SMV and G.723.1 Speech Coders via Direct Parameter Transformation",
+        "authors": "Seongho Seo, Dalwon Jang, Sunil Lee, Chang D. Yoo",
+        "venue": "Eurospeech 2003 (Eurospeech, Geneva, Switzerland) pp. 2861-2864, September 2003.",
+        "badge": "Eurospeech 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_Novel_Transcoding.pdf"
+        }
+    },
+    {
+        "title": "A Novel Rate Selection Algorithm for Transcoding CELP-type Codec and SMV",
+        "authors": "Dalwon Jang, Seongho Seo, Sunil Lee, Chang D. Yoo",
+        "venue": "Eurospeech 2003 (Eurospeech, Geneva, Switzerland) pp. 2865-2868, September 2003.",
+        "badge": "Eurospeech 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_Novel_Rate.pdf"
+        }
+    },
+    {
+        "title": "Accuracy Improved Double-Talk Detector Based on State-Transition Diagram",
+        "authors": "SangGyun Kim, Jong Uk Kim, Chang D. Yoo",
+        "venue": "Eurospeech 2003 (Eurospeech, Geneva, Switzerland) pp. 1421-1424, September 2003.",
+        "badge": "Eurospeech 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Accuracy_Improved_Double-Talk.pdf"
+        }
+    },
+    {
+        "title": "A Robust and Sensitive Word Boundary Decision Algorithm",
+        "authors": "Jong Uk Kim, SangGyun Kim, Chang D. Yoo",
+        "venue": "Eurospeech 2003 (Eurospeech, Geneva, Switzerland) pp. 2857-2860, September 2003.",
+        "badge": "Eurospeech 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_Robust_and_Sensitive.pdf"
+        }
+    },
+    {
+        "title": "Acoustic Echo Cancellation with Double-talk Detector in Subbands",
+        "authors": "SangGyun Kim, Chang D. Yoo",
+        "venue": "Internoise 2003 (Internoise, Jeju, Korea) pp. 2631-2638, August 2003.",
+        "badge": "Internoise 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Wavelet Speech Enhancement Based on Voiced/Unvoiced Decision",
+        "authors": "Jong Kwan Lee, Chang D. Yoo",
+        "venue": "Internoise 2003 (Internoise, Jeju, Korea) pp. 4149-4156, August 2003.",
+        "badge": "Internoise 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Psychoacoustically Motivated Subspace Speech Enhancement",
+        "authors": "Jong Uk Kim, Chang D. Yoo",
+        "venue": "Internoise 2003 (Internoise, Jeju, Korea) pp. 4157-4164, August 2003.",
+        "badge": "Internoise 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "A Novel Transcoding Algorithm for AMR and EVRC Speech Codecs via Direct Parameter Transformation",
+        "authors": "Sunil Lee, Seongho Seo, Dalwon Jang, Chang D. Yoo",
+        "venue": "ICASSP 2003 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_Novel_Transcoding_Algorithm.pdf"
+        }
+    },
+    {
+        "title": "The Incorporation of Masking Threshold to Subspace Speech Enhancement",
+        "authors": "Jong Uk Kim, Sang G. Kim, Chang D. Yoo",
+        "venue": "ICASSP 2003 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/The_Incorporation_of_Masking.pdf"
+        }
+    },
+    {
+        "title": "Improvements in speaker adaptation using weighted training",
+        "authors": "Gyucheol Jang, Sooyoung Woo, Minho Jin, Chang D. Yoo",
+        "venue": "ICASSP 2003 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Improvements_in_speaker.pdf"
+        }
+    },
+    {
+        "title": "Affine transform resilient image fingerprinting",
+        "authors": "Jin S. Seo, Jaap Haitsma, Ton Kalker, Chang D. Yoo",
+        "venue": "ICASSP 2003 (International Conference on Acoustics, Speech, and Signal Processing)",
+        "badge": "ICASSP 2003",
+        "year": 2003,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Affine_transform_resilient.pdf"
+        }
+    },
+    {
+        "title": "Acoustic echo cancellation based on M-channel IIR cosine-modulated filter bank",
+        "authors": "Sang G. Kim, Chang D. Yoo",
+        "venue": "ICSLP 2002 (International Conference on Spoken Language Processing, Denver, Colorado, USA) vol. 2, pp. 789-792, September 2002.",
+        "badge": "ICSLP 2002",
+        "year": 2002,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Acoustic_echo_cancellation.pdf"
+        }
+    },
+    {
+        "title": "Subspace Speech Enhancement Using Subband Whitening Filter",
+        "authors": "Jong Uk Kim, Chang D. Yoo",
+        "venue": "ICSLP 2002 (International Conference on Spoken Language Processing, Denver, Colorado, USA) vol. 2, pp. 1085-1088, September 2002.",
+        "badge": "ICSLP 2002",
+        "year": 2002,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Subspace_Speech_Enhancement.pdf"
+        }
+    },
+    {
+        "title": "On the design of template in the autocorrelation domain",
+        "authors": "Jin S. Seo, Chang D. Yoo",
+        "venue": "IS&T/SPIE EI 2002 (IS&T/SPIE Electronic Imaging) vol. 4675, pp. 305-312, San Jose, California, USA, January 2002.",
+        "badge": "IS&T/SPIE EI 2002",
+        "year": 2002,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/On_the_design.pdf"
+        }
+    },
+    {
+        "title": "Oversampled adaptive subband structure",
+        "authors": "SangGyun Kim, Changdong Yoo",
+        "venue": "ICSP 2001 (International Conference on Speech Processing, Daejeon, Korea) vol. 2, pp. 907-910, August 2001.",
+        "badge": "ICSP 2001",
+        "year": 2001,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Voice segmentation algorithm",
+        "authors": "Gyucheol Jang, Sooyoung Woo, Chang D. Yoo",
+        "venue": "ICSP 2001 (International Conference on Speech Processing, Daejeon, Korea) vol. 2, pp. 593-596, August 2001.",
+        "badge": "ICSP 2001",
+        "year": 2001,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Novel speech enhancement based on speech/noise-dominant decision",
+        "authors": "Sukhyun Yoon, Chang D. Yoo",
+        "venue": "ICSP 2001 (International Conference on Speech Processing, Daejeon, Korea) vol. 2, pp. 911-914, August 2001.",
+        "badge": "ICSP 2001",
+        "year": 2001,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Improvement of tandemless transcoding from AMR to EVRC",
+        "authors": "Wonil Lee, Sunil Lee, Changdong Yoo",
+        "venue": "ICSP 2001 (International Conference on Speech Processing, Daejeon, Korea) vol. 1, pp. 334-339, August 2001.",
+        "badge": "ICSP 2001",
+        "year": 2001,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Correlation detection of asymmetric watermark",
+        "authors": "Jin S. Seo, Chang D. Yoo",
+        "venue": "PCM 2001 (IEEE Pacific-Rim Conference on Multimedia, Beijing, China) vol. 2195, pp. 638-645, October 2001.",
+        "badge": "PCM 2001",
+        "year": 2001,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Correlation_detection_of.pdf"
+        }
+    },
+    {
+        "title": "Speech/Noise dominant decision for speech enhancement",
+        "authors": "Sukhyun Yoon, Chang D. Yoo",
+        "venue": "Eurospeech 2001 (Eurospeech, Aalborg, Denmark) vol. 3, pp. 1941-1944, September 2001.",
+        "badge": "Eurospeech 2001",
+        "year": 2001,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Speech_Noise_dominant.pdf"
+        }
+    },
+    {
+        "title": "Comparison of acoustic echo cancellers based on neural network",
+        "authors": "Jin S. Seo, Chang D. Yoo",
+        "venue": "ICONIP 2000 (International Conference on Neural Information Processing, Daejeon, Korea) vol. 2, pp. 1363-1366, November 2000.",
+        "badge": "ICONIP 2000",
+        "year": 2000,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Utilizing Interband Acoustical Information for Modeling Stationary Time-Frequency Regions of Noisy Speech",
+        "authors": "Chang D. Yoo",
+        "venue": "ICASSP 1999 (IEEE International Conference on Acoustics, Speech and Signal Processing, Phoenix, Arizona, USA) vol. 2, pp. 809-812, March 1999.",
+        "badge": "ICASSP 1999",
+        "year": 1999,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Utilizing_Interband_Acoustical.pdf"
+        }
+    },
+    {
+        "title": "Selective All-Pole Modeling of Degraded Speech using M-Band Decomposition",
+        "authors": "Chang D. Yoo",
+        "venue": "ICASSP 1996 (IEEE International Conference on Acoustics, Speech and Signal Processing, Atlanta, Georgia, USA) vol. 2, pp. 641-644, May 1996.",
+        "badge": "ICASSP 1996",
+        "year": 1996,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Selective_All-Pole_Modeling.pdf"
+        }
+    },
+    {
+        "title": "Speech Enhancement Based on the Generalized Dual Excitation Model with Adaptive Analysis Window",
+        "authors": "Chang D. Yoo, Jae S. Lim",
+        "venue": "ICASSP 1995 (IEEE International Conference on Acoustics, Speech and Signal Processing, Detroit, Michigan, USA) vol. 1, pp. 832-835, May 1995.",
+        "badge": "ICASSP 1995",
+        "year": 1995,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Speech_Enhancement_Based_on_the.pdf"
+        }
+    },
+    {
+        "title": "Speech Enhancement using the Dual Excitation Speech Model",
+        "authors": "John Hardwick, Chang D. Yoo, Jae S. Lim",
+        "venue": "ICASSP 1993 (IEEE International Conference on Acoustics, Speech and Signal Processing, Minneapolis, Minnesota, USA) vol. 2, pp. 367-370, May 1993.",
+        "badge": "ICASSP 1993",
+        "year": 1993,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Speech_Enhancement_using.pdf"
+        }
+    }
+]

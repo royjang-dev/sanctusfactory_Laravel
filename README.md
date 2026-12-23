@@ -1,89 +1,76 @@
-# U-AIM Lab website (Laravel)
+# U-AIM lab website
 
-Rebuild of sanctusfactory.com, moving off Gnuboard5 / Youngcart.
+Static website of the U-AIM lab at KAIST. No PHP, no database and no login: the content is in JSON files, [Astro](https://astro.build) turns it into plain HTML, and GitHub Pages hosts it. Every push to `main` publishes the site automatically (about two minutes).
 
-- Laravel 13, PHP 8.3+
-- MySQL / MariaDB
-- Filament 5 admin panel at `/admin`
-- Blade + Tailwind (Vite) for the public site
+## Changing the content
 
-## Local setup (Windows + XAMPP)
+Edit the files in `src/data/`, on GitHub (open the file, press the pencil, commit) or on your PC. New entries go at the top of the list.
 
-XAMPP must run **PHP 8.3 or newer** (the old site needs PHP 7.4, so use a separate PHP 8.3 install or Laravel Herd for this project).
+| What | File |
+| --- | --- |
+| Home page: title, notice, banner photos, cards, research centers | `home.json`, `home-topics.json` |
+| Announcements on the home page (shown between two dates) | `popups.json` |
+| News, paper news, activity | `news.json`, `paper-news.json`, `activity.json` |
+| Professor | `professor.json` |
+| Members, research associate professor, visiting students, alumni | `members.json`, `research-associate-professor.json`, `visiting-students.json`, `alumni.json` |
+| Publications (numbers are added automatically) | `publications/*.json` |
+| Topic filters and tag colors | `publication-tags.json` |
+| Research areas, projects, software, demo videos, links | `research.json`, `projects.json`, `software.json`, `demo-videos.json`, `related-links.json` |
+| Lectures | `lectures.json` |
+| Address, phone, own domain, intranet link | `site.json` |
+| Main menu | `src/lib/nav.js` |
 
-```bash
-composer install
-npm install && npm run build
-copy .env.example .env
-php artisan key:generate
+Example: a news post. `id` is the number in the address, so use one that is not taken. Only `id`, `date` and `title` are required. `"featured": true` puts the post on the home page, which shows the two newest featured news posts and the six newest featured paper posts.
+
+```json
+{
+    "id": 401,
+    "date": "2027-01-15",
+    "title": "Best paper award",
+    "featured": true,
+    "images": ["/media/news/award-2027.webp"],
+    "youtube": "VIDEO_ID",
+    "html": "<p>Text of the post.</p>"
+}
 ```
 
-1. In phpMyAdmin create an empty database `sanctusfactory_laravel` (utf8mb4).
-2. Edit `.env`: `DB_*` points at the new database, `LEGACY_DB_*` at the old Gnuboard database (`sanctusfactory`), and `LEGACY_DATA_PATH` at the old site's `data` folder.
-3. Create tables and import the old content:
+Example: an announcement in `popups.json`.
 
-```bash
-php artisan migrate
-php artisan legacy:import --copy-files
-php artisan user:create --admin
-php artisan serve
+```json
+{ "title": "New students wanted", "from": "2027-01-05", "until": "2027-02-28", "html": "<p>Text of the announcement.</p>" }
 ```
 
-Site: http://127.0.0.1:8000, admin: http://127.0.0.1:8000/admin
+A missing comma or quote stops the build. The site then stays as it was, and the **Actions** tab on GitHub shows the file with the mistake.
 
-`legacy:import` can be re-run at any time. It empties the content tables and copies everything again from the old database, so run it once more right before launch. User accounts are updated, never deleted.
+**Everything in this repository is public.** Do not add passwords, private contact details or internal documents.
 
-## Database
+## Pictures
 
-The old database had 91 tables (most unused shop/Gnuboard extras). The new one has 19:
+```
+npm run add-image -- "C:\Photos\award.jpg" news/award-2027
+```
 
-| New table | Replaces |
-|---|---|
-| `users` | `g5_member` (old passwords keep working and are upgraded to bcrypt on first login) |
-| `publications`, `publication_tags` | 8 `g5_publications_*` tables and their text/color/background 1..5 columns |
-| `publication_filters` | `journal_page_manage` (filter chips and their matching tags) |
-| `research_areas`, `research_topics` | `g5_research_section`, `g5_research_section_item` |
-| `research_articles` | `c_language_model`, `c_machine_learning`, `c_reinforcement_learning`, `c_speech_processing`, `computer_vision` |
-| `pages` | `g5_content` |
-| `content_blocks` | `g5_content_research_centers`, `g5_content_publications_menu`, `g5_content_biopage`, `g5_content_biopage_gallery`, `g5_content_icon_gallery` |
-| `boards`, `posts`, `attachments` | `g5_board`, 7 `g5_write_*` tables, `g5_board_file` |
-| `popups`, `banners` | `g5_new_win`, `g5_shop_banner` |
-| `settings` | `g5_config`, `g5_logo`, `g5_professor`, `g5_professor_pdf`, `left_menu_manage`, `intranet_setting`, `g5_name`, `journal_page_manage` styles |
-| `daily_visits` | `g5_visit_sum` |
+This shrinks the picture, saves it in `public/media/` and prints the address to use in the JSON file. Without it, any picture copied to `public/media/` works too, but keep it under 500 KB.
 
-Uploaded files stay in `public/data/...` so every old `/data/...` link inside page content keeps working.
+## Running it on your PC
 
-## Running locally
+Needs [Node.js](https://nodejs.org) 22.12 or newer.
 
-Laravel 13 needs **PHP 8.3+**. XAMPP's bundled PHP 7.4 can't run it, so either use a PHP 8.3 build
-(for example `php artisan serve` from a portable PHP 8.3) or point an Apache vhost at the `public/`
-folder with PHP 8.3. Steps: `composer install`, copy `.env.example` to `.env`, `php artisan key:generate`,
-`php artisan migrate`, `php artisan legacy:import --copy-files`, `php artisan user:create --admin`.
+```
+npm install          first time only
+npm run dev          http://localhost:4321, updates while you edit
+npm run build        builds the site into dist/
+npm run check        looks for broken links in dist/
+```
 
-## Roadmap
+## Publishing
 
-- [x] Phase 0: project setup
-- [x] Phase 1a: new schema and `legacy:import`
-- [x] Phase 1b: admin panel (Filament resources) at `/admin`
-- [x] Phase 1c: public pages with the current look
-- [x] Phase 1d: member login (`/login`, email or old ID; old passwords still work) and 301 redirects from old `.php` URLs
-- [ ] Phase 1e: lab member accounts, deploy to Gabia
-- [ ] Phase 2: new features and redesign (in progress)
-  - [x] Modern theme (Tailwind, `resources/views/modern`), previewed with `?theme=modern`
-  - [x] People as structured records (`php artisan people:import`, admin > Content > People)
+On GitHub, **Settings → Pages → Source** must be **GitHub Actions** (one time). The address is then `https://<owner>.github.io/<repository>/`.
 
-## Themes
+To use the lab's own domain: enter it in **Settings → Pages → Custom domain**, set `"domain"` in `src/data/site.json` to the same name, and point the domain's DNS at GitHub Pages ([guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
 
-The public site has two themes. `classic` is the old Gnuboard look (Phase 1) and `modern` is the Phase 2 redesign.
-Add `?theme=modern` (or `?theme=classic`) to any URL to preview a theme for the rest of the visit. To switch the
-default for everyone, edit the `theme` setting in the admin (Site > Settings) to `{"public": "modern"}`.
+Addresses of the old site (`family.php`, `bbs/board.php?bo_table=media&wr_id=143`, ...) still lead to the matching new pages: see `legacy-redirects.json` and `src/pages/bbs/`.
 
-Modern views live in `resources/views/modern/...` and override the classic view with the same name; pages that
-haven't been redesigned fall back to the classic view. CSS/JS are built with Vite (`npm install && npm run build`).
-`public/build` is committed because Gabia web hosting can't run Node.
+## The earlier Laravel version
 
-The modern home banner shows the banner photos large, with
-"lock-on" corners on each new photo. Replace a file in `public/img/topics/` to change a Research Topics image.
-
-Research Topics photos (`public/img/topics/*.jpg`): diffusion.jpg by Jumping Jax and multimodal-llm.jpg by Growtika,
-both from Unsplash (Unsplash License, free to use); physical-ai.jpg is the lab's own robot (from the SBS interview post).
+The branch `laravel` holds the earlier version of this site (PHP and MySQL).

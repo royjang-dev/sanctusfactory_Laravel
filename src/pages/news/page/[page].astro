@@ -1,0 +1,13 @@
+---
+import PostList from '../../../components/PostList.astro';
+import Page from '../../../layouts/Page.astro';
+import { boards } from '../../../lib/boards.js';
+
+export const getStaticPaths = ({ paginate }) => paginate(boards.news.posts, { pageSize: 16 }).slice(1);
+
+const board = boards.news;
+const { page } = Astro.props;
+---
+<Page title={`${board.title} (page ${page.currentPage})`} heading={board.title} nav={board.nav}>
+	<PostList page={page} base={board.base} />
+</Page>

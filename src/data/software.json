@@ -1,0 +1,133 @@
+[
+    {
+        "image": "/media/software/squidnet-selective-query-guided-debiasing-for-video-corpus-m.webp",
+        "title": "SQuiDNet: Selective Query-guided Debiasing for Video Corpus Moment Retrieval",
+        "authors": "Sunjae Yoon, Ji Woo Hong, Eunseop Yoon, Dahyun Kim, Juneyeong Kim, Hee Suk Yoon, Chang D. Yoo",
+        "venue": "European Conference on Computer Vision (ECCV) 2022",
+        "links": [
+            {
+                "label": "Paper",
+                "url": "https://arxiv.org/pdf/2210.08714.pdf"
+            },
+            {
+                "label": "Code",
+                "url": "https://github.com/dbstjswo505/SQuiDNet"
+            }
+        ]
+    },
+    {
+        "image": "/media/software/forget-free-continual-learning-with-winning-subnetworks.webp",
+        "title": "Forget-free Continual Learning with Winning Subnetworks",
+        "authors": "Haeyong Kang, Rusty John Lloyd Mina, Sultan Rizky Hikmawan Madjid, Jaehong Yoon, Mark Hasegawa-Johnson, Sung Ju Hwang, and Chang D. Yoo",
+        "venue": "International Conference on Machine Learning (ICML) 2022",
+        "links": [
+            {
+                "label": "Paper",
+                "url": "https://arxiv.org/pdf/2303.14962.pdf"
+            },
+            {
+                "label": "Code",
+                "url": "https://github.com/ihaeyong/WSN"
+            }
+        ]
+    },
+    {
+        "image": "/media/software/softgroup-for-3d-instance-segmentation-on-point-clouds.webp",
+        "title": "SoftGroup for 3D Instance Segmentation on Point Clouds",
+        "authors": "Thang Vu, Kookhoi Kim, Tung Luu, Thanh Nguyen, Chang D. Yoo",
+        "venue": "Computer Vision and Pattern Recognition (CVPR) 2022",
+        "links": [
+            {
+                "label": "Paper",
+                "url": "https://arxiv.org/pdf/2203.01509.pdf"
+            },
+            {
+                "label": "Code",
+                "url": "https://github.com/thangvubk/SoftGroup"
+            }
+        ]
+    },
+    {
+        "image": "/media/software/cnn-based-learnable-gammatone-filterbank-and-equal-loudness-.webp",
+        "title": "CNN-based Learnable Gammatone Filterbank and Equal-loudness Normalization for Environmental Sound Classification",
+        "authors": "Hyunsin Park, Chang D. Yoo",
+        "venue": "IEEE Signal Processing Letters"
+    },
+    {
+        "image": "/media/software/cascade-rpn-delving-into-high-quality-region-proposal-networ.webp",
+        "title": "Cascade RPN: Delving into High-Quality Region Proposal Network with Adaptive Convolution",
+        "authors": "Thang Vu, Hyunjun Jang, Trung X. Pham, Chang D. Yoo",
+        "venue": "Neural Information Processing Systems"
+    },
+    {
+        "image": "/media/software/edge-labeling-graph-neural-network-for-few-shot-learning.webp",
+        "title": "Edge-Labeling Graph Neural Network for Few-shot Learning",
+        "authors": "Jongmin Kim, Taesup Kim, Sungwoong Kim, and Chang D. Yoo",
+        "venue": "International Conference on Computer Vision and Pattern Recognition"
+    },
+    {
+        "title": "Face Alignment Using Cascade Gaussian Process Regression Trees",
+        "authors": "Donghoon Lee, Hyunsin Park, and Chang D. Yoo",
+        "venue": "International Conference on Computer Vision and Pattern Recognition"
+    },
+    {
+        "image": "/media/software/maximum-margin-learning-of-t-spns-for-cell-classification-wi.webp",
+        "title": "Maximum Margin Learning of t-SPNs for Cell Classification with Filtered Input",
+        "authors": "Haeyong Kang, Chang D. Yoo, and Yongcheon Na",
+        "venue": "IEEE Journal of Selected Topics in Signal Processing"
+    },
+    {
+        "image": "/media/software/complex-video-scene-analysis-using-kernelized-collaborative-.webp",
+        "title": "Complex Video Scene Analysis using Kernelized Collaborative Behavior Pattern Learning based on Hierarchical Representative Object Behaviors",
+        "authors": "Sanghyuk Park, Hyunsin Park and Chang D. Yoo",
+        "venue": "Accepted to IEEE Transactions on Circuits and Systems for Video Technology"
+    },
+    {
+        "image": "/media/software/underdetermined-high-resolution-doa-estimation-a-2pth-order-.webp",
+        "title": "Underdetermined High-Resolution DOA Estimation: A 2pth-Order Source-Signal/Noise Subspace Constrained Optimization",
+        "authors": "Jinho Choi and Chang D. Yoo",
+        "venue": "IEEE Transactions on Signal Processing"
+    },
+    {
+        "image": "/media/software/underdetermined-convolutive-bss-bayes-risk-minimization-base.webp",
+        "title": "Underdetermined Convolutive BSS: Bayes Risk Minimization Based on a Mixture of Super-Gaussian Posterior Approximation",
+        "authors": "Janghoon Cho and Chang D. Yoo",
+        "venue": "IEEE Transactions on Audio, Speech and Language Processing"
+    },
+    {
+        "image": "/media/software/parametric-emotional-singing-voice-synthesis.webp",
+        "title": "Parametric emotional singing voice synthesis",
+        "authors": "Younsung Park, Sungrack Yun, and Chang D. Yoo",
+        "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing"
+    },
+    {
+        "image": "/media/software/higher-order-correlation-clustering-for-image-segmentation.webp",
+        "title": "Higher-Order Correlation Clustering for Image Segmentation",
+        "authors": "Sungwoong Kim, Sebastian Nowozin, Pushmeet Kohli and Chang D. Yoo",
+        "venue": "Neural Information Processing Systems"
+    },
+    {
+        "image": "/media/software/psychoacoustically-constrained-and-distortion-minimized-spee.webp",
+        "title": "Psychoacoustically Constrained and Distortion Minimized Speech Enhancement",
+        "authors": "Seokhwan Jo and Chang D. Yoo",
+        "venue": "IEEE Transactions on Audio, Speech, and Language Processing."
+    },
+    {
+        "image": "/media/software/underdetermined-blind-source-separation-based-on-subspace-re.webp",
+        "title": "Underdetermined Blind Source Separation Based On Subspace Representation",
+        "authors": "Sanggyun Kim and Chang D. Yoo",
+        "venue": "IEEE Transactions on Signal Processing"
+    },
+    {
+        "image": "/media/software/loss-scaled-large-margin-gaussian-mixture-models-for-speech-.webp",
+        "title": "Loss-scaled Large Margin Gaussian Mixture Models for Speech Emotion Classification",
+        "authors": "Sungrack Yun and Chang D. Yoo",
+        "venue": "IEEE Transactions on Audio, Speech and Language Processing"
+    },
+    {
+        "image": "/media/software/large-margin-semi-markov-model-for-phonetic-recognition.webp",
+        "title": "Large Margin Semi-Markov Model for Phonetic Recognition",
+        "authors": "Sungwoong Kim, Sungrack Yun, and Chang D. Yoo",
+        "venue": "IEEE Transactions on Audio, Speech and Language Processing"
+    }
+]

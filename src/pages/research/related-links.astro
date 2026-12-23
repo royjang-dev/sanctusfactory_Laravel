@@ -1,0 +1,8 @@
+---
+import Rich from '../../components/Rich.astro';
+import links from '../../data/related-links.json';
+import Page from '../../layouts/Page.astro';
+---
+<Page title="Related Links" nav="research.related-links">
+	<Rich text={links.html} />
+</Page>

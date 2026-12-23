@@ -1,0 +1,776 @@
+[
+    {
+        "title": "Metric-Driven Reinforcement Learning for Object Hallucination Reduction in LVLM-Based Image Captioning",
+        "authors": "Thanh Nguyen, Hee Suk Yoon, Tung M. Luu, Eunseop Yoon, Chang D. Yoo",
+        "venue": "IEEE Access 2026.",
+        "badge": "IEEE Access 2026",
+        "year": 2026,
+        "tags": [
+            "Multimodal AI"
+        ]
+    },
+    {
+        "title": "Action and Language Conditioned Video Assessment for Embodied Control",
+        "authors": "Hwanhee Kim, Jaehyun Jang, Seungmin Cha, Hyeonseo Yun, Donghoon Lee, Chang D. Yoo",
+        "venue": "MDPI Sensors 2026",
+        "year": 2026
+    },
+    {
+        "title": "Towards unsupervised speech recognition without pronunciation models",
+        "authors": "Junrui Ni, Liming Wang, Yang Zhang, Kaizhi Qian, Heting Gao, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "Speech Communication 2025.",
+        "year": 2025,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Speech-Based Phonetic Transcript Metrics",
+        "authors": "Heting Gao, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "TASLP 2025. (IEEE Transactions on Audio, Speech and Language Processing)",
+        "badge": "TASLP 2025.",
+        "year": 2025,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Continual Learning: Forget-free Winning Subnetworks for Video Representations",
+        "authors": "Haeyong Kang, Jaehong Yoon, Sung Ju Hwang, Chang D. Yoo",
+        "venue": "TPAMI 2025 (IEEE Transactions on Pattern Analysis and Machine Intelligence)",
+        "badge": "TPAMI 2025",
+        "year": 2025,
+        "tags": [
+            "Continual Learning"
+        ],
+        "links": {
+            "PDF": "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10803959"
+        }
+    },
+    {
+        "title": "Wearable Blood Pressure Sensors for Cardiovascular Healthcare",
+        "authors": "Keon Jae Lee, Seongwook Min, Jaehun An, Jae Hee Lee, Ji Hoon Kim, Daniel Joe, Soo Hwan Eom, Chang D. Yoo, Hyo-Suk Ahn, Jin Young Hwang, Sheng Xu, John Rogers",
+        "venue": "Nature Reviews Cardiology 2024.",
+        "year": 2024,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Hypothesis Perturbation for Active Learning",
+        "authors": "Seong Jin Cho, Gwangsu Kim, Chang D. Yoo",
+        "venue": "JSTSP 2024 (IEEE Journal of Selected Topics in Signal Processing)",
+        "badge": "JSTSP 2024",
+        "year": 2024,
+        "tags": [
+            "Active Learning"
+        ],
+        "links": {
+            "PDF": "https://ieeexplore.ieee.org/document/10637666"
+        }
+    },
+    {
+        "title": "Uncertainty-Aware Rank-One MIMO Q Network Framework for Accelerated Offline Reinforcement Learning",
+        "authors": "Thanh Nguyen, Tung M. Luu, Tri Ton, Sungwoong Kim, Chang D. Yoo",
+        "venue": "IEEE Access 2024.",
+        "year": 2024,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://ieeexplore.ieee.org/document/10537203"
+        }
+    },
+    {
+        "title": "Physics Informed Distillation for Diffusion Models",
+        "authors": "Joshua Tian Jin Tee*, Kang Zhang*, Chanwoo Kim, Dhananjaya Nagaraja Gowda, Hee Suk Yoon, Chang D. Yoo",
+        "venue": "TMLR 2024 (Transactions on Machine Learning Research)",
+        "badge": "TMLR 2024",
+        "year": 2024,
+        "tags": [
+            "Diffusion"
+        ],
+        "links": {
+            "PDF": "https://arxiv.org/abs/2411.08378"
+        }
+    },
+    {
+        "title": "Causal Localization Network for Radar Human Localization with micro-Doppler signature",
+        "authors": "Sunjae Yoon, Gwanhyeong Koo, Jun Yeop Shim, Soohwan Eom, Ji Woo Hong, Chang D. Yoo",
+        "venue": "IEEE Access 2024",
+        "year": 2024,
+        "tags": [
+            "Physical AI"
+        ],
+        "links": {
+            "PDF": "https://ieeexplore.ieee.org/document/10387441"
+        }
+    },
+    {
+        "title": "Scalable SoftGroup for 3D Instance Segmentation on Point Clouds",
+        "authors": "Thang Vu, Kookhoi Kim, Thanh Nguyen, Tung M. Luu, Junyeong Kim, Chang D. Yoo",
+        "venue": "TPAMI 2023 (IEEE Transactions on Pattern Analysis and Machine Intelligence)",
+        "badge": "TPAMI 2023",
+        "year": 2023,
+        "tags": [
+            "3D Segmentation"
+        ]
+    },
+    {
+        "title": "Self-Supervised Visual Representation Learning via Residual Momentum",
+        "authors": "Trung Pham, Axi Niu, Zhang Kang, Tee Joshua Tian Jin, Ji Woo Hong, Chang D. Yoo",
+        "venue": "IEEE Access 2023",
+        "year": 2023,
+        "tags": [
+            "Self-Supervised Learning"
+        ]
+    },
+    {
+        "title": "Bayesian analysis of the generalized additive proportional hazards model: Asymptotic studies",
+        "authors": "Gwangsu Kim, Chang D. Yoo, Yongdai Kim",
+        "venue": "Bayesian Analysis 2023",
+        "year": 2023,
+        "tags": [
+            "Bayesian Analysis"
+        ]
+    },
+    {
+        "title": "Joint Path Alignment Framework for 3D Human Pose and Shape Estimation from Video",
+        "authors": "Ji Woo Hong, Sunjae Yoon, Junyeong Kim, Chang D. Yoo",
+        "venue": "IEEE Access 2023",
+        "year": 2023,
+        "tags": [
+            "3D Human Pose Estimation"
+        ]
+    },
+    {
+        "title": "Clinical Validation of Wearable Piezoelectric Blood Pressure Sensor for Continuous Health Monitoring",
+        "authors": "Seongwook Min, Dong Hyun Kim, Daniel J. Joe, Byung Woo Kim, Young Hoon Jung, Jae Hee Lee, Bo-Yeon Lee, Il Doh, Jaehun An, Young-Nam Youn, Boyoung Joung, Chang D. Yoo, Hyo-Suk Ahn, Keon Jae Lee",
+        "venue": "Advanced Materials 2023",
+        "year": 2023,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Skew Class-Balanced Re-Weighting for Unbiased Scene",
+        "authors": "Haeyong Kang and Chang D. Yoo., Machine Learning & knowledge Extraction",
+        "venue": "MDPI 2023",
+        "year": 2023,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "DimCL: Dimensional Contrastive Learning For Improving Self-Supervised Learning",
+        "authors": "Thanh Nguyen*, Trung Pham*, Chaoning Zhang, Tung Luu, Thang Vu, Chang D. Yoo",
+        "venue": "IEEE Access 2023",
+        "year": 2023,
+        "tags": [
+            "Self-Supervised Learning"
+        ]
+    },
+    {
+        "title": "Efficient Convolutional Neural Networks for Semiconductor Wafer Bin Map Classification",
+        "authors": "Eunmi Shin, Chang D. Yoo",
+        "venue": "Sensors 2023",
+        "year": 2023,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "CE-BART: Cause-and-Effect BART for Visual Comonsense Generation",
+        "authors": "Junyeong Kim, Ji Woo Hong, Sunjae Yoon, Chang D. Yoo",
+        "venue": "Sensors 2022",
+        "year": 2022,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "LAD: A Hybrid Deep Learning System for Benign Paroxysmal Positional Vertigo Disorders Diagnostic.",
+        "authors": "Trung Xuan Pham, Jin Woong Choi, Rusty John Lloyd Mina, Thanh Nguyen, Sultan Rizky Madjid, and Chang D. Yoo, IEEE Access 2022",
+        "year": 2022,
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/trung.pdf",
+            "Code": "https://github.com/trungpx/lad",
+            "Dataset": "https://drive.google.com/file/d/17VdoGRzSzYp2-AJmcKZtOagk7eZEpHg6/view"
+        }
+    },
+    {
+        "title": "Visual pretraining via Contrastive Predictive Model for Pixel-based",
+        "authors": "Tung M. Luu, Thang Vu, Thanh Nguyen, Chang D. Yoo",
+        "venue": "Sensors 2022",
+        "year": 2022,
+        "tags": [
+            "Contrastive Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/visual_pretrain_2022.pdf"
+        }
+    },
+    {
+        "title": "Dual-scale Doppler Attention for Human Identification",
+        "authors": "Sunjae Yoon, Dahyun Kim, Ji Woo Hong, Junyeong Kim, Chang D. Yoo",
+        "venue": "Sensors 2022",
+        "year": 2022,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/dual_scale_doppler_2022.pdf",
+            "Code": "https://github.com/dbstjswo505/DSDA"
+        }
+    },
+    {
+        "title": "Fair Face Attribute Classification via Causal Graph-based Attribute Translation",
+        "authors": "Sunghun Kang, Gwangsu Kim, Chang D. Yoo",
+        "venue": "Sensors 2022",
+        "year": 2022,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/fair_facial_2022.pdf"
+        }
+    },
+    {
+        "title": "Blending Query Strategy of Active Learning for Imbalanced Data",
+        "authors": "Gwangsu Kim and Chang D. Yoo",
+        "venue": "IEEE Access 2022",
+        "year": 2022,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/blending_query_2022.pdf"
+        }
+    },
+    {
+        "title": "Deep Learning-based Noise Robust Flexible Piezoelectric Acoustic Sensors for Speech Processing",
+        "authors": "Young HoonJung*, Trung Xuan Pham*, Dias Issa, Hee SeungWang, Jae HeeLee, Mingi Chung, Bo-Yeon Lee, Gwangsu Kim, Chang D.Yoo, Keon Jae Lee",
+        "venue": "Nano Energy, 2022 (Impact factor: 19)",
+        "badge": "Nano Energy, 2022",
+        "year": 2022,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/flexible_acoustic_2022.pdf"
+        }
+    },
+    {
+        "title": "Cascaded MPN: Cascaded Moment Proposal Network for Video Corpus Moment Retrieval",
+        "authors": "Sunjae Yoon, Dahyun Kim, Junyeong Kim and Chang D. Yoo",
+        "venue": "IEEE Access 2022",
+        "year": 2022,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/cascaded_mpn_2022.pdf"
+        }
+    },
+    {
+        "title": "Utilizing Skipped Frames in Action Repeats for Improving Sample Efficiency in Reinforcement Learning",
+        "authors": "Tung Luu, Thanh Nguyen, Thang Vu and Chang D. Yoo",
+        "venue": "IEEE Access 2022",
+        "year": 2022,
+        "tags": [
+            "Reinforcement Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/utilizing_skipped_2022.pdf",
+            "Code": "https://github.com/tunglm2203/lsf_idm"
+        }
+    },
+    {
+        "title": "Survival Analysis of COVID-19 Patients With Symptoms Information by Machine Learning Algorithms",
+        "authors": "Gwangsu Kim, Chang D. Yoo, Seong J. Yang",
+        "venue": "IEEE Access 2022",
+        "year": 2022,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/survival_analysis_2022.pdf",
+            "Code": "https://ieee-dataport.org/documents/survcovid19"
+        }
+    },
+    {
+        "title": "Seamless equal accuracy ratio for inclusive CTC speech recognition",
+        "authors": "H. Gao, X. Wang, Chang D. Yoo",
+        "venue": "Speech Communication 2021",
+        "year": 2021,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/seamless_equal_2021.pdf"
+        }
+    },
+    {
+        "title": "Counterfactually Fair Automatic Speech Recognition",
+        "authors": "Leda Sari, Mark Hasegawa-Johnson, Chang D. Yoo",
+        "venue": "TASLP 2021 (IEEE/ACM Transactions on Audio, Speech and Language Processing)",
+        "badge": "TASLP 2021",
+        "year": 2021,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/counterfactually_2021.pdf"
+        }
+    },
+    {
+        "title": "Hindsight Goal Ranking on Replay Buffer for Sparse Reward Environment",
+        "authors": "Tung Luu, Chang D. Yoo",
+        "venue": "IEEE Access 2021",
+        "year": 2021,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/hindsight_goal_2021.pdf"
+        }
+    },
+    {
+        "title": "Biomimetic and flexible piezoelectric mobile acoustic sensors with multiresonant ultrathin structures for machine learning biometrics",
+        "authors": "Hee Seung Wang, Seong Kwang Hong, Jae Hyun Han, Young Hoon Jung, Hyun Kyu Jeong, Tae Hong Im, Chang Kyu Jeong, Bo- Yeon Lee, Gwangsu Kim, Chang D Yoo, Keon Jae Lee",
+        "venue": "Science Advances 2021",
+        "year": 2021,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/biomimetic_2021.pdf"
+        }
+    },
+    {
+        "title": "CNN-based Learnable Gammatone Filterbank and Equal-loudness Normalization for Enviornmental Sound Classification",
+        "authors": "Hyunsin Park and Chang D. Yoo",
+        "venue": "IEEE Signal Processing Letters, 2020 (Impact factor: 3.268)",
+        "badge": "IEEE Signal Processing Letters, 2020",
+        "year": 2020,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/double.pdf"
+        }
+    },
+    {
+        "title": "Flexible Piezoelectric Acoustic Sensors and Machine Learning for Speech Processing",
+        "authors": "Young Hoon Jung, Seong Kwang Hong, Hee Seung Wang, Jae Hyun Han, Trung Xuan Pham, Hyunsin Park, Junyeong Kim, Sunghun Kang, Chang D. Yoo, Keon Jae Lee",
+        "venue": "Advanced Materials, 2019 (Impact factor: 25.8)",
+        "badge": "Advanced Materials, 2019",
+        "year": 2019,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "https://slsp.kaist.ac.kr/wiki/images/1/1b/Jung_et_al-2019-Advanced_Materials.pdf"
+        }
+    },
+    {
+        "title": "Machine Learning-based Self-powered Acoustic Sensor for Speaker Recognition",
+        "authors": "Jae Hyun Han, Kang Min Bae, Seong Kwang Hong, Hyunsin Park, Jun-Hyuk Kwak, Hee Seung Wang, Daniel Juhyung Joe, Jung Hwan Park, Young Hoon Jung, Shin Hur, Chang D. Yoo, Keon Jae Lee",
+        "venue": "Nano Energy, 2018 (Impact factor: 13.1)",
+        "badge": "Nano Energy, 2018",
+        "year": 2018,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/nano_energy.pdf"
+        }
+    },
+    {
+        "title": "Complex Video Scene Analysis using Kernelized Collaborative Behavior Pattern Learning based on Hierarchical Representative Object",
+        "authors": "Sanghyuk Park, Hyunsin Park, Chang D. Yoo",
+        "venue": "TCSVT 2017 (IEEE Transactions on Circuits and Systems for Video Technology) (Impact factor: 2.615)",
+        "badge": "TCSVT 2017",
+        "year": 2017,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Complex_Video_Scene.pdf"
+        }
+    },
+    {
+        "title": "Maximum Margin Learning of t-SPNs for Cell Classification with Filtered Input",
+        "authors": "Haeyong Kang, Chang D. Yoo, Yongcheon Na",
+        "venue": "JSTSP, 2016 (IEEE Journal of Selected Topics in Signal Processing) (Impact factor: 2.373)",
+        "badge": "JSTSP, 2016",
+        "year": 2016,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Maximum_Margin_Learning.pdf"
+        }
+    },
+    {
+        "title": "Underdetermined Convolutive BSS: Bayes Risk Minimization Based on a Mixture of Super-Gaussian Posterior Approximation",
+        "authors": "Janghoon Cho, Chang D. Yoo",
+        "venue": "TASLP 2015 (IEEE Transactions on Audio, Speech and Language Processing) (Impact factor: 2.475)",
+        "badge": "TASLP 2015",
+        "year": 2015,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Underdetermined_Convolutive_BSS.pdf"
+        }
+    },
+    {
+        "title": "Underdetermined High-Resolution DOA Estimation: A 2pth-Order Source-Signal/Noise Subspace Constrained Optimization",
+        "authors": "Jinho Cho, Chang D. Yoo",
+        "venue": "TSP 2015 (IEEE Transactions on Signal Processing) (Impact factor: 2.787)",
+        "badge": "TSP 2015",
+        "year": 2015,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Underdetermined_High-Resolution.pdf"
+        }
+    },
+    {
+        "title": "Image Segmentation Using Higher-Order Correlation Clustering",
+        "authors": "Sungwoong Kim, Chang D. Yoo, Sebastian Nowozin, Pushmeet Kohli",
+        "venue": "TPAMI 2014 (IEEE Transactions on Pattern Analysis and Machine Intelligence) vol. 36, no. 9, pp. 1761-1774, September 2014. (Impact factor: 5.781)",
+        "badge": "TPAMI 2014",
+        "year": 2014,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Image_Segmentation_Using.pdf"
+        }
+    },
+    {
+        "title": "A Co-classification Framework for Transfer Learning using a Semi-Latent Topic Model",
+        "authors": "Sungrack Yun, Chang D. Yoo",
+        "venue": "submitted for publication",
+        "year": 2014,
+        "tags": [
+            "Machine Learning"
+        ]
+    },
+    {
+        "title": "Task-specific Image Partitioning",
+        "authors": "Sungwoong Kim, Sebastian Nowozin, Pushmeet Kohli, Chang D. Yoo",
+        "venue": "TIP 2013 (IEEE Transactions on Image Processing) vol. 22, no. 2, pp. 488-500, February 2013. (Impact factor: 3.625)",
+        "badge": "TIP 2013",
+        "year": 2013,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Task-Specific_Image.pdf"
+        }
+    },
+    {
+        "title": "Loss-scaled Large Margin Gaussian Mixture Models for Speech Emotion Classification",
+        "authors": "Sungrack Yun, Chang D. Yoo",
+        "venue": "TASLP 2012 (IEEE Transactions on Audio, Speech and Language Processing) vol. 20, no. 2, pp. 585-598, February 2012. (Impact factor: 1.848)",
+        "badge": "TASLP 2012",
+        "year": 2012,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Loss-scaled_Large.pdf"
+        }
+    },
+    {
+        "title": "Melody Tracking based on Sequential Bayesian Model",
+        "authors": "Seokhwan Jo, Chang D. Yoo, Arnaud Doucet",
+        "venue": "JSTSP 2011 (IEEE Journal of Selected Topics in Signal Processing) vol. 5, no. 6, pp. 1216-1227, October 2011. (Impact factor: 2.88)",
+        "badge": "JSTSP 2011",
+        "year": 2011,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Melody_Tracking_based.pdf"
+        }
+    },
+    {
+        "title": "Music Analysis and Clustering via Discovering Latent Musical Hierarchy Structure and Components Based on a Topic Model",
+        "authors": "Taesup Kim, Chang D. Yoo",
+        "venue": "submitted for publication",
+        "year": 2011,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Large Margin Discriminative Semi-Markov Model for Phonetic Recognition",
+        "authors": "Sungwoong Kim, Sungrack Yun, Chang D. Yoo",
+        "venue": "TASLP 2011 (IEEE Transactions on Audio, Speech and Language Processing) vol. 19, no. 7, pp. 1999-2012, September 2011. (Impact factor: 1.848)",
+        "badge": "TASLP 2011",
+        "year": 2011,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Large_Margin_Discriminative.pdf"
+        }
+    },
+    {
+        "title": "Distance metric learning for content identification",
+        "authors": "Dalwon Jang, Chang D. Yoo, Ton Kalker",
+        "venue": "TIFS 2010 (IEEE Transactions on Information Forensics and Security) vol. 5, no. 4, pp. 932-944, December 2010. (Impact factor: 2.23)",
+        "badge": "TIFS 2010",
+        "year": 2010,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Distance_metric_learning.pdf"
+        }
+    },
+    {
+        "title": "Non-parametric Model Based Speech Synthesis",
+        "authors": "Hyunsin Park, Chang D. Yoo",
+        "venue": "submitted for publication",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Psychoacoustically Constrained and Distortion Minimized Speech Enhancement",
+        "authors": "Seokhwan Jo, Chang D. Yoo",
+        "venue": "TASLP 2010 (IEEE Transactions on Audio, Speech and Language Processing) vol. 18, no. 8, pp. 2099-2110, November 2010. (Impact factor: 1.848)",
+        "badge": "TASLP 2010",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Psychoacoustically_Constrained_and.pdf"
+        }
+    },
+    {
+        "title": "Generalized Two-Filter Smoothing for Melody Extraction",
+        "authors": "Seokhwan Jo, Chang D. Yoo",
+        "venue": "submitted for publication",
+        "year": 2010,
+        "tags": [
+            "Audio"
+        ]
+    },
+    {
+        "title": "Robust Video Fingerprinting Based on Symmetric Pairwise Boosting",
+        "authors": "Sunil Lee, Chang D. Yoo, Ton Kalker",
+        "venue": "TCSVT 2009 (IEEE Transactions on Circuits and Systems for Video Technology) vol. 19, no. 9, pp. 1379-1388, September 2009. (Impact factor: 2.951)",
+        "badge": "TCSVT 2009",
+        "year": 2009,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Robust_Video_Fingerprinting.pdf"
+        }
+    },
+    {
+        "title": "Quantum Hashing for Multimedia",
+        "authors": "Minho Jin, Chang D. Yoo",
+        "venue": "TIFS 2009 (IEEE Transactions on Information Forensics and Security) vol. 4, no. 4, pp. 982-994, December 2009. (Impact factor: 2.23)",
+        "badge": "TIFS 2009",
+        "year": 2009,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Quantum_Hashing_for.pdf"
+        }
+    },
+    {
+        "title": "Underdetermined blind source separation based on subspace representation",
+        "authors": "Sanggyun Kim, Chang D. Yoo",
+        "venue": "TSP 2009 (IEEE Transactions on Signal Processing) vol. 57, no. 7, pp. 2604-2614, July 2009. (Impact factor: 2.335)",
+        "badge": "TSP 2009",
+        "year": 2009,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Underdetermined_blind_source.pdf"
+        }
+    },
+    {
+        "title": "Pairwise Boosted Audio Fingerprint",
+        "authors": "Dalwon Jang, Chang D. Yoo, Sunil Lee, Sungwoong Kim, Ton Kalker",
+        "venue": "TIFS 2009 (IEEE Transactions on Information Forensics and Security) vol. 4, no. 4, pp. 995-1004, December 2009. (Impact factor: 2.23)",
+        "badge": "TIFS 2009",
+        "year": 2009,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Pairwise_Boosted_Audio.pdf"
+        }
+    },
+    {
+        "title": "Robust Video Fingerprinting for Content-Based Video Identification",
+        "authors": "Sunil Lee, Chang D. Yoo",
+        "venue": "TCSVT 2008 (IEEE Transactions on Circuits and Systems for Video Technology) vol. 18, no. 7, pp. 983-988, July 2008. (Impact factor: 2.951)",
+        "badge": "TCSVT 2008",
+        "year": 2008,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Robust_Video_Fingerprinting_for.pdf"
+        }
+    },
+    {
+        "title": "Alias-free subband adaptive filtering with critical sampling",
+        "authors": "Sanggyun Kim, Chang D. Yoo, Truong Q. Nguyen",
+        "venue": "TSP 2008 (IEEE Transactions on Signal Processing) vol. 56, no. 5, pp. 1894-1904, May 2008. (Impact factor: 2.335)",
+        "badge": "TSP 2008",
+        "year": 2008,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Alias-free_subband.pdf"
+        }
+    },
+    {
+        "title": "A syllable Lattice Approach to Speaker Verification",
+        "authors": "Minho Jin, Frank K. Soong, Chang D. Yoo",
+        "venue": "TASLP 2007 (IEEE Transactions on Audio, Speech and Language Processing) vol. 15, no. 8, pp. 2476-2484, November 2007. (Impact factor: 1.848)",
+        "badge": "TASLP 2007",
+        "year": 2007,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_Syllable_Lattice.pdf"
+        }
+    },
+    {
+        "title": "Reversible Image Watermarking Based on Integer-to-Integer Wavelet Transform",
+        "authors": "Sunil Lee, Chang D. Yoo, Ton Kalker",
+        "venue": "TIFS 2007 (IEEE Transactions on Information Forensics and Security) vol. 2, no. 3, pp. 321-330, September 2007. (Impact factor: 2.23)",
+        "badge": "TIFS 2007",
+        "year": 2007,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Reversible_Image_Watermarking.pdf"
+        }
+    },
+    {
+        "title": "Audio fingerprinting based on normalized spectral subband moments",
+        "authors": "Jin S. Seo, Minho Jin, Sunil Lee, Dalwon Jang, Seungjae Lee, Chang D. Yoo",
+        "venue": "SPL 2006 (IEEE Signal Processing Letters) vol. 13, no. 4, pp. 209-212, April 2006. (Impact factor: 1.203)",
+        "badge": "SPL 2006",
+        "year": 2006,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Audio_fingerprinting_based.pdf"
+        }
+    },
+    {
+        "title": "Image watermarking based on invariant regions of scale-space representation",
+        "authors": "Jin S. Seo, Chang D. Yoo",
+        "venue": "TSP 2006 (IEEE Transactions on Signal Processing) vol. 54, no. 4, pp. 1537-1549, April 2006. (Impact factor: 2.335)",
+        "badge": "TSP 2006",
+        "year": 2006,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Image_watermarking_based.pdf"
+        }
+    },
+    {
+        "title": "A robust registration method for a periodic watermark using Radon transform",
+        "authors": "Jin S. Seo, Chang D. Yoo",
+        "venue": "IEICE Transactions 2004 (IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences) vol. E87-A, no. 8, pp. 2048-2050, August 2004. (Impact factor: 0.437)",
+        "badge": "IEICE Transactions 2004",
+        "year": 2004,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_robust_registration.pdf"
+        }
+    },
+    {
+        "title": "Localized image watermarking based on feature points of scale-space representation",
+        "authors": "Jin S. Seo, Chang D. Yoo",
+        "venue": "Pattern Recognition 2004 vol. 37, no. 7, pp. 1365-1375, July 2004. (Impact factor: 3.279)",
+        "badge": "Pattern Recognition 2004",
+        "year": 2004,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Localized_image_watermarking.pdf"
+        }
+    },
+    {
+        "title": "A robust image fingerprinting system using the Radon transform",
+        "authors": "Jin S. Seo, J. A. Haitsma, Ton Kalker, Chang D. Yoo",
+        "venue": "Signal Processing: Image Communication 2004 vol. 19, no. 4, pp. 325-339, April 2004. (Impact factor: 0.836)",
+        "badge": "Signal Processing: Image Communication 2004",
+        "year": 2004,
+        "tags": [
+            "Computer Vision"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/A_robust_image.pdf"
+        }
+    },
+    {
+        "title": "Highly Selective M-Channel IIR Cosine-Modulated Filter Banks",
+        "authors": "S. G. Kim, C. D. Yoo",
+        "venue": "Electronics Letters 2003 vol. 39, no. 20, pp. 1478-1479, October 2003. (Impact factor: 1.159)",
+        "badge": "Electronics Letters 2003",
+        "year": 2003,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Highly_selective_M-channel.pdf"
+        }
+    },
+    {
+        "title": "Speech Enhancement Based on Speech/Noise-Dominant Decision",
+        "authors": "Sukhyun Yoon, Chang D. Yoo",
+        "venue": "IEICE Transactions 2002 (IEICE Transactions on Information and Systems) vol. E85-D, no. 4, pp. 744-750, April 2002. (Impact factor: 0.369)",
+        "badge": "IEICE Transactions 2002",
+        "year": 2002,
+        "tags": [
+            "Audio"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/Speech_Enhancement_Based.pdf"
+        }
+    },
+    {
+        "title": "An Iterative Method for Designing Separable Wiener Filters",
+        "authors": "Chang D. Yoo, Matthew M. Bace, Jae S. Lim",
+        "venue": "TSP 1995 (IEEE Transactions on Signal Processing) vol. 43, no. 1, pp. 262-271, January 1995. (Impact factor: 2.335)",
+        "badge": "TSP 1995",
+        "year": 1995,
+        "tags": [
+            "Machine Learning"
+        ],
+        "links": {
+            "PDF": "http://slsp.kaist.ac.kr/paperdata/An_Iterative_Method.pdf"
+        }
+    }
+]

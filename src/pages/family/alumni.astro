@@ -1,0 +1,8 @@
+---
+import People from '../../components/People.astro';
+import groups from '../../data/alumni.json';
+import Page from '../../layouts/Page.astro';
+---
+<Page title="Alumni" nav="family.alumni">
+	<People groups={groups} />
+</Page>

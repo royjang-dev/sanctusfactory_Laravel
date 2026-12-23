@@ -1,0 +1,55 @@
+---
+/** Inner page: soft-green banner, left sub-menu and a page title. */
+import { isActive, nav as items } from '../lib/nav.js';
+import { url } from '../lib/url.js';
+import Base from './Base.astro';
+
+const { title, heading = title, nav, lead, sideMenu = true, hideTitle = false, ...rest } = Astro.props;
+const section = items.find((item) => isActive(nav, item));
+const children = section?.children ?? [];
+const bannerTitle = section?.label ?? heading;
+const side = sideMenu && children.length > 1;
+---
+<Base title={title} nav={nav} {...rest}>
+	<section class="relative overflow-hidden bg-brand-50">
+		{/* U-AIM target rings, faint, on the right */}
+		<svg class="pointer-events-none absolute -right-24 top-1/2 h-[320px] w-[320px] -translate-y-1/2" viewBox="0 0 600 600" fill="none" aria-hidden="true">
+			<circle cx="300" cy="300" r="270" stroke="#c8161d" stroke-opacity=".12" stroke-width="22"/>
+			<circle cx="300" cy="300" r="180" stroke="#14a800" stroke-opacity=".16" stroke-width="22"/>
+			<circle cx="300" cy="300" r="80" fill="#0070c0" fill-opacity=".1"/>
+		</svg>
+		<div class="container-x relative flex min-h-[130px] flex-col justify-center py-8">
+			<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-[13px] text-slate-500">
+				<a href={url('/')} class="hover:text-brand-600">Home</a>
+				{section && <><span aria-hidden="true">›</span><a href={url(section.url)} class="hover:text-brand-600">{section.label}</a></>}
+				{heading !== bannerTitle && <><span aria-hidden="true">›</span><span class="line-clamp-1 text-ink">{heading}</span></>}
+			</nav>
+			<h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">{bannerTitle}</h1>
+		</div>
+	</section>
+
+	<div class:list={['container-x py-10 lg:py-12', side && 'grid gap-10 lg:grid-cols-[210px_minmax(0,1fr)] lg:gap-16']}>
+		{side && (
+		<aside class="min-w-0 lg:sticky lg:top-28 lg:self-start">
+			<ul class="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:gap-0 lg:overflow-visible lg:border-y lg:border-slate-200 lg:pb-0">
+				{children.map((child) => {
+					const active = isActive(nav, child);
+					return (
+					<li class="shrink-0 lg:border-b lg:border-slate-200 lg:last:border-b-0">
+						<a href={url(child.url)} aria-current={active ? 'page' : undefined} class:list={['flex items-center justify-between whitespace-nowrap rounded-full px-4 py-2 text-sm transition lg:rounded-none lg:px-4 lg:py-3.5 lg:whitespace-normal', active ? 'bg-brand-50 font-semibold text-brand-700 lg:border-l-[3px] lg:border-brand-500' : 'bg-mist text-slate-600 hover:text-brand-600 lg:bg-transparent']}>
+							{child.label}
+							<span class:list={['hidden text-xs lg:inline', active ? 'opacity-100' : 'opacity-0']} aria-hidden="true">→</span>
+						</a>
+					</li>
+					);
+				})}
+			</ul>
+		</aside>
+		)}
+		<div class="min-w-0">
+			{!hideTitle && <h2 class="page-title">{heading}</h2>}
+			{lead && <p class="mt-5 max-w-3xl leading-relaxed text-slate-500">{lead}</p>}
+			<div class:list={[!hideTitle && 'mt-8']}><slot /></div>
+		</div>
+	</div>
+</Base>

@@ -77,7 +77,7 @@ const delay = (i, step = 90) => `transition-delay: ${i * step}ms`;
 			<div class="reveal grid gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)] lg:gap-16">
 				<div>
 					<p class="eyebrow">About U-AIM</p>
-					<h2 class="section-title mt-4 whitespace-pre-line">{home.intro.title}</h2>
+					<h2 class="section-title mt-4 whitespace-pre-line">{home.intro.title.replace('U-AIM', 'U\u2060-\u2060AIM') /* never split "U-AIM" over two lines */}</h2>
 				</div>
 				<div>
 					<p class="whitespace-pre-line text-[16px] leading-[1.85]">{home.intro.text}</p>

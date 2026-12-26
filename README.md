@@ -52,6 +52,10 @@ npm run add-image -- "C:\Photos\award.jpg" news/award-2027
 
 This shrinks the picture, saves it in `public/media/` and prints the address to use in the JSON file. Without it, any picture copied to `public/media/` works too, but keep it under 500 KB.
 
+## Logo animation
+
+The bow, arrow and letter burst in the header is drawn by `src/scripts/logo-intro.js`. It plays when the home page opens, on the first page of a visit, and when the logo is clicked. Timing (`T`), colours and shapes are at the top of that file; the shapes match `public/img/logo.png`, so update them if the logo image changes. Visitors who turned off animations in their system settings see the normal logo.
+
 ## Running it on your PC
 
 Needs [Node.js](https://nodejs.org) 22.12 or newer.

@@ -9,7 +9,7 @@ const { title, nav, description = site.description, image = '/img/logo.png', noi
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-home={nav === 'home' ? '' : undefined}>
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,6 +27,15 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 	<link rel="apple-touch-icon" href={url('/img/apple-icon-180x180.png')}>
 	<meta name="theme-color" content="#ffffff">
 	<script is:inline>document.documentElement.classList.add('js')</script>
+	{/* Logo animation on load (scripts/logo-intro.js): on the home page, and on the first page of a visit. Decided here so the logo does not flash first. */}
+	<script is:inline>
+		(() => {
+			let first = false;
+			try { first = !sessionStorage.getItem('logo-intro'); sessionStorage.setItem('logo-intro', '1'); } catch {}
+			const root = document.documentElement;
+			if ((first || 'home' in root.dataset) && !matchMedia('(prefers-reduced-motion: reduce)').matches) root.classList.add('logo-intro');
+		})();
+	</script>
 	<slot name="head" />
 </head>
 <body class="min-h-screen">
@@ -34,7 +43,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 
 <header data-header class="sticky top-0 z-40 border-b border-slate-200/70 bg-white/95 backdrop-blur transition-shadow">
 	<div class="container-x flex h-(--header) items-center gap-6">
-		<a href={url('/')} class="shrink-0" aria-label="U-AIM home">
+		<a href={url('/')} class="shrink-0" aria-label="U-AIM home" data-logo>
 			<img src={url('/img/logo.png')} alt="U-AIM" class="h-10 w-auto lg:h-[52px]">
 		</a>
 
@@ -136,6 +145,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 		</div>
 	</div>
 </footer>
-<script>import '../scripts/site.js';</script>
+<script>
+	import '../scripts/site.js';
+	import '../scripts/logo-intro.js';
+</script>
 </body>
 </html>

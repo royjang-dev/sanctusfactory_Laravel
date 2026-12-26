@@ -70,6 +70,10 @@
 
 @layer components {
     [data-header].is-scrolled { @apply shadow-[0_6px_24px_-12px_rgba(0,30,0,0.18)]; }
+    /* Logo animation (scripts/logo-intro.js). If the script cannot run, the logo comes back after 5 seconds. */
+    .logo-canvas { position: fixed; left: 0; top: 0; z-index: 45; pointer-events: none; }
+    .logo-intro [data-logo] img { opacity: 0; animation: logo-back 0s 5s forwards; }
+    @keyframes logo-back { to { opacity: 1; } }
     /* Home banner: "lock-on" corners on each new slide. */
     .aim-lock span { position: absolute; width: 28px; height: 28px; border-color: var(--color-brand-500); transition: transform .7s cubic-bezier(.2,.8,.2,1), opacity .7s; }
     .aim-lock span:nth-child(1) { left: -10px; top: -10px; border-left-width: 3px; border-top-width: 3px; border-top-left-radius: 12px; }

@@ -70,9 +70,11 @@
 
 @layer components {
     [data-header].is-scrolled { @apply shadow-[0_6px_24px_-12px_rgba(0,30,0,0.18)]; }
-    /* Logo animation (scripts/logo-intro.js). If the script cannot run, the logo comes back after 5 seconds. */
-    .logo-canvas { position: fixed; left: 0; top: 0; z-index: 45; pointer-events: none; }
-    .logo-intro [data-logo] img { opacity: 0; animation: logo-back 0s 5s forwards; }
+    /* Logo animation (scripts/logo-intro.js). The plain sheet covers the page until the script draws; if it cannot run, page and logo come back after 2.5 seconds. */
+    .logo-canvas { position: fixed; left: 0; top: 0; z-index: 60; pointer-events: none; }
+    .logo-intro [data-logo] img { opacity: 0; animation: logo-back 0s 2.5s forwards; }
+    .logo-intro body::before { content: ''; position: fixed; inset: 0; z-index: 60; pointer-events: none; background: var(--color-mist); animation: logo-sheet .3s 2.5s forwards; }
+    @keyframes logo-sheet { to { opacity: 0; } }
     @keyframes logo-back { to { opacity: 1; } }
     /* Home banner: no border; the photo rests on a soft green-to-blue gradient. The sides of a narrow photo fade
        into the blurred copy behind it. */

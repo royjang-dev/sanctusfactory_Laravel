@@ -1,4 +1,4 @@
-// Animated header logo: a bow is drawn, the arrow is fired, the target bursts into random letters (A to Z),
+// Animated header logo: a bow is drawn, the arrow flies along a curve, the target bursts into random letters (A to Z),
 // and the U-AIM logo forms again. Plays when the home page opens, on the first page of a visit, and when the
 // logo is clicked. Drawn on a canvas over the header; the normal logo image is hidden only while it plays.
 //
@@ -11,54 +11,71 @@ const GLYPHS = [[312, 94], [414, 49], [463, 103], [577, 27], [621, 104]]; // U -
 const GLYPH_Y = 76;
 const GLYPH_H = 115;
 
-const SHOT_Y = 147; // height of the bow and of the flying arrow
-const BOW_X = 262;
-const TARGET_X = 740;
+const TARGET_X = 740; // the target during the shot
+const TARGET_Y = 166;
 const SHOT_SCALE = 0.75; // the arrow is a little smaller while it is shot
 const NOCK = 165 * SHOT_SCALE; // from the middle of the arrow to the string
+const TIP = 194.5 * SHOT_SCALE; // from the middle of the arrow to its tip
+
+// The bow is drawn along its own x axis, which points up to the right like the arrow in the logo.
+const AIM = -Math.PI / 4;
+const BOW = { x: -1, y: 301 }; // start of that axis
+const GRIP = 262; // positions along the axis
 const STRING_REST = 165;
 const STRING_DRAWN = 15;
 
+// Flight of the middle of the arrow: a parabola that starts in the direction the arrow points and comes down on the target.
+const LANDING = Math.PI / 6;
+const FROM = { x: BOW.x + (STRING_DRAWN + NOCK) * Math.cos(AIM), y: BOW.y + (STRING_DRAWN + NOCK) * Math.sin(AIM) };
+const RANGE = TARGET_X - TIP * Math.cos(LANDING) - FROM.x;
+const DROP = (RANGE * (Math.tan(LANDING) - Math.tan(AIM))) / 2;
+const path = (p) => ({
+    x: FROM.x + RANGE * p,
+    y: FROM.y + RANGE * Math.tan(AIM) * p + DROP * p * p,
+    angle: Math.atan(Math.tan(AIM) + (2 * DROP * p) / RANGE),
+});
+
 // Milliseconds from the start.
-const T = { draw: 250, drawn: 950, release: 1080, impact: 1220, target: 1950, arrow: 2380, landed: 2540, swap: 2800, end: 3300 };
+const T = { draw: 250, drawn: 1000, release: 1150, impact: 1750, target: 2450, arrow: 2880, landed: 3080, swap: 3350, end: 3700 };
 
 const clamp = (v) => Math.min(1, Math.max(0, v));
 const part = (t, from, to) => clamp((t - from) / (to - from));
 const mix = (a, b, p) => a + (b - a) * p;
 const easeInOut = (p) => (p < 0.5 ? 4 * p ** 3 : 1 - (-2 * p + 2) ** 3 / 2);
-const easeOutBack = (p) => 1 + 2.2 * (p - 1) ** 3 + 1.2 * (p - 1) ** 2;
+const easeOut = (p) => 1 - (1 - p) ** 3;
 const random = (min, max) => min + Math.random() * (max - min);
 const pick = (list) => list[Math.floor(Math.random() * list.length)];
 
 /** One flying letter: where it starts (logo pixels) and how it moves (screen pixels per second). */
 function flight(x, y, speed) {
     // Away from the centre of the target, mostly down into the page because the header is at the top.
-    const angle = Math.atan2(y - SHOT_Y, x - TARGET_X) + random(-0.5, 0.5);
+    const angle = Math.atan2(y - TARGET_Y, x - TARGET_X) + random(-0.5, 0.5);
     const v = random(0.35, 1) * speed;
     return {
         x, y,
         vx: Math.cos(angle) * v + speed * 0.12,
         vy: Math.sin(angle) * v + (Math.sin(angle) < 0 ? speed * 0.25 : 0),
-        turn: random(-0.6, 0.6),
-        spin: random(-5, 5),
+        turn: random(-0.35, 0.35),
+        spin: random(-1.6, 1.6),
     };
 }
 
 function burst(scale, small) {
-    const speed = small ? 520 : 760;
-    const colors = [...Array(15).fill('red'), ...Array(10).fill('green'), ...Array(4).fill('blue'), ...Array(11).fill('black')];
+    const speed = small ? 460 : 660;
+    const colors = [...Array(11).fill('red'), ...Array(8).fill('green'), ...Array(4).fill('blue'), ...Array(8).fill('black')];
     const letters = colors.map((color) => {
         const angle = random(0, Math.PI * 2);
         const radius = { red: 114, green: 63, blue: 15, black: random(20, 120) }[color];
         return {
-            ...flight(TARGET_X + Math.cos(angle) * radius, SHOT_Y + Math.sin(angle) * radius, speed),
+            ...flight(TARGET_X + Math.cos(angle) * radius, TARGET_Y + Math.sin(angle) * radius, speed),
             char: String.fromCharCode(65 + Math.floor(random(0, 26))),
+            style: pick(['', 'italic']),
             color: COLORS[color],
-            size: random(13, small ? 23 : 30),
-            life: random(1100, 1950),
+            size: random(14, small ? 22 : 27),
+            life: random(1000, 1800),
         };
     });
-    const glyphs = GLYPHS.map(() => flight(TARGET_X + pick([-60, 60]), SHOT_Y + random(20, 90), speed * 0.6));
+    const glyphs = GLYPHS.map(() => flight(TARGET_X + pick([-60, 60]), TARGET_Y + random(20, 90), speed * 0.6));
     return { letters, glyphs, scale };
 }
 
@@ -100,19 +117,18 @@ function drawBow(c, pull, stringX, holding) {
     c.lineCap = 'round';
     c.lineJoin = 'round';
     c.strokeStyle = '#64748b';
-    c.lineWidth = 6;
+    c.lineWidth = 5;
     c.beginPath(); c.moveTo(tipX, -tipY); c.lineTo(stringX, 0); c.lineTo(tipX, tipY); c.stroke();
-    c.strokeStyle = COLORS.green;
-    c.lineWidth = 17;
+    c.strokeStyle = '#334155';
+    c.lineWidth = 12;
     [-1, 1].forEach((side) => {
         c.beginPath();
-        c.moveTo(BOW_X, 0);
-        c.bezierCurveTo(BOW_X + 12, side * 60, tipX + 62, side * (tipY - 32), tipX, side * tipY);
+        c.moveTo(GRIP, 0);
+        c.bezierCurveTo(GRIP + 12, side * 60, tipX + 62, side * (tipY - 32), tipX, side * tipY);
         c.stroke();
     });
-    c.strokeStyle = COLORS.red;
-    c.lineWidth = 24;
-    c.beginPath(); c.moveTo(BOW_X + 1, -20); c.lineTo(BOW_X + 1, 20); c.stroke();
+    c.lineWidth = 19;
+    c.beginPath(); c.moveTo(GRIP + 1, -20); c.lineTo(GRIP + 1, 20); c.stroke();
     if (holding) {
         c.save();
         c.translate(stringX + NOCK, 0);
@@ -129,24 +145,36 @@ function drawShot(c, t) {
 
     if (t < T.impact) {
         c.save();
-        c.translate(TARGET_X, SHOT_Y);
-        const size = Math.max(0, easeOutBack(appear));
+        c.translate(TARGET_X, TARGET_Y);
+        const size = easeOut(appear);
         c.scale(size, size);
         target(c);
         c.restore();
     }
 
-    if (t >= T.release && t < T.impact) {
+    if (t >= T.release && t < T.impact + 500) {
         const p = part(t, T.release, T.impact);
-        const x = mix(STRING_DRAWN + NOCK, TARGET_X - 194.5 * SHOT_SCALE, p);
+        // The path so far, as a thin dashed curve that fades after the hit.
         c.save();
-        c.translate(x, SHOT_Y);
-        c.scale(SHOT_SCALE, SHOT_SCALE);
-        c.fillStyle = COLORS.black;
-        arrowBack(c); arrowFront(c);
-        c.globalAlpha = 0.25;
-        [-22, 0, 22].forEach((y, i) => c.fillRect(-210 - 200 * p - i * 25, y - 3, 200 * p, 6));
+        c.globalAlpha = 0.7 * (1 - part(t, T.impact, T.impact + 500));
+        c.strokeStyle = '#64748b';
+        c.lineWidth = 6;
+        c.setLineDash([16, 16]);
+        c.beginPath();
+        c.moveTo(FROM.x, FROM.y);
+        for (let i = 1; i <= 40; i += 1) { const at = path((p * i) / 40); c.lineTo(at.x, at.y); }
+        c.stroke();
         c.restore();
+        if (p < 1) {
+            const at = path(p);
+            c.save();
+            c.translate(at.x, at.y);
+            c.rotate(at.angle);
+            c.scale(SHOT_SCALE, SHOT_SCALE);
+            c.fillStyle = COLORS.black;
+            arrowBack(c); arrowFront(c);
+            c.restore();
+        }
     }
 
     const leave = part(t, T.impact + 40, T.impact + 330);
@@ -156,11 +184,13 @@ function drawShot(c, t) {
         const loose = since >= 0;
         // After the release the string snaps back and trembles.
         const pull = loose ? Math.exp(-since / 22) : pulled;
-        const tremble = loose ? Math.sin(since / 9) * 16 * Math.exp(-since / 90) : 0;
-        const strain = !loose && t > T.drawn ? Math.sin(t / 11) * 1.6 : 0;
+        const tremble = loose ? Math.sin(since / 9) * 12 * Math.exp(-since / 90) : 0;
+        const strain = !loose && t > T.drawn ? Math.sin(t / 11) : 0;
         c.save();
         c.globalAlpha = appear * (1 - leave);
-        c.translate(mix(-40, 0, easeInOut(appear)) - 25 * leave + strain, SHOT_Y);
+        c.translate(BOW.x, BOW.y);
+        c.rotate(AIM);
+        c.translate(mix(-30, 0, easeOut(appear)) - 15 * leave + strain, 0);
         drawBow(c, pull, mix(STRING_REST, STRING_DRAWN, pull) + tremble, !loose);
         c.restore();
     }
@@ -168,12 +198,12 @@ function drawShot(c, t) {
 
 /** Shock wave and the logo parts coming together at their final places. */
 function drawLogo(c, t, image, flights) {
-    const wave = part(t, T.impact, T.impact + 380);
+    const wave = part(t, T.impact, T.impact + 420);
     if (wave > 0 && wave < 1) {
         c.save();
-        c.translate(TARGET_X, SHOT_Y);
-        c.globalAlpha = (1 - wave) ** 2;
-        const size = 1 + 1.1 * (1 - (1 - wave) ** 3);
+        c.translate(TARGET_X, TARGET_Y);
+        c.globalAlpha = 0.8 * (1 - wave) ** 2;
+        const size = 1 + 0.5 * (1 - (1 - wave) ** 3);
         c.scale(size, size);
         target(c);
         c.restore();
@@ -197,7 +227,7 @@ function drawLogo(c, t, image, flights) {
     if (t < T.target) return;
     const arrive = part(t, T.arrow, T.landed);
     const hit = t - T.landed;
-    const knock = hit > 0 ? Math.sin(hit / 18) * 7 * Math.exp(-hit / 70) : 0;
+    const knock = hit > 0 ? Math.sin(hit / 18) * 4 * Math.exp(-hit / 70) : 0;
     c.save();
     c.translate(LOGO.x, LOGO.y);
     c.rotate(-Math.PI / 4);
@@ -206,7 +236,7 @@ function drawLogo(c, t, image, flights) {
         c.fillStyle = COLORS.black;
         arrowFront(c, 126);
     }
-    const size = Math.max(0, easeOutBack(part(t, T.target, T.target + 380)));
+    const size = easeOut(part(t, T.target, T.target + 420));
     c.save();
     c.scale(size, size);
     target(c);
@@ -237,7 +267,7 @@ function drawLetters(c, t, left, top, flights) {
         c.translate(left + f.x * flights.scale + o.x, top + f.y * flights.scale + o.y);
         c.rotate(o.angle);
         c.scale(mix(0.4, 1, part(age, 0, 140)), mix(0.4, 1, part(age, 0, 140)));
-        c.font = `800 ${f.size}px "Pretendard Variable", Pretendard, Arial, sans-serif`;
+        c.font = `${f.style} ${f.size}px Georgia, 'Times New Roman', serif`;
         c.fillStyle = f.color;
         c.fillText(f.char, 0, 0);
         c.restore();

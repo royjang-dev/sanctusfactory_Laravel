@@ -1,9 +1,10 @@
 ---
 /** Page shell: header (logo, centered menu, search) and sitemap footer. */
-import '../styles/site.css';
 import site from '../data/site.json';
+import { logoIntro } from '../lib/logo-intro.js';
 import { isActive, nav as items } from '../lib/nav.js';
 import { linkTo, url } from '../lib/url.js';
+import css from '../styles/site.css?url';
 
 const { title, nav, description = site.description, image = '/img/logo.png', noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -27,18 +28,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 	<link rel="apple-touch-icon" href={url('/img/apple-icon-180x180.png')}>
 	<meta name="theme-color" content="#ffffff">
 	<script is:inline>document.documentElement.classList.add('js')</script>
-	{/* Logo animation on load (scripts/logo-intro.js): on the home page, and on the first page of a visit. Decided here so the logo does not flash first. */}
-	<script is:inline>
-		(() => {
-			let first = false;
-			try { first = !sessionStorage.getItem('logo-intro'); sessionStorage.setItem('logo-intro', '1'); } catch {}
-			const root = document.documentElement;
-			if ((first || 'home' in root.dataset) && !matchMedia('(prefers-reduced-motion: reduce)').matches) root.classList.add('logo-intro');
-		})();
-	</script>
+	<link rel="preload" as="style" href={css}>
 	<slot name="head" />
 </head>
 <body class="min-h-screen">
+{/* The logo animation comes first and is part of the page, so it starts at once while the styles, fonts and photos load behind it. That is also why the stylesheet is here and not in the head: there it would hold back the first frame. The short script after it makes every browser wait for the styles before showing the page itself. */}
+<script is:inline set:html={logoIntro}></script>
+<link rel="stylesheet" href={css}>
+<script is:inline>/* wait for the styles */</script>
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
 
 <header data-header class="sticky top-0 z-40 border-b border-slate-200/70 bg-white/95 backdrop-blur transition-shadow">
@@ -145,9 +142,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 		</div>
 	</div>
 </footer>
-<script>
-	import '../scripts/site.js';
-	import '../scripts/logo-intro.js';
-</script>
+<script>import '../scripts/site.js';</script>
 </body>
 </html>

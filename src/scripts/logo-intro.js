@@ -3,6 +3,10 @@
 // stream into the header, where the U-AIM logo forms. Plays when the home page opens, on the first page of a visit,
 // and when the logo is clicked. Drawn on a canvas over the page; clicks and scrolling go through it.
 //
+// This file is placed inside every page by lib/logo-intro.js and runs before the rest of the page is loaded. The page
+// loads behind the animation; if it needs longer than that, the bow stays drawn until the page is ready.
+// `works` comes from lib/logo-intro.js: the newest publications and projects, shown as a watermark.
+//
 // Shapes are in the pixels of public/img/logo.png (725 x 295), so the last frame matches the image exactly.
 // If the logo image changes, update LOGO, RINGS, GLYPHS and the arrow shapes.
 const COLORS = { red: '#c00000', green: '#548235', blue: '#0070c0', black: '#000000' };
@@ -21,6 +25,8 @@ const STRING_REST = 165;
 const STRING_DRAWN = 15;
 const AIM = -Math.PI / 4; // the bow and the launch point up to the right, like the arrow in the logo
 const LANDING = Math.PI / 6;
+const DRIFT = 220; // how far the watermark rows can move, in screen pixels
+const LONGEST_WAIT = 8000; // for a page that does not finish loading
 
 // Milliseconds from the start.
 const T = {
@@ -194,8 +200,44 @@ function drawBow(c, pull, stringX, holding) {
     }
 }
 
-/** Light sheet with a dot grid behind the shot. From the burst on, a growing circle opens the page. */
-function drawSheet(c, t, stage) {
+/** Rows of recent publications and projects, drawn once: [rows that drift left, rows that drift right]. */
+function watermark({ width, height }) {
+    const small = width < 640;
+    const row = small ? 40 : 56;
+    const size = small ? 15 : 21;
+    const density = Math.min(window.devicePixelRatio || 1, 1.5);
+    const layers = [0, 1].map(() => {
+        const layer = document.createElement('canvas');
+        layer.width = (width + DRIFT) * density;
+        layer.height = height * density;
+        const c = layer.getContext('2d');
+        c.scale(density, density);
+        c.textBaseline = 'middle';
+        return c;
+    });
+    let next = 0;
+    for (let i = 0; i * row < height; i += 1) {
+        const c = layers[i % 2];
+        const y = (i + 0.5) * row;
+        let x = i % 2 ? DRIFT - 60 - (i % 3) * 40 : 20 + (i % 3) * 50;
+        while (x < width + DRIFT) {
+            const [label, title] = works[next % works.length];
+            next += 1;
+            c.font = `700 ${size * 0.66}px system-ui, sans-serif`;
+            c.fillStyle = 'rgba(84, 130, 53, .42)';
+            c.fillText(label, x, y);
+            x += c.measureText(label).width + size * 0.6;
+            c.font = `italic ${size}px Georgia, "Times New Roman", serif`;
+            c.fillStyle = 'rgba(30, 41, 59, .2)';
+            c.fillText(title, x, y);
+            x += c.measureText(title).width + size * 2.6;
+        }
+    }
+    return layers.map((c) => c.canvas);
+}
+
+/** Light sheet with a dot grid and the watermark behind the shot. From the burst on, a growing circle opens the page. */
+function drawSheet(c, t, stage, marks, age) {
     const open = easeOut(part(t, T.burst, T.burst + 760));
     if (open === 1) return;
     const { width, height, target: at } = stage;
@@ -212,6 +254,12 @@ function drawSheet(c, t, stage) {
     for (let x = (at.x % step); x < width; x += step) {
         for (let y = (at.y % step); y < height; y += step) c.fillRect(x - 0.8, y - 0.8, 1.6, 1.6);
     }
+    if (marks) {
+        const moved = DRIFT * (1 - Math.exp(-age / 3500));
+        c.globalAlpha = part(age, 0, 260);
+        marks.forEach((layer, i) => c.drawImage(layer, i ? moved - DRIFT : -moved, 0, width + DRIFT, height));
+        c.globalAlpha = 1;
+    }
     c.restore();
     if (open > 0) {
         [[1, COLORS.green, 3], [0.86, COLORS.blue, 1.5], [0.68, COLORS.red, 1.5]].forEach(([size, color, line]) => {
@@ -224,7 +272,7 @@ function drawSheet(c, t, stage) {
     }
 }
 
-function drawShot(c, t, stage) {
+function drawShot(c, t, stage, age) {
     const { scale, path, target: at, bow } = stage;
     const p = part(t, T.release, T.impact);
 
@@ -246,6 +294,10 @@ function drawShot(c, t, stage) {
         c.globalAlpha = 1;
         const hit = part(t, T.impact, T.burst);
         c.scale(1 - 0.1 * hit, 1 - 0.1 * hit);
+        c.fillStyle = '#f7faf6'; // keeps the watermark out of the rings
+        c.globalAlpha = part(t, 0, 520);
+        c.beginPath(); c.arc(0, 0, 120, 0, Math.PI * 2); c.fill();
+        c.globalAlpha = 1;
         sweepTarget(c, part(t, 0, 520));
         c.restore();
     }
@@ -295,7 +347,7 @@ function drawShot(c, t, stage) {
         const pull = loose ? Math.exp(-since / 20) : easeInOut(part(t, T.draw, T.drawn));
         const tremble = loose ? Math.sin(since / 9) * 26 * Math.exp(-since / 110) : 0;
         const kick = loose ? Math.sin(since / 45) * 26 * Math.exp(-since / 120) : 0;
-        const strain = !loose && t > T.drawn ? Math.sin(t / 9) * 1.8 : 0;
+        const strain = !loose && t > T.drawn ? Math.sin(age / 9) * 1.8 : 0;
         c.save();
         c.globalAlpha = appear * (1 - leave);
         c.translate(bow.x, bow.y);
@@ -404,8 +456,6 @@ function drawLogo(c, t, image) {
     c.restore();
 }
 
-const link = document.querySelector('[data-logo]');
-const image = link?.querySelector('img');
 const root = document.documentElement;
 const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
 let stop = null; // ends the animation that is playing
@@ -414,41 +464,51 @@ function play() {
     stop?.();
     const canvas = document.createElement('canvas');
     const c = canvas.getContext('2d');
-    if (!c) { root.classList.remove('logo-intro'); return; }
-    const width = root.clientWidth;
+    if (!c) return;
+    const width = root.clientWidth || window.innerWidth;
     const height = window.innerHeight;
     // Sharp on high-density screens, but never more than about 6 million pixels.
     const dpr = Math.min(window.devicePixelRatio || 1, 2, Math.sqrt(6e6 / (width * height)));
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
-    canvas.className = 'logo-canvas';
-    canvas.style.width = `${width}px`;
-    canvas.style.height = `${height}px`;
+    // Styled here because the stylesheet may not be loaded yet.
+    canvas.style.cssText = `position:fixed;left:0;top:0;z-index:60;pointer-events:none;width:${width}px;height:${height}px`;
     canvas.setAttribute('aria-hidden', 'true');
+    canvas.dataset.logoCanvas = '';
     document.body.append(canvas);
+    root.classList.add('logo-intro');
 
     const stage = plan(width, height);
-    const letters = burst(stage);
+    let image = null; // the logo in the header, once the page has it
+    let marks = null;
+    let letters = null;
     let frame;
     let start;
+    let last = 0;
+    let held = 0;
     stop = () => {
         cancelAnimationFrame(frame);
         canvas.remove();
-        image.style.opacity = '';
-        image.style.animation = '';
+        root.classList.remove('logo-intro');
         stop = null;
     };
-    const draw = (t) => {
-        const box = image.getBoundingClientRect();
-        const logo = { left: box.left, top: box.top, scale: box.width / LOGO.width };
+    const ready = () => {
+        if (document.readyState === 'loading') return false; // also covers the styles, see Base.astro
+        image ??= document.querySelector('[data-logo] img');
+        return !image || image.complete;
+    };
+    const draw = (t, age) => {
         const jolt = t > T.impact ? 9 * Math.exp(-(t - T.impact) / 110) : 0;
         c.setTransform(dpr, 0, 0, dpr, 0, 0);
         c.clearRect(0, 0, width, height);
-        drawSheet(c, t, stage);
+        drawSheet(c, t, stage, marks, age);
         c.save();
         c.translate(Math.sin(t / 11) * jolt, Math.cos(t / 14) * jolt);
-        drawShot(c, t, stage);
+        drawShot(c, t, stage, age);
         c.restore();
+        if (t < T.burst) return;
+        const box = image.getBoundingClientRect();
+        const logo = { left: box.left, top: box.top, scale: box.width / LOGO.width };
         if (t < T.swap) {
             c.save();
             c.translate(logo.left, logo.top);
@@ -456,35 +516,38 @@ function play() {
             drawLogo(c, t, image);
             c.restore();
         } else {
-            image.style.opacity = '';
+            root.classList.remove('logo-intro');
         }
+        letters ??= burst(stage);
         drawLetters(c, t, stage, logo, letters);
     };
     const tick = (now) => {
         start ??= now;
-        if (now - start >= T.end) { stop(); return; }
-        draw(now - start);
+        const age = now - start;
+        let t = age - held;
+        if (t >= T.release && last < T.release && age < LONGEST_WAIT && !ready()) {
+            held += t - (T.release - 1); // keep the bow drawn
+            t = T.release - 1;
+        }
+        if (t >= T.end || (t >= T.burst && !(ready() && image?.naturalWidth))) { stop(); return; }
+        last = t;
+        draw(t, age);
+        marks ??= watermark(stage); // after the first frame, so that one comes as early as possible
         frame = requestAnimationFrame(tick);
     };
-    draw(0);
-    image.style.opacity = '0';
-    image.style.animation = 'none';
-    root.classList.remove('logo-intro');
+    draw(0, 0);
     frame = requestAnimationFrame(tick);
 }
 
-if (link && image) {
-    // The head of the page adds "logo-intro" when the animation should play on load (see Base.astro).
-    if (root.classList.contains('logo-intro')) {
-        const begin = () => image.decode().then(play, () => root.classList.remove('logo-intro'));
-        if (document.hidden) document.addEventListener('visibilitychange', begin, { once: true });
-        else begin();
-    }
-    // On the home page a click replays it in place. On other pages the link opens the home page, where it plays.
-    link.addEventListener('click', (e) => {
-        if (!('home' in root.dataset) || calm.matches || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-        e.preventDefault();
-        window.scrollTo({ top: 0 });
-        play();
-    });
-}
+// On load: on the home page, and on the first page of a visit.
+let first = false;
+try { first = !sessionStorage.getItem('logo-intro'); sessionStorage.setItem('logo-intro', '1'); } catch { /* storage is blocked */ }
+if ((first || 'home' in root.dataset) && !calm.matches) play();
+
+// On the home page a click replays it in place. On other pages the link opens the home page, where it plays.
+document.addEventListener('click', (e) => {
+    if (!e.target.closest?.('[data-logo]') || !('home' in root.dataset) || calm.matches || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    window.scrollTo({ top: 0 });
+    play();
+});

@@ -54,7 +54,7 @@ This shrinks the picture, saves it in `public/media/` and prints the address to 
 
 ## Logo animation
 
-The bow, the arrow and the burst of letters that forms the header logo are drawn over the whole page by `src/scripts/logo-intro.js`. It takes 3.5 seconds and plays when the home page opens, on the first page of a visit, and when the logo is clicked. Timing (`T`), colours and shapes are at the top of that file; the shapes match `public/img/logo.png`, so update them if the logo image changes. Visitors who turned off animations in their system settings see the normal logo.
+The bow, the arrow and the burst of letters that forms the header logo are drawn over the whole page by `src/scripts/logo-intro.js`. It takes 3.5 seconds and plays when the home page opens, on the first page of a visit, and when the logo is clicked. It starts first and the page loads behind it. The faint titles in the background are the newest conference papers, journal papers and projects from the JSON files; they update by themselves (`src/lib/logo-intro.js` sets how many). Timing (`T`), colours and shapes are at the top of that file; the shapes match `public/img/logo.png`, so update them if the logo image changes. Visitors who turned off animations in their system settings see the normal logo.
 
 ## Running it on your PC
 

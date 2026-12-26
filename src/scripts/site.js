@@ -17,7 +17,6 @@ document.querySelectorAll('[data-toggle]').forEach((btn) => {
 // Banner slider: [data-slider] > [data-slide]*, optional [data-prev]/[data-next]/[data-dots].
 document.querySelectorAll('[data-slider]').forEach((slider) => {
     const slides = [...slider.querySelectorAll('[data-slide]')];
-    const announce = (i) => slider.dispatchEvent(new CustomEvent('slide', { detail: { index: i } }));
     if (slides.length < 2) return;
     const dots = slider.querySelector('[data-dots]');
     let index = 0;
@@ -30,7 +29,6 @@ document.querySelectorAll('[data-slider]').forEach((slider) => {
             s.setAttribute('aria-hidden', String(k !== index));
         });
         dots?.querySelectorAll('button').forEach((d, k) => d.classList.toggle('is-active', k === index));
-        announce(index);
     };
     const restart = () => { clearInterval(timer); timer = setInterval(() => show(index + 1), 8000); };
     slides.forEach((_, k) => {
@@ -82,17 +80,6 @@ if (videoDialog && typeof videoDialog.showModal === 'function') {
         });
     });
 }
-
-// Home banner: replay the "lock-on" corners whenever a new photo comes in.
-document.querySelectorAll('[data-aim]').forEach((section) => {
-    const lock = section.querySelector('.aim-lock');
-    if (!lock) return;
-    setTimeout(() => lock.classList.remove('is-aiming'), 300);
-    section.addEventListener('slide', () => {
-        lock.classList.add('is-aiming');
-        requestAnimationFrame(() => requestAnimationFrame(() => lock.classList.remove('is-aiming')));
-    });
-});
 
 // Publications: switch between years, journals and conferences and filter by topic. The choice is kept in the
 // address (?type=J&tag=...), so a filtered list can be shared.
